@@ -124,6 +124,15 @@ void UBNetworkAccessManager::proxyAuthenticationRequired(const QNetworkProxy &pr
 {
     Q_UNUSED(proxy);
 
+    const int attempt = ++mProxyAuthenticationCount;
+    if (attempt > 3)
+    {
+        UBApplication::showMessage(tr("Failed to log to Proxy"));
+        disconnect(SIGNAL(proxyAuthenticationRequired(const QNetworkProxy&, QAuthenticator*))
+                , this, SLOT(proxyAuthenticationRequired(const QNetworkProxy&, QAuthenticator*)));
+        return;
+    }
+
     QString username = UBSettings::settings()->proxyUsername();
     QString password = UBSettings::settings()->proxyPassword();
 
@@ -131,16 +140,6 @@ void UBNetworkAccessManager::proxyAuthenticationRequired(const QNetworkProxy &pr
     {
         auth->setUser(username);
         auth->setPassword(password);
-    }
-
-    mProxyAuthenticationCount++;
-
-    if (mProxyAuthenticationCount == 3)
-    {
-        UBApplication::showMessage(tr("Failed to log to Proxy"));
-        disconnect(SIGNAL(proxyAuthenticationRequired(const QNetworkProxy&, QAuthenticator*))
-                , this, SLOT(proxyAuthenticationRequired(const QNetworkProxy&, QAuthenticator*)));
-
     }
 
     return;
