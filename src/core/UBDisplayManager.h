@@ -143,6 +143,7 @@ class UBDisplayManager : public QObject
         bool initScreenIndexes();
         void createScreenLabels();
         void monitorScreenGeometry(QScreen* screen);
+        QScreen* cursorOrStartupScreen() const;
 
         QList<UBBlackoutWidget*> mBlackoutWidgets;
         QList<Ui::BlackoutWidget*> mBlackoutUiList;
@@ -153,6 +154,10 @@ class UBDisplayManager : public QObject
 
         QList<QPointer<QPushButton>> mScreenLabels;
         QWidget* mLabelParent{nullptr};
+
+        // resolved once, so that the windows do not follow the cursor during a session
+        QPointer<QScreen> mStartupScreen;
+        bool mStartupScreenResolved{false};
 
         bool mUseMultiScreen;
         bool mAvailableScreensOutdated{false};
