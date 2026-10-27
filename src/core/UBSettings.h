@@ -220,11 +220,11 @@ class UBSettings : public QObject
         static QColor documentSizeMarkColorDarkBackground;
         static QColor documentSizeMarkColorLightBackground;
 
-        // Background grid
-        static int crossSize;
-        static int defaultCrossSize;
-        static int minCrossSize;
-        static int maxCrossSize;
+        // Background grid sizes in pixels
+        static double crossSize;
+        static double defaultCrossSize;
+        static double minCrossSize;
+        static double maxCrossSize;
 
         static int colorPaletteSize;
         static const int minColorPaletteSize;
