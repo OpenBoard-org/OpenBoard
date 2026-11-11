@@ -490,6 +490,18 @@ void UBPlatformUtils::showFullScreen(QWidget *pWidget)
             #endif
         }
         pWidget->showFullScreen();
+
+        // A window shown again while the displays are reconfigured (e.g. extended mode restored)
+        // may stay behind other windows and get no WM_PAINT, so that Qt does not paint it and the
+        // screen shows the desktop: raise it and ask Windows to paint it once the system settled.
+        pWidget->raise();
+
+        QTimer::singleShot(1000, pWidget, [pWidget]() {
+            if (pWidget->isVisible())
+            {
+                InvalidateRect(reinterpret_cast<HWND>(pWidget->winId()), nullptr, FALSE);
+            }
+        });
     }
 }
 
