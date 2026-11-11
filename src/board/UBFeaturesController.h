@@ -92,6 +92,8 @@ private:
     QString mScanningVirtualPath;
     QList<QPair<QUrl, UBFeature> > mScanningData;
     QSet<QUrl> mFavoriteSet;
+    // applications and interactivities already sent during the current scan, to skip lower priority duplicates
+    QSet<QString> mSentApplications;
     bool restart;
     bool abort;
 };
@@ -282,6 +284,12 @@ private:
     QUrl mLibVideosDirectoryPath;
     QUrl mLibInteractiveDirectoryPath;
     QUrl mLibApplicationsDirectoryPath;
+    QUrl mAdminApplicationsDirectoryPath;
+    QUrl mAdminInteractiveDirectoryPath;
+    QUrl mAdminPicturesDirectoryPath;
+    QUrl mAdminAudiosDirectoryPath;
+    QUrl mAdminVideosDirectoryPath;
+    QUrl mAdminShapesDirectoryPath;
     QUrl mLibShapesDirectoryPath;
 
     QUrl trashDirectoryPath;
