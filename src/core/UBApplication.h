@@ -104,6 +104,8 @@ class UBApplication : public SingleApplication
         bool eventFilter(QObject *obj, QEvent *event);
 
         bool isVerbose() { return mIsVerbose;}
+        // false until the arguments were read: whether to write OpenBoard.log is not known yet
+        bool isVerbosityKnown() const { return mVerbosityKnown; }
         void setVerbose(bool verbose){mIsVerbose = verbose;}
         static QString urlFromHtml(QString html);
         static bool isFromWeb(QString url);
@@ -143,7 +145,8 @@ class UBApplication : public SingleApplication
         void checkDataDirectory();
         void showLocalDataDirectoryWarning();
         QList<QMenu*> mProtoMenus;
-        bool mIsVerbose;
+        bool mIsVerbose{false};
+        bool mVerbosityKnown{false};
         QString checkLanguageAvailabilityForSankore(QString& language);
     protected:
 /*
