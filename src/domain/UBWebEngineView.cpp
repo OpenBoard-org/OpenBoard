@@ -131,10 +131,31 @@ QWebEngineView *UBWebEngineView::createWindow(QWebEnginePage::WebWindowType type
 
     case QWebEnginePage::WebBrowserTab: {
         // create a throwaway view to get the URL
+        // its page must use the profile of this page to adopt the new window
         QWebEngineView* view = new QWebEngineView();
+        view->setPage(new QWebEnginePage(page()->profile(), view));
+
+        // delete the throwaway view also when no address comes: this view is
+        // destroyed, or the new window closes or fails to load
+        connect(this, &QObject::destroyed, view, &QObject::deleteLater);
+        connect(view->page(), &QWebEnginePage::windowCloseRequested, view, &QObject::deleteLater);
+        connect(view, &QWebEngineView::loadFinished, view, [view](bool ok) {
+            if (!ok)
+            {
+                view->deleteLater();
+            }
+        });
 
         connect(view, &QWebEngineView::urlChanged, this, [this,view](const QUrl& url){
+            // a window opened blank must not empty this view before its address is known
+            if (url.isEmpty() || url.scheme() == QLatin1String("about"))
+            {
+                return;
+            }
+
             // load URL in current view and delete temporary view
+            view->disconnect(this);
+            view->stop();
             load(url);
             view->deleteLater();
         });
