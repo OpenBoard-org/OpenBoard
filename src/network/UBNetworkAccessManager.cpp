@@ -133,7 +133,7 @@ void UBNetworkAccessManager::proxyAuthenticationRequired(const QNetworkProxy &pr
         auth->setPassword(password);
     }
 
-    mProxyAuthenticationCount++;
+    mProxyAuthenticationCount = mProxyAuthenticationCount + 1;
 
     if (mProxyAuthenticationCount == 3)
     {
