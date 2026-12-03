@@ -1,0 +1,556 @@
+/*
+ * HTML widget styles.
+ *
+ * Colours come from the light and dark themes of OpenBoard; spacing follows
+ * an 8px grid, with thin borders and the system font. Shared values live in
+ * the custom properties below; the dark theme only overrides colours.
+ */
+
+:root {
+    color-scheme: light;
+    --color-background: #EDF2F7;
+    --color-surface: #FFFFFF;
+    --color-text: #1F2937;
+    --color-text-muted: #667085;
+    --color-border: #D9E0E8;
+    --color-control-border: #8896A6;
+    --color-primary: #1E5FA0;
+    --color-on-primary: #FFFFFF;
+    --color-accent: #1E5FA0;
+    --color-hover: #EEF6FF;
+    --color-switch-selected: #FFFFFF;
+    --color-switch-selected-text: #1E5FA0;
+    --color-switch-selected-border: #1E5FA0;
+    --color-notice: #1F2937;
+    --color-notice-border: transparent;
+    --color-on-notice: #FFFFFF;
+    --color-notice-action: #9CCBFF;
+    --color-frame: #667085;
+
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 16px;
+    --space-4: 24px;
+
+    --radius-control: 6px;
+    --radius-card: 10px;
+
+    --control-height: 40px;
+    --tool-size: 36px;
+
+    --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-code: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+
+    --shadow-raised: 0 1px 2px rgba(31, 41, 55, 0.12);
+    --transition-fast: 120ms ease;
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --color-background: #353535;
+    --color-surface: #2A2A2A;
+    --color-text: #FFFFFF;
+    --color-text-muted: #B8BDC6;
+    --color-border: #555555;
+    --color-control-border: #7A7F88;
+    --color-accent: #9CCBFF;
+    --color-hover: #3D3D3D;
+    --color-switch-selected: #555555;
+    --color-switch-selected-text: #FFFFFF;
+    --color-switch-selected-border: #9CCBFF;
+    --color-notice: #353535;
+    --color-notice-border: #7A7F88;
+    --color-frame: #9CA3AF;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Author `display` rules would otherwise win over the `hidden` attribute. */
+[hidden] {
+    display: none !important;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    overflow: hidden;
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: 14px/1.4 var(--font-ui);
+}
+
+button {
+    font: inherit;
+    color: inherit;
+}
+
+/* ---------------------------------------------------------------- Layout */
+
+/* The frame keeps the limits of the widget visible on the board, whatever
+   the colour of the page around it. */
+.app {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 2px solid var(--color-frame);
+}
+
+.bar {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2);
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+}
+
+/* The last button of the bar stays whole: when the bar lacks room, the
+   buttons before it shorten their label, see `.button__label`. */
+.bar__end {
+    flex: none;
+    margin-left: auto;
+}
+
+.stage {
+    display: grid;
+    flex: 1;
+    min-height: 0;
+    background: var(--color-surface);
+}
+
+/* The editor, the preview and the empty state share the same cell. */
+.stage > * {
+    grid-area: 1 / 1;
+    min-width: 0;
+    min-height: 0;
+}
+
+/* The mode set on `.app` decides what is on screen. */
+.app[data-mode="preview"] .tools,
+.app[data-mode="preview"] .editor,
+.app[data-mode="code"] .preview,
+.app[data-mode="code"] .empty {
+    display: none;
+}
+
+/* In preview mode the line under the bar closes the frame of the page,
+   so that the previewed page, and the site shown over it, are framed on
+   their four sides. */
+.app[data-mode="preview"] .bar {
+    border-bottom: 2px solid var(--color-frame);
+}
+
+/* ----------------------------------------------------------------- Icons */
+
+.icon {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* ----------------------------------------------------------- Mode switch */
+
+/* The options sit 2px inside the switch, which is as high as the other
+   controls of the bar. */
+.switch {
+    display: flex;
+    min-width: 0;
+    gap: 2px;
+    padding: 2px;
+    background: var(--color-background);
+    border-radius: var(--radius-control);
+}
+
+.switch__option {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    gap: var(--space-2);
+    height: calc(var(--control-height) - 4px);
+    padding: 0 var(--space-3);
+    border: 1px solid transparent;
+    border-radius: calc(var(--radius-control) - 2px);
+    background: transparent;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.switch__option > span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.switch__option:not([aria-pressed="true"]):not(:disabled):hover {
+    color: var(--color-accent);
+}
+
+/* The border marks the option shown: its background alone hardly stands
+   out from the switch. */
+.switch__option[aria-pressed="true"] {
+    border-color: var(--color-switch-selected-border);
+    background: var(--color-switch-selected);
+    color: var(--color-switch-selected-text);
+    box-shadow: var(--shadow-raised);
+}
+
+/* --------------------------------------------------------------- Buttons */
+
+.button {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-width: 0;
+    height: var(--control-height);
+    padding: 0 var(--space-3);
+    border: 1px solid var(--color-control-border);
+    border-radius: var(--radius-control);
+    background: var(--color-surface);
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color var(--transition-fast);
+}
+
+.button:not(:disabled):hover {
+    background: var(--color-hover);
+}
+
+/* A bar too narrow for its buttons cuts their labels, rather than pushing
+   its last button out of the widget. */
+.button__label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.button--primary {
+    border-color: var(--color-primary);
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+}
+
+.button--primary:hover {
+    background: var(--color-primary);
+    filter: brightness(1.1);
+}
+
+/* "Back to my page" takes the room the other controls leave, up to its
+   whole label: its label is shortened before those of the switch. */
+.bar__flexible {
+    flex: 1 1 0;
+    /* The icon alone, see `.button` under "Adaptation". */
+    min-width: calc(2 * var(--space-3) + 20px);
+    max-width: max-content;
+}
+
+/* ---------------------------------------------------------- Markup tools */
+
+.tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2px;
+    padding: var(--space-1) var(--space-2);
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.tool {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--tool-size);
+    height: var(--tool-size);
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-control);
+    background: transparent;
+    color: var(--color-text-muted);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.tool:hover {
+    background: var(--color-hover);
+    color: var(--color-text);
+}
+
+.tool--italic {
+    font-style: italic;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.tool--strike {
+    text-decoration: line-through;
+}
+
+.tools__separator {
+    width: 1px;
+    height: 20px;
+    margin: 0 var(--space-1);
+    background: var(--color-border);
+}
+
+/* --------------------------------------------------------- Shared states */
+
+/* At the board a finger gives no hover: pressing shows on its own. These
+   rules come after the hover ones, which a touch triggers too. */
+.switch__option:not([aria-pressed="true"]):not(:disabled):active,
+.button:not(.button--primary):not(:disabled):active,
+.tool:active {
+    background: var(--color-border);
+    color: var(--color-text);
+}
+
+.switch__option:disabled,
+.button:disabled {
+    opacity: 0.55;
+    cursor: default;
+}
+
+.button--primary:active {
+    filter: brightness(0.9);
+}
+
+.switch__option:focus-visible,
+.button:focus-visible,
+.tool:focus-visible,
+.notice__action:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+/* ------------------------------------------------------ Editor / preview */
+
+.editor {
+    width: 100%;
+    height: 100%;
+    padding: var(--space-3);
+    border: 0;
+    outline: 0;
+    resize: none;
+    background: var(--color-surface);
+    color: var(--color-text);
+    font: 14px/1.5 var(--font-code);
+    tab-size: 4;
+}
+
+.editor:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: -2px;
+}
+
+.editor::placeholder {
+    color: var(--color-text-muted);
+    font-family: var(--font-ui);
+}
+
+/* Locked until the saved HTML is in place, see js/app.js: it does not look
+   ready to type in. */
+.editor:disabled {
+    background: var(--color-background);
+}
+
+.editor:disabled::placeholder {
+    color: transparent;
+}
+
+.editor[aria-busy="true"] {
+    cursor: progress;
+}
+
+.preview {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    /* Documents without their own background expect a white page, in both themes. */
+    background: #FFFFFF;
+}
+
+.empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-1);
+    padding: var(--space-4);
+    background: var(--color-surface);
+    text-align: center;
+}
+
+.empty p {
+    margin: 0;
+}
+
+.empty__title {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.empty__hint {
+    color: var(--color-text-muted);
+}
+
+/* ---------------------------------------------------------------- Notice */
+
+/* Clicks go through the notice to what it covers, except on its button. */
+.notice {
+    position: fixed;
+    left: var(--space-3);
+    right: var(--space-3);
+    bottom: var(--space-3);
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    width: fit-content;
+    max-width: calc(100% - 2 * var(--space-3));
+    min-height: var(--control-height);
+    margin: 0 auto;
+    padding: var(--space-1) var(--space-1) var(--space-1) var(--space-3);
+    border: 1px solid var(--color-notice-border);
+    border-radius: var(--radius-card);
+    background: var(--color-notice);
+    color: var(--color-on-notice);
+    box-shadow: 0 4px 8px rgba(31, 41, 55, 0.24);
+    pointer-events: none;
+    animation: notice-in 160ms ease-out;
+}
+
+.notice__text {
+    padding: var(--space-1) var(--space-2) var(--space-1) 0;
+    overflow-wrap: break-word;
+    overflow-wrap: anywhere;
+}
+
+.notice__action {
+    flex: none;
+    height: calc(var(--control-height) - 2 * var(--space-1));
+    padding: 0 var(--space-3);
+    border: 0;
+    border-radius: var(--radius-control);
+    background: transparent;
+    color: var(--color-notice-action);
+    font-weight: 600;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+.notice__action:hover,
+.notice__action:active {
+    text-decoration: underline;
+}
+
+/* The notice is dark in both themes. */
+.notice__action:focus-visible {
+    outline-color: var(--color-notice-action);
+}
+
+/* While OpenBoard shows a web page over the frame, a floating notice would
+   sit behind that native view: dock it under the stage instead, so that the
+   frame shrinks to make room for it. */
+.app[data-site="true"] .notice {
+    position: static;
+    flex: none;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    border: 0;
+    border-top: 1px solid var(--color-control-border);
+    border-radius: 0;
+    box-shadow: none;
+    pointer-events: auto;
+    animation: none;
+}
+
+@keyframes notice-in {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+}
+
+/* ------------------------------------------------------------ Adaptation */
+
+/* Narrow widget: the buttons of the bar keep their icon only. */
+@media (max-width: 420px) {
+    .button__label {
+        display: none;
+    }
+
+    /* Square buttons: the 20px are the icon and the two borders. */
+    .button {
+        padding: 0 calc((var(--control-height) - 20px) / 2);
+    }
+
+    .bar__flexible {
+        min-width: var(--control-height);
+    }
+
+    .switch__option {
+        padding: 0 var(--space-2);
+    }
+}
+
+/* Very narrow widget: the switch keeps its icons only so Open stays visible. */
+@media (max-width: 340px) {
+    .switch__option > span {
+        display: none;
+    }
+}
+
+/* Low widget, or zoomed in: smaller controls, still 24px targets at least,
+   and the markup buttons on one row, which scrolls, so that the code keeps
+   some room. */
+@media (max-height: 300px) {
+    :root {
+        --control-height: 32px;
+        --tool-size: 28px;
+    }
+
+    .bar {
+        padding: var(--space-1) var(--space-2);
+    }
+
+    .tools {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: thin;
+    }
+
+    .tools > * {
+        flex: none;
+    }
+}
+
+/* High contrast: the system colours of a selection mark the option shown. */
+@media (forced-colors: active) {
+    .switch__option[aria-pressed="true"] {
+        forced-color-adjust: none;
+        border-color: Highlight;
+        background: Highlight;
+        color: HighlightText;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}

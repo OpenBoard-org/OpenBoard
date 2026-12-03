@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="256" height="256" role="img" aria-label="HTML">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2FB0FF"/>
+      <stop offset="0.45" stop-color="#1A78F0"/>
+      <stop offset="1" stop-color="#0A47C8"/>
+    </linearGradient>
+    <linearGradient id="doc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCE8FB"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9BE3FF"/>
+      <stop offset="1" stop-color="#2CB5FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background: navy border and blue gradient -->
+  <rect x="0" y="0" width="1024" height="1024" rx="215" fill="#0A2A72"/>
+  <rect x="24" y="24" width="976" height="976" rx="192" fill="url(#bg)"/>
+  <rect x="34" y="34" width="956" height="956" rx="182" fill="none" stroke="#7FD2FF" stroke-opacity="0.55" stroke-width="4"/>
+
+  <!-- Document sheet (centred on x = 512) -->
+  <path d="M272 100 H662 L792 230 V660 Q792 700 752 700 H272 Q232 700 232 660 V140 Q232 100 272 100 Z"
+        fill="#04174D" fill-opacity="0.35" stroke="#04174D" stroke-opacity="0.35" stroke-width="24" stroke-linejoin="round"
+        transform="translate(0 10)"/>
+  <path d="M272 100 H662 L792 230 V660 Q792 700 752 700 H272 Q232 700 232 660 V140 Q232 100 272 100 Z"
+        fill="url(#doc)" stroke="#0A2A72" stroke-width="24" stroke-linejoin="round"/>
+  <path d="M662 112 L780 230 H692 Q662 230 662 200 Z"
+        fill="url(#fold)" stroke="#0A2A72" stroke-width="20" stroke-linejoin="round"/>
+
+  <!-- Code tag </> -->
+  <path d="M302 321.5 434 380V342.9L344.2 306.3V304.6L434 268.1V230.7L302 289.5ZM560 180.4H526.3L464.1 411.5H497.8ZM722 321.5V289.5L590 230.7V268.1L679.9 304.6V306.5L590 342.9V380Z" fill="#1565E8"/>
+
+  <!-- Centred text lines -->
+  <rect x="312" y="444" width="400" height="28" rx="8" fill="#0A2A72"/>
+  <rect x="367" y="504" width="290" height="28" rx="8" fill="#2CB5FF"/>
+  <rect x="342" y="564" width="340" height="28" rx="8" fill="#0A2A72"/>
+  <rect x="397" y="624" width="230" height="28" rx="8" fill="#2CB5FF"/>
+
+  <!-- &lt;HTML&gt; -->
+  <path d="M112 881.1 208.9 924.1V896.8L143 869.9V868.7L208.9 841.9V814.4L112 857.6ZM241.3 925.9H270.3V865.5H332V925.9H361.1V784.1H332V841.4H270.3V784.1H241.3ZM381.1 808.2H424.4V925.9H453.6V808.2H496.8V784.1H381.1ZM516.8 925.9H545.6V859C545.6 848.3 544.9 827.5 544.6 810.3C549.6 829.3 555.3 849.2 558.7 859L582.5 925.9H607L630.5 859C633.8 848.9 639.8 828.3 644.5 809.2C644.3 827 643.5 848.3 643.5 859V925.9H672.7V784.1H628L605.4 849.2C602.5 858.2 598.1 877.2 594.9 892.5C591.6 877.1 587.2 858.1 584.3 849.2L561.3 784.1H516.8ZM698.3 925.9H788.4V901.8H727.3V784.1H698.3ZM912 881.1V857.6L815.1 814.4V841.9L881.1 868.7V870L815.1 896.8V924.1Z" fill="#04174D" fill-opacity="0.35" transform="translate(0 8)"/>
+  <path d="M112 881.1 208.9 924.1V896.8L143 869.9V868.7L208.9 841.9V814.4L112 857.6ZM241.3 925.9H270.3V865.5H332V925.9H361.1V784.1H332V841.4H270.3V784.1H241.3ZM381.1 808.2H424.4V925.9H453.6V808.2H496.8V784.1H381.1ZM516.8 925.9H545.6V859C545.6 848.3 544.9 827.5 544.6 810.3C549.6 829.3 555.3 849.2 558.7 859L582.5 925.9H607L630.5 859C633.8 848.9 639.8 828.3 644.5 809.2C644.3 827 643.5 848.3 643.5 859V925.9H672.7V784.1H628L605.4 849.2C602.5 858.2 598.1 877.2 594.9 892.5C591.6 877.1 587.2 858.1 584.3 849.2L561.3 784.1H516.8ZM698.3 925.9H788.4V901.8H727.3V784.1H698.3ZM912 881.1V857.6L815.1 814.4V841.9L881.1 868.7V870L815.1 896.8V924.1Z" fill="#FFFFFF"/>
+</svg>
