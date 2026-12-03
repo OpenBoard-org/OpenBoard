@@ -52,11 +52,17 @@
 #include "ui_passworddialog.h"
 #include "webpage.h"
 #include <QAuthenticator>
+#include <QDir>
+#include <QFileDialog>
+#include <QFileInfo>
 #include <QMessageBox>
+#include <QMimeDatabase>
+#include <QStandardPaths>
 #include <QStyle>
 #include <QWebEngineCertificateError>
 
 #include "core/UBApplication.h"
+#include "core/UBSettings.h"
 #include "gui/UBMainWindow.h"
 #include "web/UBWebController.h"
 
@@ -95,6 +101,168 @@ WebPage::WebPage(QWebEngineProfile *profile, QObject *parent)
             setLifecycleState(state);
         }
     });
+}
+
+// Returns the file dialog filter showing the files a page accepts, given as
+// file extensions (".html") and MIME types ("text/html"). The filter is empty,
+// which shows every file, when the page accepts any file or a type without
+// known glob patterns, such as "image/*" or "application/octet-stream".
+static QString acceptedFilesFilter(const QStringList& acceptedMimeTypes)
+{
+    const QMimeDatabase mimeDatabase;
+    QStringList patterns;
+
+    for (const QString& accepted : acceptedMimeTypes)
+    {
+        const QString entry = accepted.trimmed();
+
+        if (entry.isEmpty())
+        {
+            continue;
+        }
+
+        if (entry.startsWith('.'))
+        {
+            // A malformed extension could break the Qt filter syntax: show all files instead.
+            if (entry.size() == 1 || entry.contains(';') || entry.contains(' ')
+                || entry.contains('(') || entry.contains(')')
+                || entry.contains('*') || entry.contains('/') || entry.contains('\\'))
+            {
+                return QString();
+            }
+
+            patterns << "*" + entry;
+            continue;
+        }
+
+        const QMimeType mimeType = mimeDatabase.mimeTypeForName(entry);
+
+        if (!mimeType.isValid())
+        {
+            return QString();
+        }
+
+        const QStringList globs = mimeType.globPatterns();
+
+        if (globs.isEmpty())
+        {
+            return QString();
+        }
+
+        patterns << globs;
+    }
+
+    if (patterns.isEmpty())
+    {
+        return QString();
+    }
+
+    patterns.removeDuplicates();
+
+    // The second filter lets the user reach a file with an unusual extension.
+    return patterns.join(' ') + ";;*";
+}
+
+QStringList WebPage::chooseFiles(FileSelectionMode mode, const QStringList& oldFiles,
+                                 const QStringList& acceptedMimeTypes)
+{
+    // The default dialog is a child of the web view. The view of a widget is
+    // embedded in the scene of the board, and so would be the dialog: too
+    // small to be used, while the application waits for its answer.
+    QWidget* mainWindow = UBApplication::mainWindow ? UBApplication::mainWindow->centralWidget() : nullptr;
+
+    // Like the import of documents, start in the folder of the last import.
+    QString startPath = oldFiles.isEmpty() ? QString() : oldFiles.first();
+
+    if (startPath.isEmpty() || !QFileInfo::exists(startPath))
+    {
+        startPath = UBSettings::settings()->lastImportFilePath->get().toString();
+    }
+
+    if (startPath.isEmpty() || !QFileInfo::exists(startPath))
+    {
+        startPath = QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation);
+    }
+
+    if (startPath.isEmpty() || !QFileInfo::exists(startPath))
+    {
+        startPath = QStandardPaths::writableLocation(QStandardPaths::HomeLocation);
+    }
+
+    const QString filter = acceptedFilesFilter(acceptedMimeTypes);
+    QStringList files;
+
+    switch (mode)
+    {
+    case FileSelectOpen:
+    {
+        const QString file = QFileDialog::getOpenFileName(mainWindow, QString(), startPath, filter);
+
+        if (!file.isEmpty())
+        {
+            files << file;
+        }
+        break;
+    }
+
+    case FileSelectOpenMultiple:
+        files = QFileDialog::getOpenFileNames(mainWindow, QString(), startPath, filter);
+        break;
+
+#if (QTWEBENGINEWIDGETS_VERSION >= QT_VERSION_CHECK(6, 2, 0))
+    case FileSelectUploadFolder:
+    {
+        const QFileInfo startInfo(startPath);
+        const QString startDir = startInfo.isFile() ? startInfo.absolutePath() : startPath;
+        const QString folder = QFileDialog::getExistingDirectory(mainWindow, QString(), startDir);
+
+        if (!folder.isEmpty())
+        {
+            files << folder;
+        }
+        break;
+    }
+#endif
+
+#if (QTWEBENGINEWIDGETS_VERSION >= QT_VERSION_CHECK(6, 3, 0))
+    case FileSelectSave:
+    {
+        QString saveStartPath = startPath;
+
+        if (!oldFiles.isEmpty() && !QFileInfo::exists(oldFiles.first()))
+        {
+            const QString suggestedName = QFileInfo(oldFiles.first()).fileName();
+
+            if (!suggestedName.isEmpty())
+            {
+                const QFileInfo startInfo(startPath);
+                const QString startDir = startInfo.isFile() ? startInfo.absolutePath() : startPath;
+                saveStartPath = QDir(startDir).filePath(suggestedName);
+            }
+        }
+
+        const QString file = QFileDialog::getSaveFileName(mainWindow, QString(), saveStartPath, filter);
+
+        if (!file.isEmpty())
+        {
+            files << file;
+        }
+        break;
+    }
+#endif
+
+    default:
+        return QWebEnginePage::chooseFiles(mode, oldFiles, acceptedMimeTypes);
+    }
+
+    if (!files.isEmpty())
+    {
+        const QFileInfo chosen(files.first());
+        const QString folder = chosen.isDir() ? chosen.absoluteFilePath() : chosen.absolutePath();
+        UBSettings::settings()->lastImportFilePath->set(QVariant(folder));
+    }
+
+    return files;
 }
 
 #if (QTWEBENGINEWIDGETS_VERSION >= QT_VERSION_CHECK(6, 0, 0))

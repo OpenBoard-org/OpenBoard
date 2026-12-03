@@ -29,6 +29,8 @@
 #ifndef UBWEBENGINEVIEW_H
 #define UBWEBENGINEVIEW_H
 
+#include <QMargins>
+#include <QPointer>
 #include <QWebEngineView>
 
 class QMainWindow;
@@ -38,7 +40,26 @@ class UBWebEngineView : public QWebEngineView
     Q_OBJECT
 public:
     explicit UBWebEngineView(QWidget *parent = nullptr);
-    virtual ~UBWebEngineView() override = default;
+    ~UBWebEngineView() override;
+
+    /**
+     * Show a web page over an area of this view, as the main frame of a child
+     * view, so that it shows even if it refuses to be embedded in a frame.
+     * Returns false when the area is outside this view. The caller checks
+     * that the URL may be shown.
+     */
+    bool showWebPage(const QUrl& url, const QRect& area);
+
+    /**
+     * Move and resize the web page shown by showWebPage() without reloading it.
+     * Returns false when no page is shown or the area is outside this view.
+     */
+    bool setWebPageArea(const QRect& area);
+
+    /**
+     * Delete the view of the web page shown by showWebPage(), if any.
+     */
+    void hideWebPage();
 
 public slots:
     void inspectPage();
@@ -47,9 +68,12 @@ public slots:
 protected:
     void contextMenuEvent(QContextMenuEvent *event) override;
     QWebEngineView *createWindow(QWebEnginePage::WebWindowType type) override;
+    void resizeEvent(QResizeEvent* event) override;
 
 private:
     QMainWindow* mInspectorWindow;
+    QPointer<UBWebEngineView> mWebPageView;
+    QMargins mWebPageMargins;
 };
 
 #endif // UBWEBENGINEVIEW_H
