@@ -838,7 +838,7 @@ void UBGraphicsWidgetItem::registerAPI()
 
     if (!mUniboardAPI)
     {
-        mUniboardAPI = new UBWidgetUniboardAPI(scene(), this);
+        mUniboardAPI = new UBWidgetUniboardAPI(scene(), this, mWebEngineView);
         mWebEngineView->page()->webChannel()->registerObject("sankore", mUniboardAPI);
     }
     else

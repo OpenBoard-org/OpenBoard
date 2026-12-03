@@ -32,6 +32,7 @@
 
 #include <QtCore>
 #include <QGraphicsSceneDragDropEvent>
+#include <QPointer>
 
 #include "UBW3CWidgetAPI.h"
 #include "core/UBDownloadManager.h"
@@ -39,6 +40,7 @@
 class UBGraphicsScene;
 class UBGraphicsWidgetItem;
 class UBGraphicsW3CWidgetItem;
+class UBWebEngineView;
 
 class UBWidgetMessageAPI;
 class UBDatastoreAPI;
@@ -93,7 +95,7 @@ class UBWidgetUniboardAPI : public QObject
     Q_PROPERTY(bool isDarkMode READ isDarkMode NOTIFY themeChanged SCRIPTABLE true)
 
 public:
-        UBWidgetUniboardAPI(std::shared_ptr<UBGraphicsScene> pScene, UBGraphicsWidgetItem *widget = 0);
+        UBWidgetUniboardAPI(std::shared_ptr<UBGraphicsScene> pScene, UBGraphicsWidgetItem *widget = 0, UBWebEngineView* webView = nullptr);
         ~UBWidgetUniboardAPI();
 
         QObject* messages() const;
@@ -254,6 +256,27 @@ public:
         void sendFileMetadata(QString metaData);
 
 
+        /**
+         * Show a web page (http or https URL) over the area x, y, width, height of the widget
+         * (DOM coordinates), even if this page refuses to be displayed in a frame.
+         * Returns false when the URL or area is rejected or no web view is attached.
+         */
+        bool showWebPage(const QString& url, qreal x, qreal y, qreal width, qreal height);
+
+
+        /**
+         * Move and resize the web page shown by showWebPage without reloading it.
+         * Returns false when no page is shown, the area is rejected or no web view is attached.
+         */
+        bool setWebPageArea(qreal x, qreal y, qreal width, qreal height);
+
+
+        /**
+         * Hide the web page shown by showWebPage.
+         */
+        void hideWebPage();
+
+
         // widget download
         /**
          * If the widget support a the drop of an object it will notify sankore about this.
@@ -294,6 +317,9 @@ private:
         std::weak_ptr<UBGraphicsScene> mScene;
 
         UBGraphicsWidgetItem* mGraphicsWidget;
+
+        // View displaying the widget, which is not the view of mGraphicsWidget for a tool.
+        QPointer<UBWebEngineView> mWebView;
 
         bool mIsVisible;
 

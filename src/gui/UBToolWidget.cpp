@@ -234,7 +234,7 @@ void UBToolWidget::registerAPI()
 
     QWebChannel* channel = new QWebChannel(this);
     mWebView->page()->setWebChannel(channel);
-    mUniboardAPI = new UBWidgetUniboardAPI(UBApplication::boardController->activeScene(), mToolWidget);
+    mUniboardAPI = new UBWidgetUniboardAPI(UBApplication::boardController->activeScene(), mToolWidget, mWebView);
 
     channel->registerObject("sankore", mUniboardAPI);
 

@@ -45,6 +45,7 @@
 
 #include "domain/UBGraphicsScene.h"
 #include "domain/UBGraphicsWidgetItem.h"
+#include "domain/UBWebEngineView.h"
 
 #include "adaptors/UBThumbnailAdaptor.h"
 
@@ -82,10 +83,11 @@ const QString tMimeText = "text/plain";
 //Name of path inside widget to store objects
 const QString objectsPath = "objects";
 
-UBWidgetUniboardAPI::UBWidgetUniboardAPI(std::shared_ptr<UBGraphicsScene> pScene, UBGraphicsWidgetItem *widget)
+UBWidgetUniboardAPI::UBWidgetUniboardAPI(std::shared_ptr<UBGraphicsScene> pScene, UBGraphicsWidgetItem *widget, UBWebEngineView* webView)
     : QObject(pScene.get())
     , mScene(pScene)
     , mGraphicsWidget(widget)
+    , mWebView(webView)
     , mIsVisible(false)
     , mMessagesAPI(nullptr)
     , mDatastoreAPI(nullptr)
@@ -501,6 +503,67 @@ void UBWidgetUniboardAPI::sendFileMetadata(QString metaData)
         qmMetaDatas[keyElem.text()] = valueElem.text();
     }
     UBApplication::boardController->displayMetaData(qmMetaDatas);
+}
+
+static QRect clampWebPageArea(const UBWebEngineView* webView, qreal x, qreal y, qreal width, qreal height)
+{
+    if (!webView || !qIsFinite(x) || !qIsFinite(y) || !qIsFinite(width) || !qIsFinite(height)
+        || width <= 0 || height <= 0)
+    {
+        return QRect();
+    }
+
+    // Clamp in floating point before converting to integer coordinates to avoid overflow.
+    const QRectF clamped = QRectF(x, y, width, height).intersected(QRectF(webView->rect()));
+
+    if (clamped.isEmpty())
+    {
+        return QRect();
+    }
+
+    return clamped.toAlignedRect();
+}
+
+bool UBWidgetUniboardAPI::showWebPage(const QString& url, qreal x, qreal y, qreal width, qreal height)
+{
+    const QUrl webUrl(url);
+
+    // Accept only web pages, so that a widget can neither show local files
+    // nor run a script (javascript: URL) in the page already shown.
+    if (!webUrl.isValid() || webUrl.host().isEmpty()
+        || (webUrl.scheme() != QLatin1String("http") && webUrl.scheme() != QLatin1String("https")))
+    {
+        return false;
+    }
+
+    const QRect area = clampWebPageArea(mWebView.data(), x, y, width, height);
+
+    if (area.isEmpty())
+    {
+        return false;
+    }
+
+    return mWebView->showWebPage(webUrl, area);
+}
+
+bool UBWidgetUniboardAPI::setWebPageArea(qreal x, qreal y, qreal width, qreal height)
+{
+    const QRect area = clampWebPageArea(mWebView.data(), x, y, width, height);
+
+    if (area.isEmpty())
+    {
+        return false;
+    }
+
+    return mWebView->setWebPageArea(area);
+}
+
+void UBWidgetUniboardAPI::hideWebPage()
+{
+    if (mWebView)
+    {
+        mWebView->hideWebPage();
+    }
 }
 
 void UBWidgetUniboardAPI::enableDropOnWidget(bool enable, bool processFileDrop)
