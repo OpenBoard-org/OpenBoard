@@ -570,8 +570,11 @@ void UBDocument::scan(bool tocPresent)
 
     if (pages.isEmpty())
     {
+        // The page files may be out of reach only for a moment, e.g. on a network share: change
+        // nothing, so that the document is scanned again when it is loaded the next time.
         qWarning() << "No pages found - " << mProxy->persistencePath();
-        mProxy->setMetaData(UBSettings::documentName, UBPersistenceManager::tr("Broken - %1").arg(mProxy->documentFolderName()));
+        QApplication::restoreOverrideCursor();
+        return;
     }
 
     // create a list of page IDs and paths for background loading
@@ -718,6 +721,12 @@ bool UBDocument::copyPage(int fromIndex, UBDocument* to, int toIndex)
 
 void UBDocument::deleteUnreferencedAssets()
 {
+    if (pageCount() == 0)
+    {
+        // the pages were not found, so the referenced media assets are not known
+        return;
+    }
+
     // Go through the TOC and create a set of all referenced media assets.
     QSet<QString> referencedMediaAssets;
 
