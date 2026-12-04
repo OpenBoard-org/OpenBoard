@@ -75,5 +75,7 @@ private:
     QVersionNumber mVersion{DOCUMENT_TOC_VERSION};
     QVector<QVariantMap> mToc;
     int mNextAvailablePageId{0};
-    bool mModified{false};
+
+    // a TOC which was not loaded is not on disk yet, even without pages
+    bool mModified{true};
 };
