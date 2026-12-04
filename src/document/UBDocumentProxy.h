@@ -110,6 +110,10 @@ class UBDocumentProxy
         bool isInFavoriteList() const;
         void setIsInFavoristeList(bool isInFavoristeList);
 
+        // no page file was found when the folder of the document was scanned
+        bool pagesNotFound() const;
+        void setPagesNotFound(bool pagesNotFound);
+
     private:
 
         void init();
@@ -130,6 +134,8 @@ class UBDocumentProxy
        int mLastVisitedIndex;
 
        bool mIsInFavoriteList;
+
+       bool mPagesNotFound{false};
 };
 
 inline bool operator==(const UBDocumentProxy &proxy1, const UBDocumentProxy &proxy2)

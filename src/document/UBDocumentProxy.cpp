@@ -119,6 +119,16 @@ void UBDocumentProxy::setIsInFavoristeList(bool isInFavoriteList)
     mIsInFavoriteList = isInFavoriteList;
 }
 
+bool UBDocumentProxy::pagesNotFound() const
+{
+    return mPagesNotFound;
+}
+
+void UBDocumentProxy::setPagesNotFound(bool pagesNotFound)
+{
+    mPagesNotFound = pagesNotFound;
+}
+
 int UBDocumentProxy::pageDpi()
 {
     return mPageDpi;

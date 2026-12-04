@@ -404,6 +404,7 @@ class UBSettings : public QObject
         UBSetting* documentSortOrder;
         UBSetting* documentSplitterLeftSize;
         UBSetting* documentSplitterRightSize;
+        UBSetting* supportEmail;
         UBSetting* imageThumbnailWidth;
         UBSetting* videoThumbnailWidth;
         UBSetting* shapeThumbnailWidth;
