@@ -81,6 +81,9 @@ initializeVariables()
 
   DESCRIPTION="OpenBoard, an interactive white board application"
   VERSION=`cat $BUILD_DIR/version`
+  # dpkg sorts "1.7.8~rc.261127" before "1.7.8", but "1.7.8-rc.261127" after it:
+  # the package of a pre-release uses "~", so that the final release replaces it
+  PACKAGE_VERSION=`echo "$VERSION" | sed -E 's/-(a|b|rc)\./~\1./'`
   ARCHITECTURE=`cat buildContext`
 
 
@@ -363,7 +366,7 @@ cd $PROJECT_ROOT
 CONTROL_FILE="$BASE_WORKING_DIR/DEBIAN/control"
 
 echo "Package: ${APPLICATION_CODE}" > "$CONTROL_FILE"
-echo "Version: $VERSION" >> "$CONTROL_FILE"
+echo "Version: $PACKAGE_VERSION" >> "$CONTROL_FILE"
 echo "Section: education" >> "$CONTROL_FILE"
 echo "Priority: optional" >> "$CONTROL_FILE"
 echo "Architecture: $ARCHITECTURE" >> "$CONTROL_FILE"
@@ -462,7 +465,7 @@ cp "resources/images/${APPLICATION_NAME}.png" "$PACKAGE_DIRECTORY/${APPLICATION_
 # ----------------------------------------------------------------------------
 notifyProgress "Building package"
 mkdir -p "$PACKAGE_BUILD_DIR/linux"
-PACKAGE_NAME="${APPLICATION_NAME}_`lsb_release -is`_`lsb_release -rs`_${VERSION}_$ARCHITECTURE.deb"
+PACKAGE_NAME="${APPLICATION_NAME}_`lsb_release -is`_`lsb_release -rs`_${PACKAGE_VERSION}_$ARCHITECTURE.deb"
 PACKAGE_NAME=`echo "$PACKAGE_NAME" | awk '{print tolower($0)}'`
 
 dpkg -b "$BASE_WORKING_DIR" "$PACKAGE_BUILD_DIR/linux/$PACKAGE_NAME"
