@@ -30,6 +30,7 @@
 #include "UBSettings.h"
 
 #include <QtGui>
+#include <QStorageInfo>
 
 
 #include "frameworks/UBPlatformUtils.h"
@@ -109,6 +110,11 @@ QColor UBSettings::pageNavigationWidgetColor = QColor(Qt::white);
 QPointer<QSettings> UBSettings::sAppSettings = 0;
 QPointer<QSettings> UBSettings::sAdminSettings = 0;
 QPointer<QSettings> UBSettings::sPolicySettings = 0;
+
+// the data directory used in this session, and the decision taken when the configured one is not available
+static QString sDataDirPath;
+static bool sUseLocalDataDirectory = false;
+static bool sDataDirectoryDecisionPending = false;
 
 const int UBSettings::maxThumbnailWidth = 400;
 const int UBSettings::defaultThumbnailWidth = 150;
@@ -1165,25 +1171,177 @@ void UBSettings::setItalicFont(bool italic)
 }
 
 
+static QString localDataDirectory()
+{
+    QString dataDirPath = UBFileSystemUtils::normalizeFilePath(QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation));
+
+    if (qApp->organizationName().size() > 0)
+    {
+        dataDirPath.replace(qApp->organizationName() + "/", "");
+    }
+
+    return dataDirPath;
+}
+
+// true if the existing path is inside the given mount point, and this mount point is currently
+// the root of a mounted volume
+static bool isMountedAt(const QString& existingPath, const QString& mountPoint)
+{
+    const QFileInfo mountInfo(mountPoint);
+
+    if (!mountInfo.isDir())
+    {
+        return false;
+    }
+
+    const QStorageInfo volume(mountInfo.absoluteFilePath());
+
+    if (volume.isValid())
+    {
+        if (!volume.isReady() || !UBFileSystemUtils::isSamePath(volume.rootPath(), mountPoint))
+        {
+            return false;
+        }
+    }
+    else if (!QDir(mountInfo.absoluteFilePath()).isRoot())
+    {
+        // Qt cannot read the volume information of every drive (e.g. one created with subst):
+        // its root is then unknown, only the root of a drive can be such a mount point
+        return false;
+    }
+
+    return UBFileSystemUtils::isSamePath(existingPath, mountPoint) || UBFileSystemUtils::isInside(existingPath, mountPoint);
+}
+
+// True if the data directory can be used: part of its path exists, the directory can be read
+// if it exists and, if a mount point is given, this mount point is currently the root of a
+// mounted volume containing the directory. A share which is not mounted may leave an empty
+// local directory at its mount point; writing there would hide the documents once the share
+// is mounted again.
+static bool isReachable(const QString& dataDirectory, const QString& mountPoint)
+{
+    if (dataDirectory.isEmpty())
+    {
+        return false;
+    }
+
+    // Find the nearest existing directory: the data directory itself or a parent.
+    // Drive letters or shares which are not connected have no existing directory.
+    QString existingPath = dataDirectory;
+    const bool dataDirectoryExists = QDir(dataDirectory).exists();
+
+    while (!QDir(existingPath).exists())
+    {
+        const QString next = QFileInfo(existingPath).absolutePath();
+
+        if (next.isEmpty() || next == existingPath || QDir(existingPath).isRoot())
+        {
+            return false;
+        }
+
+        existingPath = next;
+    }
+
+    if (!mountPoint.isEmpty() && !isMountedAt(existingPath, mountPoint))
+    {
+        return false;
+    }
+
+    // A data directory which exists but cannot be read (e.g. access denied once the user's
+    // credentials to a share expired) would show an empty list of documents. If it does not
+    // exist yet, it is created: its parent only needs to exist.
+    return !dataDirectoryExists || UBPlatformUtils::canListDirectory(dataDirectory);
+}
+
+QString UBSettings::configuredDataDirectory()
+{
+    if (systemContains("App/DataDirectory"))
+    {
+        QString dataDirPath = systemValue("App/DataDirectory").toString();
+        dataDirPath = replaceWildcard(dataDirPath);
+        // remove trailing separators etc., so that the parent directory is determined correctly
+        return dataDirPath.isEmpty() ? dataDirPath : QDir::cleanPath(dataDirPath);
+    }
+
+    return QString();
+}
+
+bool UBSettings::isDataDirectoryAvailable(const QString& path)
+{
+    return isReachable(path, configuredDataDirectoryMountPoint());
+}
+
+QString UBSettings::configuredDataDirectoryMountPoint()
+{
+    QString mountPoint = systemValue("App/DataDirectoryMountPoint").toString();
+    mountPoint = replaceWildcard(mountPoint);
+    return mountPoint.isEmpty() ? mountPoint : QDir::cleanPath(mountPoint);
+}
+
+void UBSettings::useLocalDataDirectory()
+{
+    sUseLocalDataDirectory = true;
+    sDataDirPath.clear();
+}
+
+bool UBSettings::isUsingLocalDataDirectory()
+{
+    return sUseLocalDataDirectory;
+}
+
+void UBSettings::setDataDirectoryDecisionPending(bool pending)
+{
+    sDataDirectoryDecisionPending = pending;
+}
+
 QString UBSettings::userDataDirectory()
 {
-    static QString dataDirPath = "";
-    if(dataDirPath.isEmpty()){
-        if (systemContains("App/DataDirectory")) {
-            dataDirPath = systemValue("App/DataDirectory").toString();
-            dataDirPath = replaceWildcard(dataDirPath);
-
-            if(checkDirectory(dataDirPath))
-                return dataDirPath;
-            else
-                qCritical() << "Impossible to create datadirpath " << dataDirPath;
-
-        }
-        dataDirPath = UBFileSystemUtils::normalizeFilePath(QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation));
-        if (qApp->organizationName().size() > 0)
-            dataDirPath.replace(qApp->organizationName() + "/", "");
+    if (!sDataDirPath.isEmpty())
+    {
+        return sDataDirPath;
     }
-    return dataDirPath;
+
+    QString configured = configuredDataDirectory();
+
+    if (!configured.isEmpty() && !sUseLocalDataDirectory)
+    {
+        if (sDataDirectoryDecisionPending)
+        {
+            // the user is asked right now, do not access the (possibly blocking) path again
+            return localDataDirectory();
+        }
+
+        if (isDataDirectoryAvailable(configured))
+        {
+            if (checkDirectory(configured))
+            {
+                sDataDirPath = configured;
+                qInfo() << "Configured data directory:" << configured << "- used data directory:" << sDataDirPath;
+                return sDataDirPath;
+            }
+
+            // Cannot create the directory: switch explicitly to a local session, so that the
+            // user is warned (see UBApplication::exec) instead of silently using another location.
+            sUseLocalDataDirectory = true;
+            sDataDirPath = localDataDirectory();
+            qCritical() << "Impossible to create datadirpath" << configured << "- starting a local session in" << sDataDirPath;
+            return sDataDirPath;
+        }
+
+        // Do not silently fall back to another location: as long as no decision was taken
+        // (see UBApplication::checkDataDirectory), the local path is returned without caching.
+        // No logging here: the verbose message handler itself calls userDataDirectory().
+        return localDataDirectory();
+    }
+
+    sDataDirPath = localDataDirectory();
+
+    if (!configured.isEmpty())
+    {
+        qWarning() << "Configured data directory:" << configured << "- used data directory (local session):" << sDataDirPath;
+    }
+
+    return sDataDirPath;
 }
 
 

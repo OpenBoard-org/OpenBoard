@@ -142,6 +142,22 @@ class UBSettings : public QObject
 
         //user directories
         static QString userDataDirectory();
+
+        // DataDirectory configured in OpenBoard.config (wildcards replaced), empty if not configured
+        static QString configuredDataDirectory();
+        // DataDirectoryMountPoint configured in the admin or policy file (wildcards replaced), empty if
+        // the data directory is not on mounted storage
+        static QString configuredDataDirectoryMountPoint();
+        // true if part of the configured DataDirectory path exists and, if a mount point is configured,
+        // this mount point is currently the root of a mounted volume containing the data directory
+        // (not the empty directory left by a share which is not mounted)
+        static bool isDataDirectoryAvailable(const QString& path);
+        // use the local data directory for this session only instead of the configured one
+        static void useLocalDataDirectory();
+        static bool isUsingLocalDataDirectory();
+        // while the user is asked, userDataDirectory() must not access the configured path
+        static void setDataDirectoryDecisionPending(bool pending);
+
         static QString userDocumentDirectory();
         static QString userFavoriteListFilePath();
         static QString userTrashDirPath();
