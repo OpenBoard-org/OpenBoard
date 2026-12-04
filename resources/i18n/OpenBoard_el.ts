@@ -12,12 +12,12 @@
 <context>
     <name>BrowserWindow</name>
     <message>
-        <location filename="../../src/web/simplebrowser/browserwindow.cpp" line="151"/>
+        <location filename="../../src/web/simplebrowser/browserwindow.cpp" line="158"/>
         <source>Navigation</source>
         <translation>Πλοήγηση</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/browserwindow.cpp" line="179"/>
+        <location filename="../../src/web/simplebrowser/browserwindow.cpp" line="186"/>
         <source>Show downloads</source>
         <translation>Λήψεις</translation>
     </message>
@@ -168,7 +168,7 @@ Do you wish to override the security check and continue ?   </source>
     <name>MainWindow</name>
     <message>
         <location filename="../forms/mainWindow.ui" line="43"/>
-        <location filename="../forms/mainWindow.ui" line="657"/>
+        <location filename="../forms/mainWindow.ui" line="759"/>
         <source>Board</source>
         <translation>Πίνακας</translation>
     </message>
@@ -232,7 +232,7 @@ Do you wish to override the security check and continue ?   </source>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="280"/>
-        <location filename="../forms/mainWindow.ui" line="567"/>
+        <location filename="../forms/mainWindow.ui" line="669"/>
         <source>Previous Page</source>
         <translation>Προηγούμενη σελίδα</translation>
     </message>
@@ -248,7 +248,7 @@ Do you wish to override the security check and continue ?   </source>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="300"/>
-        <location filename="../forms/mainWindow.ui" line="587"/>
+        <location filename="../forms/mainWindow.ui" line="689"/>
         <source>Next Page</source>
         <translation>Επόμενη σελίδα</translation>
     </message>
@@ -281,137 +281,202 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Εξοδος</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="564"/>
+        <location filename="../forms/mainWindow.ui" line="567"/>
+        <location filename="../forms/mainWindow.ui" line="570"/>
+        <source>Color 6</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="573"/>
+        <source>6</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="585"/>
+        <location filename="../forms/mainWindow.ui" line="588"/>
+        <source>Color 7</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="591"/>
+        <source>7</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="603"/>
+        <location filename="../forms/mainWindow.ui" line="606"/>
+        <source>Color 8</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="609"/>
+        <source>8</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="621"/>
+        <location filename="../forms/mainWindow.ui" line="624"/>
+        <source>Color 9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="627"/>
+        <source>9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="639"/>
+        <location filename="../forms/mainWindow.ui" line="642"/>
+        <source>Color 10</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="645"/>
+        <source>0</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="654"/>
+        <source>Color Preferences</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="657"/>
+        <source>Open color preferences</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="666"/>
         <source>Back</source>
         <translation>Πίσω</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="575"/>
+        <location filename="../forms/mainWindow.ui" line="677"/>
         <source>Left</source>
         <translation>Αριστερά</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="584"/>
+        <location filename="../forms/mainWindow.ui" line="686"/>
         <source>Forward</source>
         <translation>Μπροστά</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="595"/>
+        <location filename="../forms/mainWindow.ui" line="697"/>
         <source>Right</source>
         <translation>Δεξιά</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="604"/>
+        <location filename="../forms/mainWindow.ui" line="706"/>
         <source>Reload</source>
         <translation>Επαναφόρτωση</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="621"/>
+        <location filename="../forms/mainWindow.ui" line="723"/>
         <source>Home</source>
         <translation>Αρχικη</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="633"/>
+        <location filename="../forms/mainWindow.ui" line="735"/>
         <source>Bookmarks</source>
         <translation>Σελιδοδείκτες</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="645"/>
+        <location filename="../forms/mainWindow.ui" line="747"/>
         <source>Bookmark</source>
         <translation>Σελιδοδείκτης</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="668"/>
+        <location filename="../forms/mainWindow.ui" line="770"/>
         <source>Ctrl+B</source>
         <translation>Ctrl+B</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="680"/>
+        <location filename="../forms/mainWindow.ui" line="782"/>
         <source>Erase</source>
         <translation>Σβήσιμο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="697"/>
+        <location filename="../forms/mainWindow.ui" line="799"/>
         <source>Preferences</source>
         <translation>Ρυθμίσεις</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="712"/>
+        <location filename="../forms/mainWindow.ui" line="814"/>
         <source>Library</source>
         <translation>Βιβλιοθήκη</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="718"/>
+        <location filename="../forms/mainWindow.ui" line="820"/>
         <source>Ctrl+L</source>
         <translation>Ctrl+L</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="750"/>
+        <location filename="../forms/mainWindow.ui" line="852"/>
         <source>Show Desktop</source>
         <translation>Εμφάνιση Επιφάνειας Εργασίας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="773"/>
+        <location filename="../forms/mainWindow.ui" line="875"/>
         <source>Bigger</source>
         <translation>Μεγέθυνση</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="784"/>
+        <location filename="../forms/mainWindow.ui" line="886"/>
         <source>Ctrl++</source>
         <translation>Ctrl++</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="793"/>
+        <location filename="../forms/mainWindow.ui" line="895"/>
         <source>Smaller</source>
         <translation>Σμίκρυνση</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="804"/>
+        <location filename="../forms/mainWindow.ui" line="906"/>
         <source>Ctrl+-</source>
         <translation>Ctrl+-</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="813"/>
+        <location filename="../forms/mainWindow.ui" line="915"/>
         <source>New Folder</source>
         <translation>Νέος φάκελος</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="830"/>
+        <location filename="../forms/mainWindow.ui" line="932"/>
         <source>New Document</source>
         <translation>Νέο έγγραφο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="847"/>
+        <location filename="../forms/mainWindow.ui" line="949"/>
         <source>Import</source>
         <translation>Εισαγωγή</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="864"/>
+        <location filename="../forms/mainWindow.ui" line="966"/>
         <source>Export</source>
         <translation>Εξαγωγή</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="881"/>
+        <location filename="../forms/mainWindow.ui" line="983"/>
         <source>Open in Board</source>
         <translation>Ανοιγμα στον Πίνακα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="892"/>
+        <location filename="../forms/mainWindow.ui" line="994"/>
         <source>Ctrl+O</source>
         <translation>Ctrl+O</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="901"/>
+        <location filename="../forms/mainWindow.ui" line="1003"/>
         <source>Duplicate</source>
         <translation>Αντίγραφο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="918"/>
+        <location filename="../forms/mainWindow.ui" line="1020"/>
         <source>Delete</source>
         <translation>Διαγραφή</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="929"/>
+        <location filename="../forms/mainWindow.ui" line="1031"/>
         <source>Del</source>
         <translation>Del</translation>
     </message>
@@ -420,183 +485,173 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Προσθήκη στο έγγραφο εργασίας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="941"/>
+        <location filename="../forms/mainWindow.ui" line="1043"/>
         <source>Add Selected Content to Open Document</source>
         <translation>Προσθήκη του επιλεγμένου περιεχομένου στο ανοιχτό έγγραφο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="955"/>
-        <location filename="../forms/mainWindow.ui" line="1414"/>
+        <location filename="../forms/mainWindow.ui" line="1057"/>
+        <location filename="../forms/mainWindow.ui" line="1364"/>
         <source>Add</source>
         <translation>Προσθήκη</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="972"/>
+        <location filename="../forms/mainWindow.ui" line="1074"/>
         <source>Rename</source>
         <translation>Μετονομασία</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="992"/>
-        <location filename="../forms/mainWindow.ui" line="1007"/>
+        <location filename="../forms/mainWindow.ui" line="1094"/>
+        <location filename="../forms/mainWindow.ui" line="1109"/>
         <source>Tools</source>
         <translation>Εργαλεία</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1030"/>
+        <location filename="../forms/mainWindow.ui" line="1132"/>
         <source>Multi Screen</source>
         <translation>Πολλαπλές οθόνες</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1042"/>
-        <location filename="../forms/mainWindow.ui" line="1045"/>
+        <location filename="../forms/mainWindow.ui" line="1144"/>
+        <location filename="../forms/mainWindow.ui" line="1147"/>
         <source>Wide Size (16/9)</source>
         <translation>Ευρεία οθόνη (16/9)</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1063"/>
-        <location filename="../forms/mainWindow.ui" line="1066"/>
+        <location filename="../forms/mainWindow.ui" line="1165"/>
+        <location filename="../forms/mainWindow.ui" line="1168"/>
         <source>Regular Size (4/3)</source>
         <translation>Κανονική οθόνη (4/3)</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1087"/>
-        <location filename="../forms/mainWindow.ui" line="1090"/>
+        <location filename="../forms/mainWindow.ui" line="1189"/>
+        <location filename="../forms/mainWindow.ui" line="1192"/>
         <source>Custom Size</source>
         <translation>Προσαρμοσμένο μέγεθος οθόνης</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1105"/>
+        <location filename="../forms/mainWindow.ui" line="1207"/>
         <source>Stop Loading</source>
         <translation>Διακοπή φόρτωσης</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1122"/>
+        <location filename="../forms/mainWindow.ui" line="1224"/>
         <source>Cut</source>
         <translation>Αποκοπή</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1134"/>
+        <location filename="../forms/mainWindow.ui" line="1236"/>
         <source>Copy</source>
         <translation>Αντιγραφή</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1146"/>
+        <location filename="../forms/mainWindow.ui" line="1248"/>
         <source>Paste</source>
         <translation>Επικόλληση</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1162"/>
+        <location filename="../forms/mainWindow.ui" line="1264"/>
         <source>Sleep</source>
         <translation>Αναστολή λειτουργίας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1178"/>
+        <location filename="../forms/mainWindow.ui" line="1280"/>
         <source>Virtual Keyboard</source>
         <translation>Εικονικό πληκτρολόγιο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1199"/>
-        <location filename="../forms/mainWindow.ui" line="1205"/>
         <source>Plain Light Background</source>
-        <translation>Ανοιχτόχρωμο παρασκήνιο</translation>
+        <translation type="vanished">Ανοιχτόχρωμο παρασκήνιο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1202"/>
-        <location filename="../forms/mainWindow.ui" line="1221"/>
-        <location filename="../forms/mainWindow.ui" line="1240"/>
-        <location filename="../forms/mainWindow.ui" line="1259"/>
         <source>Light</source>
-        <translation>Ανοιχτόχρωμο</translation>
+        <translation type="vanished">Ανοιχτόχρωμο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1218"/>
-        <location filename="../forms/mainWindow.ui" line="1224"/>
         <source>Grid Light Background</source>
-        <translation>Ανοιχτόχρωμο παρασκήνιο πλέγματος</translation>
+        <translation type="vanished">Ανοιχτόχρωμο παρασκήνιο πλέγματος</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1275"/>
-        <location filename="../forms/mainWindow.ui" line="1281"/>
         <source>Plain Dark Background</source>
-        <translation>Σκουρόχρωμο παρασκήνιο</translation>
+        <translation type="vanished">Σκουρόχρωμο παρασκήνιο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1278"/>
-        <location filename="../forms/mainWindow.ui" line="1297"/>
-        <location filename="../forms/mainWindow.ui" line="1316"/>
-        <location filename="../forms/mainWindow.ui" line="1335"/>
         <source>Dark</source>
-        <translation>Σκουρόχρωμο</translation>
+        <translation type="vanished">Σκουρόχρωμο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1294"/>
-        <location filename="../forms/mainWindow.ui" line="1300"/>
         <source>Grid Dark Background</source>
-        <translation>Σκουρόχρωμο παρασκήνιο πλέγματος</translation>
+        <translation type="vanished">Σκουρόχρωμο παρασκήνιο πλέγματος</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1350"/>
+        <location filename="../forms/mainWindow.ui" line="1300"/>
         <source>Podcast</source>
         <translation>Βίντεο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1366"/>
+        <location filename="../forms/mainWindow.ui" line="1316"/>
         <source>Record</source>
         <translation>Εγγραφή</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1369"/>
+        <location filename="../forms/mainWindow.ui" line="1319"/>
         <source>Start Screen Recording</source>
         <translation>Έναρξη εγγραφής οθόνης</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1378"/>
+        <location filename="../forms/mainWindow.ui" line="1328"/>
         <source>Erase Items</source>
         <translation>Σβήσιμο αντικειμένων</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1390"/>
-        <location filename="../forms/mainWindow.ui" line="1831"/>
+        <location filename="../forms/mainWindow.ui" line="1340"/>
+        <location filename="../forms/mainWindow.ui" line="1781"/>
         <source>Erase Annotations</source>
         <translation>Σβήσιμο σχολίων</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1402"/>
+        <location filename="../forms/mainWindow.ui" line="1352"/>
         <source>Clear Page</source>
         <translation>Καθαρισμός σελίδας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1430"/>
+        <location filename="../forms/mainWindow.ui" line="1380"/>
         <source>Pen</source>
         <translation>Πένα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1436"/>
+        <location filename="../forms/mainWindow.ui" line="1386"/>
         <source>Ctrl+P</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1843"/>
+        <location filename="../forms/mainWindow.ui" line="1793"/>
         <source>Check Update</source>
         <translation>Έλεγχος για ενημερώσεις</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1858"/>
+        <location filename="../forms/mainWindow.ui" line="1808"/>
         <source>Ctrl+H</source>
         <translation>Ctrl+H</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1972"/>
+        <location filename="../forms/mainWindow.ui" line="1873"/>
+        <location filename="../forms/mainWindow.ui" line="1876"/>
+        <source>Switch between light and dark background</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="1922"/>
         <source>Snap to grid</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1975"/>
+        <location filename="../forms/mainWindow.ui" line="1925"/>
         <source>Snap to grid and angle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1978"/>
+        <location filename="../forms/mainWindow.ui" line="1928"/>
         <source>Ctrl+S</source>
         <translation type="unfinished"></translation>
     </message>
@@ -604,34 +659,34 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="429"/>
         <location filename="../forms/mainWindow.ui" line="447"/>
         <location filename="../forms/mainWindow.ui" line="462"/>
-        <location filename="../forms/mainWindow.ui" line="1449"/>
+        <location filename="../forms/mainWindow.ui" line="1399"/>
         <source>Eraser</source>
         <translation>Γόμα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1468"/>
+        <location filename="../forms/mainWindow.ui" line="1418"/>
         <source>Marker</source>
         <translation>Μαρκαδόρος</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1487"/>
+        <location filename="../forms/mainWindow.ui" line="1437"/>
         <source>Selector</source>
         <translation>Επιλογέας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1506"/>
+        <location filename="../forms/mainWindow.ui" line="1456"/>
         <source>Hand</source>
         <translation>Χέρι</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="776"/>
-        <location filename="../forms/mainWindow.ui" line="1522"/>
+        <location filename="../forms/mainWindow.ui" line="878"/>
+        <location filename="../forms/mainWindow.ui" line="1472"/>
         <source>Zoom In</source>
         <translation>Μεγέθυνση</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="796"/>
-        <location filename="../forms/mainWindow.ui" line="1535"/>
+        <location filename="../forms/mainWindow.ui" line="898"/>
+        <location filename="../forms/mainWindow.ui" line="1485"/>
         <source>Zoom Out</source>
         <translation>Σμίκρυνση</translation>
     </message>
@@ -639,7 +694,7 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="366"/>
         <location filename="../forms/mainWindow.ui" line="381"/>
         <location filename="../forms/mainWindow.ui" line="396"/>
-        <location filename="../forms/mainWindow.ui" line="1567"/>
+        <location filename="../forms/mainWindow.ui" line="1517"/>
         <source>Line</source>
         <translation>Γραμμή</translation>
     </message>
@@ -669,22 +724,22 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Μεγάλη σβήστρα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="607"/>
+        <location filename="../forms/mainWindow.ui" line="709"/>
         <source>Reload Current Page</source>
         <translation>Επαναφόρτωση τρέχουσας σελίδας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="624"/>
+        <location filename="../forms/mainWindow.ui" line="726"/>
         <source>Load Home Page</source>
         <translation>Φόρτωση αρχικής σελίδας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="636"/>
+        <location filename="../forms/mainWindow.ui" line="738"/>
         <source>Show Bookmarks</source>
         <translation>Εμφάνιση σελιδοδεικτών</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="648"/>
+        <location filename="../forms/mainWindow.ui" line="750"/>
         <source>Add Bookmark</source>
         <translation>Προσθήκη σελιδοδείκτη</translation>
     </message>
@@ -693,17 +748,17 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Εμφάνιση Πίνακα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="683"/>
+        <location filename="../forms/mainWindow.ui" line="785"/>
         <source>Erase Content</source>
         <translation>Σβήσιμο περιεχομένου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="700"/>
+        <location filename="../forms/mainWindow.ui" line="802"/>
         <source>Display Preferences</source>
         <translation>Εμφάνιση ρυθμίσεων</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="715"/>
+        <location filename="../forms/mainWindow.ui" line="817"/>
         <source>Show Library</source>
         <translation>Εμφάνιση βιβλιοθήκης</translation>
     </message>
@@ -712,113 +767,113 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Εμφάνιση Επιφάνειας Εργασίας του υπολογιστή</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="764"/>
+        <location filename="../forms/mainWindow.ui" line="866"/>
         <source>Ctrl+Shift+H</source>
         <translation>Ctrl+Shift+H</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="816"/>
+        <location filename="../forms/mainWindow.ui" line="918"/>
         <source>Create a New Folder</source>
         <translation>Δημουργία νέου φακέλου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="833"/>
+        <location filename="../forms/mainWindow.ui" line="935"/>
         <source>Create a New Document</source>
         <translation>Δημιουργία νέου εγγράφου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="850"/>
+        <location filename="../forms/mainWindow.ui" line="952"/>
         <source>Import a Document</source>
         <translation>Εισαγωγή εγγράφου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="867"/>
+        <location filename="../forms/mainWindow.ui" line="969"/>
         <source>Export a Document</source>
         <translation>Εξαγωγή εγγράφου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="884"/>
+        <location filename="../forms/mainWindow.ui" line="986"/>
         <source>Open Page in Board</source>
         <translation>Ανοιγμα σελίδας στον Πίνακα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="904"/>
+        <location filename="../forms/mainWindow.ui" line="1006"/>
         <source>Duplicate Selected Content</source>
         <translation>Δημιουργία αντιγράφου του επιλεγμένου περιεχομένου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="921"/>
+        <location filename="../forms/mainWindow.ui" line="1023"/>
         <source>Delete Selected Content</source>
         <translation>Διαγραφή επιλεγμένου περιεχομένου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="958"/>
+        <location filename="../forms/mainWindow.ui" line="1060"/>
         <source>Add Content to Document</source>
         <translation>Προσθήκη περιεχομένου στο έγγραφο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="975"/>
+        <location filename="../forms/mainWindow.ui" line="1077"/>
         <source>Rename Content</source>
         <translation>Μετονομασία περιεχομένου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="995"/>
-        <location filename="../forms/mainWindow.ui" line="1010"/>
+        <location filename="../forms/mainWindow.ui" line="1097"/>
+        <location filename="../forms/mainWindow.ui" line="1112"/>
         <source>Display Tools</source>
         <translation>Εμφάνιση εργαλείων</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1048"/>
+        <location filename="../forms/mainWindow.ui" line="1150"/>
         <source>Use Document Wide Size (16/9)</source>
         <translation>Χρήση εγγράφου ευρείας οθόνης (16/9)</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1069"/>
+        <location filename="../forms/mainWindow.ui" line="1171"/>
         <source>Use Document Regular Size (4/3)</source>
         <translation>Χρήση εγγράφου κανονικής οθόνης (4/3)</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1093"/>
+        <location filename="../forms/mainWindow.ui" line="1195"/>
         <source>Use Custom Document Size</source>
         <translation>Χρήση εγγράφου προσαρμοσμένου μεγέθους</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1108"/>
+        <location filename="../forms/mainWindow.ui" line="1210"/>
         <source>Stop Loading Web Page</source>
         <translation>Διακοπή φόρτωσης ιστοσελίδας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1165"/>
+        <location filename="../forms/mainWindow.ui" line="1267"/>
         <source>Put Presentation to Sleep</source>
         <translation>Παρουσίαση σε αναστολή</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1181"/>
+        <location filename="../forms/mainWindow.ui" line="1283"/>
         <source>Display Virtual Keyboard</source>
         <translation>Εμφάνιση εικονικού πληκτρολογίου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1353"/>
+        <location filename="../forms/mainWindow.ui" line="1303"/>
         <source>Record Presentation to Video</source>
         <translation>Εγγραφή της παρουσίασης σε βίντεο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1381"/>
+        <location filename="../forms/mainWindow.ui" line="1331"/>
         <source>Erase All Items</source>
         <translation>Σβήσιμο όλων των αντικειμένων</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1393"/>
+        <location filename="../forms/mainWindow.ui" line="1343"/>
         <source>Erase All Annotations</source>
         <translation>Σβήσιμο όλων των σχολιασμών</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1405"/>
+        <location filename="../forms/mainWindow.ui" line="1355"/>
         <source>Clear All Elements</source>
         <translation>Καθαρισμός όλων των αντικειμένων</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1433"/>
+        <location filename="../forms/mainWindow.ui" line="1383"/>
         <source>Annotate Document</source>
         <translation>Σχολιασμός εγγράφου</translation>
     </message>
@@ -827,139 +882,139 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Ctrl+I</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1452"/>
+        <location filename="../forms/mainWindow.ui" line="1402"/>
         <source>Erase Annotation</source>
         <translation>Σβήσιμο σχολιασμού</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1455"/>
+        <location filename="../forms/mainWindow.ui" line="1405"/>
         <source>Ctrl+E</source>
         <translation>Ctrl+E</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1471"/>
+        <location filename="../forms/mainWindow.ui" line="1421"/>
         <source>Highlight </source>
         <translation>Επισήμανση </translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1474"/>
+        <location filename="../forms/mainWindow.ui" line="1424"/>
         <source>Ctrl+M</source>
         <translation>Ctrl+M</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1493"/>
+        <location filename="../forms/mainWindow.ui" line="1443"/>
         <source>Ctrl+F</source>
         <translation>Ctrl+F</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1509"/>
+        <location filename="../forms/mainWindow.ui" line="1459"/>
         <source>Scroll Page</source>
         <translation>Κύλιση σελίδας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1548"/>
+        <location filename="../forms/mainWindow.ui" line="1498"/>
         <source>Laser Pointer</source>
         <translation>Δείκτης λέιζερ</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1551"/>
+        <location filename="../forms/mainWindow.ui" line="1501"/>
         <source>Virtual Laser Pointer</source>
         <translation>Εικονικός δείκτης λέιζερ</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1554"/>
+        <location filename="../forms/mainWindow.ui" line="1504"/>
         <source>Ctrl+G</source>
         <translation>Ctrl+G</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1570"/>
+        <location filename="../forms/mainWindow.ui" line="1520"/>
         <source>Draw Lines</source>
         <translation>Σχεδίαση γραμμών</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1573"/>
+        <location filename="../forms/mainWindow.ui" line="1523"/>
         <source>Ctrl+J</source>
         <translation>Ctrl+J</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1586"/>
+        <location filename="../forms/mainWindow.ui" line="1536"/>
         <source>Text</source>
         <translation>Κείμενο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1589"/>
+        <location filename="../forms/mainWindow.ui" line="1539"/>
         <source>Write Text</source>
         <translation>Σύνταξη κειμένου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1592"/>
+        <location filename="../forms/mainWindow.ui" line="1542"/>
         <source>Ctrl+K</source>
         <translation>Ctrl+K</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1605"/>
+        <location filename="../forms/mainWindow.ui" line="1555"/>
         <source>Capture</source>
         <translation>Λήψη στιγμιότυπου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1617"/>
-        <location filename="../forms/mainWindow.ui" line="1620"/>
+        <location filename="../forms/mainWindow.ui" line="1567"/>
+        <location filename="../forms/mainWindow.ui" line="1570"/>
         <source>Add To Current Page</source>
         <translation>Προσθήκη στην τρέχουσα σελίδα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1623"/>
+        <location filename="../forms/mainWindow.ui" line="1573"/>
         <source>Add Item To Current Page</source>
         <translation>Προσθήκη αντικειμένου στην τρέχουσα σελίδα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1632"/>
+        <location filename="../forms/mainWindow.ui" line="1582"/>
         <source>Add To New Page</source>
         <translation>Προσθήκη σε νέα σελίδα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1635"/>
+        <location filename="../forms/mainWindow.ui" line="1585"/>
         <source>Add Item To New Page</source>
         <translation>Προσθήκη αντικειμένου σε νέα σελίδα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1644"/>
+        <location filename="../forms/mainWindow.ui" line="1594"/>
         <source>Add To Library</source>
         <translation>Προσθήκη στη βιβλιοθήκη</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1647"/>
+        <location filename="../forms/mainWindow.ui" line="1597"/>
         <source>Add Item To Library</source>
         <translation>Προσθήκη αντικειμένου στη βιβλιοθήκη</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1659"/>
+        <location filename="../forms/mainWindow.ui" line="1609"/>
         <source>Pages</source>
         <translation>Σελίδες</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1662"/>
-        <location filename="../forms/mainWindow.ui" line="1679"/>
+        <location filename="../forms/mainWindow.ui" line="1612"/>
+        <location filename="../forms/mainWindow.ui" line="1629"/>
         <source>Create a New Page</source>
         <translation>Δημιουργία νέας σελίδας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1676"/>
+        <location filename="../forms/mainWindow.ui" line="1626"/>
         <source>New Page</source>
         <translation>Νέα σελίδα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1688"/>
+        <location filename="../forms/mainWindow.ui" line="1638"/>
         <source>Duplicate Page</source>
         <translation>Δημιουργία αντιγράφου της σελίδας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1691"/>
+        <location filename="../forms/mainWindow.ui" line="1641"/>
         <source>Duplicate the Current Page</source>
         <translation>Δημιουργία αντιγράφου της τρέχουσας σελίδας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1700"/>
+        <location filename="../forms/mainWindow.ui" line="1650"/>
         <source>Import Page</source>
         <translation>Εισαγωγή σελίδας</translation>
     </message>
@@ -968,22 +1023,22 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Εισαγωγή εξωτερικής σελίδας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1718"/>
+        <location filename="../forms/mainWindow.ui" line="1668"/>
         <source>Pause</source>
         <translation>Παύση</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1721"/>
+        <location filename="../forms/mainWindow.ui" line="1671"/>
         <source>Pause Podcast Recording</source>
         <translation>Παύση εγγραφής βίντεο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1730"/>
+        <location filename="../forms/mainWindow.ui" line="1680"/>
         <source>Podcast Config</source>
         <translation>Ρύθμιση βίντεο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1733"/>
+        <location filename="../forms/mainWindow.ui" line="1683"/>
         <source>Configure Podcast Recording</source>
         <translation>Ρύθμιση εγγραφής βίντεο</translation>
     </message>
@@ -1004,38 +1059,38 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Λήψη διαδικτυακού περιεχομένου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1608"/>
-        <location filename="../forms/mainWindow.ui" line="1773"/>
+        <location filename="../forms/mainWindow.ui" line="1558"/>
+        <location filename="../forms/mainWindow.ui" line="1723"/>
         <source>Capture Part of the Screen</source>
         <translation>Λήψη στιγμιότυπου μέρους της οθόνης</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1770"/>
+        <location filename="../forms/mainWindow.ui" line="1720"/>
         <source>Custom Capture</source>
         <translation>Προσαρμοσμένη λήψη στιγμιότυπου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1785"/>
+        <location filename="../forms/mainWindow.ui" line="1735"/>
         <source>Capture a Window</source>
         <translation>Λήψη στιγμιότυπου ενός παραθύρου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1797"/>
+        <location filename="../forms/mainWindow.ui" line="1747"/>
         <source>Embed Web Content</source>
         <translation>Ενσωμάτωση διαδικτυακού περιεχομένου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1800"/>
+        <location filename="../forms/mainWindow.ui" line="1750"/>
         <source>Capture Embeddable Web Content</source>
         <translation>Λήψη στιγμιότυπου ενσωματωμένου διαδικτυακού περιεχομένου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1816"/>
+        <location filename="../forms/mainWindow.ui" line="1766"/>
         <source>Show Main Screen on Display Screen</source>
         <translation>Εμφάνιση κύριας οθόνης στην Οθόνη Προβολής</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1834"/>
+        <location filename="../forms/mainWindow.ui" line="1784"/>
         <source>Erase all Annotations</source>
         <translation>Σβήσιμο όλων των σχολιασμών</translation>
     </message>
@@ -1048,19 +1103,19 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Εισαγωγή προσομοίωσης eduMedia</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1782"/>
+        <location filename="../forms/mainWindow.ui" line="1732"/>
         <source>Window Capture</source>
         <translation>Λήψη στιγμιότυπου παραθύρου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1813"/>
+        <location filename="../forms/mainWindow.ui" line="1763"/>
         <source>Show on Display</source>
         <translation>Εμφάνιση στην Οθόνη</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="14"/>
-        <location filename="../forms/mainWindow.ui" line="727"/>
-        <location filename="../forms/mainWindow.ui" line="730"/>
+        <location filename="../forms/mainWindow.ui" line="829"/>
+        <location filename="../forms/mainWindow.ui" line="832"/>
         <source>OpenBoard</source>
         <translation>OpenBoard</translation>
     </message>
@@ -1070,65 +1125,61 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Εξοδος από το OpenBoard</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1852"/>
+        <location filename="../forms/mainWindow.ui" line="1802"/>
         <source>Hide OpenBoard</source>
         <translation>Απόκρυψη του OpenBoard</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1855"/>
+        <location filename="../forms/mainWindow.ui" line="1805"/>
         <source>Hide OpenBoard Application</source>
         <translation>Απόκρυψη της εφαρμογής OpenBoard</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1871"/>
+        <location filename="../forms/mainWindow.ui" line="1821"/>
         <source>Play</source>
         <translation>Αναπαραγωγή</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1883"/>
+        <location filename="../forms/mainWindow.ui" line="1833"/>
         <source>Erase Background</source>
         <translation>Σβήσιμο παρασκηνίου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1886"/>
+        <location filename="../forms/mainWindow.ui" line="1836"/>
         <source>Remove the backgound</source>
         <translation>Αφαίρεση παρασκηνίου</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1237"/>
-        <location filename="../forms/mainWindow.ui" line="1243"/>
         <source>Ruled Light Background</source>
-        <translation>Γραμμές σε ανοιχτόχρωμο παρασκήνιο</translation>
+        <translation type="vanished">Γραμμές σε ανοιχτόχρωμο παρασκήνιο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1313"/>
-        <location filename="../forms/mainWindow.ui" line="1319"/>
         <source>Ruled Dark Background</source>
-        <translation>Γραμμές σε σκουρόχρωμο παρασκήνιο</translation>
+        <translation type="vanished">Γραμμές σε σκουρόχρωμο παρασκήνιο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1490"/>
+        <location filename="../forms/mainWindow.ui" line="1440"/>
         <source>Select And Modify Objects</source>
         <translation>Επιλέξτε και τροποποιήστε αντικείμενα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1874"/>
+        <location filename="../forms/mainWindow.ui" line="1824"/>
         <source>Interact with items</source>
         <translation>Αλληλεπιδράστε με στοιχεία</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1895"/>
+        <location filename="../forms/mainWindow.ui" line="1845"/>
         <source>Open Tutorial</source>
         <translation>Ανοιγμα Οδηγού</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1898"/>
+        <location filename="../forms/mainWindow.ui" line="1848"/>
         <source>Open the tutorial web page</source>
         <translation>Ανοιγμα της σελίδας οδηγού</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1907"/>
-        <location filename="../forms/mainWindow.ui" line="1910"/>
+        <location filename="../forms/mainWindow.ui" line="1857"/>
+        <location filename="../forms/mainWindow.ui" line="1860"/>
         <source>Reset grid size</source>
         <translation>Επαναφορά μεγέθους πλέγματος</translation>
     </message>
@@ -1168,16 +1219,14 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Χρώμα 5</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1923"/>
-        <location filename="../forms/mainWindow.ui" line="1926"/>
         <source>Draw intermediate grid lines</source>
-        <translation>Σχεδίαση ενδιάμεσων γραμμών πλέγματος</translation>
+        <translation type="vanished">Σχεδίαση ενδιάμεσων γραμμών πλέγματος</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1742"/>
-        <location filename="../forms/mainWindow.ui" line="1745"/>
-        <location filename="../forms/mainWindow.ui" line="1758"/>
-        <location filename="../forms/mainWindow.ui" line="1761"/>
+        <location filename="../forms/mainWindow.ui" line="1692"/>
+        <location filename="../forms/mainWindow.ui" line="1695"/>
+        <location filename="../forms/mainWindow.ui" line="1708"/>
+        <location filename="../forms/mainWindow.ui" line="1711"/>
         <source>Capture Web Content</source>
         <translation>Λήψη στιγμιότυπου διαδικτυακού περιεχομένου</translation>
     </message>
@@ -1217,39 +1266,35 @@ Do you wish to override the security check and continue ?   </source>
         <translation>5</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="660"/>
+        <location filename="../forms/mainWindow.ui" line="762"/>
         <source>Board Mode</source>
         <translation>Λειτουργία Πίνακα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="753"/>
+        <location filename="../forms/mainWindow.ui" line="855"/>
         <source>Desktop</source>
         <translation>Επιφάνεια εργασίας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="756"/>
+        <location filename="../forms/mainWindow.ui" line="858"/>
         <source>Desktop Mode</source>
         <translation>Λειτουργία Επιφάνειας Εργασίας</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="938"/>
+        <location filename="../forms/mainWindow.ui" line="1040"/>
         <source>Add to document</source>
         <translation>Προσθήκη στο έγγραφο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1256"/>
-        <location filename="../forms/mainWindow.ui" line="1262"/>
         <source>Seyes ruled Light Background</source>
-        <translation>Γραμμές Seyes σε ανοιχτόχρωμο παρασκήνιο</translation>
+        <translation type="vanished">Γραμμές Seyes σε ανοιχτόχρωμο παρασκήνιο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1332"/>
-        <location filename="../forms/mainWindow.ui" line="1338"/>
         <source>Seyes ruled Dark Background</source>
-        <translation>Γραμμές Seyes σε σκουρόχρωμο παρασκήνιο</translation>
+        <translation type="vanished">Γραμμές Seyes σε σκουρόχρωμο παρασκήνιο</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1703"/>
+        <location filename="../forms/mainWindow.ui" line="1653"/>
         <source>Import one or more pages (supported formats : jpg, png, svg, ubz, pdf)</source>
         <translation>Εισαγωγή μιας ή περισσότερων σελίδων (υποστηριζόμενες μορφές : jpg, png, svg, ubz, pdf)</translation>
     </message>
@@ -1258,22 +1303,22 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="obsolete">Προσθήκη στα αγαπημένα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1942"/>
+        <location filename="../forms/mainWindow.ui" line="1892"/>
         <source>Add Document to favorites</source>
         <translation>Προσθήκη εγγράφου στα αγαπημένα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1956"/>
+        <location filename="../forms/mainWindow.ui" line="1906"/>
         <source>Hints and tips</source>
         <translation>Συμβουλές και κόλπα</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1959"/>
+        <location filename="../forms/mainWindow.ui" line="1909"/>
         <source>Open Hints and tips</source>
         <translation>Ανοιγμα συμβουλών και κόλπων</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1939"/>
+        <location filename="../forms/mainWindow.ui" line="1889"/>
         <source>Favorite</source>
         <translation>Αγαπημένα</translation>
     </message>
@@ -1309,14 +1354,12 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../../plugins/cffadaptor/src/UBCFFAdaptor.cpp" line="1181"/>
         <source>Element ID = </source>
-        <translation>Αναγνωριστικό στοιχείου = </translation>
+        <translation type="vanished">Αναγνωριστικό στοιχείου = </translation>
     </message>
     <message>
-        <location filename="../../plugins/cffadaptor/src/UBCFFAdaptor.cpp" line="1183"/>
         <source>Content is not supported in destination format.</source>
-        <translation>Το περιεχόμενο δεν υποστηριζεται στη μορφή προορισμού.</translation>
+        <translation type="vanished">Το περιεχόμενο δεν υποστηριζεται στη μορφή προορισμού.</translation>
     </message>
     <message>
         <source>Remove Page</source>
@@ -1327,59 +1370,53 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Θέλετε σίγουρα να αφαιρέσετε μια σελίδα από το επιλεγμένο έγγραφο &apos;%0&apos;;</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBSvgSubsetAdaptor.cpp" line="247"/>
         <source>Loading scene (%1/%2)</source>
-        <translation>Φόρτωση σκηνής (%1/%2)</translation>
+        <translation type="vanished">Φόρτωση σκηνής (%1/%2)</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBSceneCache.cpp" line="243"/>
         <source>Moving cached scenes (%1/%2)</source>
-        <translation>Μετακίνηση προσωρινά αποθηκευμένων σκηνών (%1/%2)</translation>
+        <translation type="vanished">Μετακίνηση προσωρινά αποθηκευμένων σκηνών (%1/%2)</translation>
     </message>
     <message>
         <source>Are you sure you want to remove page %1 ?</source>
         <translation type="vanished">Θέλετε σίγουρα να αφαιρέσετε τη σελίδα %1 ;</translation>
     </message>
-    <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="46"/>
-        <source>Common</source>
-        <translation type="unfinished"></translation>
-    </message>
 </context>
 <context>
     <name>TabWidget</name>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="123"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="124"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="126"/>
         <source>New &amp;Tab</source>
         <translation>Νέα &amp;Καρτέλα</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="126"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="130"/>
         <source>Clone Tab</source>
         <translation>Κλωνοποίηση καρτέλας</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="131"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="135"/>
         <source>&amp;Close Tab</source>
         <translation>&amp;Κλείσιμο καρτέλας</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="136"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="140"/>
         <source>Close &amp;Other Tabs</source>
         <translation>Κλείσιμο &amp;άλλων καρτελών</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="141"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="145"/>
         <source>Reload Tab</source>
         <translation>Επαναφόρτωση καρτέλας</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="149"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="153"/>
         <source>Reload All Tabs</source>
         <translation>Επαναφόρτωση όλων των καρτελών</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="223"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="227"/>
         <source>(Untitled)</source>
         <translation>(Χωρίς τίτλο)</translation>
     </message>
@@ -1387,19 +1424,63 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBApplication</name>
     <message>
+        <location filename="../../src/core/UBApplication.cpp" line="503"/>
+        <source>Data directory not available</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBApplication.cpp" line="504"/>
+        <source>The OpenBoard data directory is not available:
+%1
+
+OpenBoard will start automatically as soon as this location becomes available.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBApplication.cpp" line="507"/>
+        <source>You can also start OpenBoard locally for this session only, without access to your documents stored in this directory. Documents created in this session are stored on this computer only. The data directory is used again at the next start.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBApplication.cpp" line="511"/>
+        <source>Retry</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBApplication.cpp" line="512"/>
+        <source>Start locally</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBApplication.cpp" line="572"/>
+        <source>Local session</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../../src/core/UBApplication.cpp" line="573"/>
+        <source>OpenBoard is running locally for this session, without access to the configured data directory:
+%1
+
+Documents created in this session are stored on this computer in:
+%2
+
+The configured data directory is used again at the next start.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBApplication.cpp" line="727"/>
         <source>Page Size</source>
         <translation>Μέγεθος σελίδας</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBApplication.cpp" line="594"/>
+        <location filename="../../src/core/UBApplication.cpp" line="748"/>
         <source>Podcast</source>
         <translation>Βίντεο</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBApplication.cpp" line="358"/>
-        <location filename="../../src/core/UBApplication.cpp" line="404"/>
-        <location filename="../../src/core/UBApplication.cpp" line="649"/>
+        <location filename="../../src/core/UBApplication.cpp" line="377"/>
+        <location filename="../../src/core/UBApplication.cpp" line="423"/>
+        <location filename="../../src/core/UBApplication.cpp" line="804"/>
         <source>Cannot open your UBX file directly. Please import it in Documents mode instead</source>
         <translation>Δεν είναι δυνατό το απευθείας άνοιγμα του αρχείου UBX σας. Παρακαλώ εισάγετέ το στη λειτουργία Εγγράφων</translation>
     </message>
@@ -1407,27 +1488,27 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBApplicationController</name>
     <message>
-        <location filename="../../src/core/UBApplicationController.cpp" line="341"/>
+        <location filename="../../src/core/UBApplicationController.cpp" line="346"/>
         <source>Web</source>
         <translation>Διαδίκτυο</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBApplicationController.cpp" line="587"/>
+        <location filename="../../src/core/UBApplicationController.cpp" line="592"/>
         <source>New update available, would you go to the web page ?</source>
         <translation>Υπάρχουν νέες ενημερώσεις διαθέσιμες. Θέλετε να μεταβείτε στην ιστοσελίδα;</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBApplicationController.cpp" line="593"/>
+        <location filename="../../src/core/UBApplicationController.cpp" line="598"/>
         <source>No update available</source>
         <translation>Δεν υπάρχουν διαθέσιμες ενημερώσεις</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBApplicationController.cpp" line="587"/>
+        <location filename="../../src/core/UBApplicationController.cpp" line="592"/>
         <source>Update available</source>
         <translation>Υπάρχουν νέες ενημερώσεις</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBApplicationController.cpp" line="593"/>
+        <location filename="../../src/core/UBApplicationController.cpp" line="598"/>
         <source>Update</source>
         <translation>Ενημέρωση</translation>
     </message>
@@ -1435,98 +1516,98 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBBackgroundPalette</name>
     <message>
-        <location filename="../../src/gui/UBBackgroundPalette.cpp" line="49"/>
+        <location filename="../../src/gui/UBBackgroundPalette.cpp" line="59"/>
         <source>Grid size</source>
         <translation>Μέγεθος πλέγματος</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBBackgroundPalette.cpp" line="50"/>
+        <location filename="../../src/gui/UBBackgroundPalette.cpp" line="61"/>
+        <source>Switch background color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>Draw intermediate grid lines</source>
-        <translation>Σχεδίαση ενδιάμεσων γραμμών πλέγματος</translation>
+        <translation type="vanished">Σχεδίαση ενδιάμεσων γραμμών πλέγματος</translation>
     </message>
 </context>
 <context>
     <name>UBBoardController</name>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1294"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1232"/>
         <source>Downloading content %1 failed</source>
         <translation>Η λήψη περιεχομενου %1 απέτυχε</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1303"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1241"/>
         <source>Download finished</source>
         <translation>Η λήψη ολοκληρώθηκε</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1630"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1476"/>
         <source>Unknown tool type %1</source>
         <translation>Άγνωστο είδος εργαλείου %1</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1675"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1521"/>
         <source>Unknown content type %1</source>
         <translation>Αγνωστο είδος περιεχομενου %1</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="2791"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="2665"/>
         <source>Add Item</source>
         <translation>Προσθήκη αντικειμένου</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="2793"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="2667"/>
         <source>All Supported (%1)</source>
         <translation>Ολα τα υποστηριζόμενα (%1)</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="927"/>
         <source>Page %1 deleted</source>
-        <translation>Η σελίδα %1 διαγράφηκε</translation>
+        <translation type="vanished">Η σελίδα %1 διαγράφηκε</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1434"/>
-        <location filename="../../src/board/UBBoardController.cpp" line="1479"/>
-        <location filename="../../src/board/UBBoardController.cpp" line="2396"/>
-        <location filename="../../src/board/UBBoardController.cpp" line="2432"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1330"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1369"/>
         <source>Add file operation failed: file copying error</source>
         <translation>Η προσθήκη λειτουργίας στο αρχείο απέτυχε: σφάλμα αντιγραφής αρχείου</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="109"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="111"/>
         <source>Group</source>
         <translation>Ομαδοποίηση</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="110"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="112"/>
         <source>Ungroup</source>
         <translation>Κατάργηση ομαδοποίησης</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="486"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="558"/>
         <source>Saving document...</source>
         <translation>Αποθήκευση εγγράφου...</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="492"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="564"/>
         <source>Document has just been saved...</source>
         <translation>Το έγγραφό έχει αποθηκευτεί...</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="915"/>
         <source>Deleting page %1</source>
-        <translation>Διαγραφή σελίδας %1</translation>
+        <translation type="vanished">Διαγραφή σελίδας %1</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="362"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="368"/>
         <source>Color</source>
         <translation>Χρώμα</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1643"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1489"/>
         <source>Untitled</source>
         <translation>Χωρίς τίτλο</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1670"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1516"/>
         <source>Could not find document.</source>
         <translation>Το έγγραφο δεν βρέθηκε.</translation>
     </message>
@@ -1534,12 +1615,12 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBBoardPaletteManager</name>
     <message>
-        <location filename="../../src/board/UBBoardPaletteManager.cpp" line="934"/>
+        <location filename="../../src/board/UBBoardPaletteManager.cpp" line="886"/>
         <source>Error Adding Image to Library</source>
         <translation>Σφάλμα κατά την προσθήκη εικόνας στη βιβλιοθήκη</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardPaletteManager.cpp" line="929"/>
+        <location filename="../../src/board/UBBoardPaletteManager.cpp" line="881"/>
         <source>CapturedImage</source>
         <translation>Εικόνα από λήψη στιγμιότυπου</translation>
     </message>
@@ -1547,12 +1628,12 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBBoardView</name>
     <message>
-        <location filename="../../src/board/UBBoardView.cpp" line="1809"/>
+        <location filename="../../src/board/UBBoardView.cpp" line="1806"/>
         <source>Is it for Board or Widget ?</source>
         <translation>Είναι για Πίνακα ή Γραφικό στοιχείο ;</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardView.cpp" line="1810"/>
+        <location filename="../../src/board/UBBoardView.cpp" line="1807"/>
         <source>Are you trying to drop the object(s) inside the widget ?</source>
         <translation>Προσπαθείτε να ρίξετε το αντικείμενο(α) μέσα στο γραφικό στοιχείο ;</translation>
     </message>
@@ -1560,29 +1641,114 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBCachePropertiesWidget</name>
     <message>
-        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="81"/>
+        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="80"/>
         <source>Cache Properties</source>
         <translation>Ιδιότητες προβολέα</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="95"/>
+        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="94"/>
         <source>Color:</source>
         <translation>Χρώμα:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="106"/>
+        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="105"/>
         <source>Shape:</source>
         <translation>Σχήμα:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="125"/>
+        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="124"/>
         <source>Size:</source>
         <translation>Μέγεθος:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="136"/>
+        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="135"/>
         <source>Close</source>
         <translation>Κλείσιμο</translation>
+    </message>
+</context>
+<context>
+    <name>UBColorPreferencesDialog</name>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="73"/>
+        <source>Color Preferences</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="88"/>
+        <source>This setting applies to the pen and marker palettes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="96"/>
+        <source>Palette size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="122"/>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="141"/>
+        <source>Light background</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="123"/>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="142"/>
+        <source>Dark background</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="136"/>
+        <source>Reset pen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="139"/>
+        <source>Pen</source>
+        <translation type="unfinished">Πένα</translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="155"/>
+        <source>Reset marker</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="163"/>
+        <source>Marker opacity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="179"/>
+        <source>Marker</source>
+        <translation type="unfinished">Μαρκαδόρος</translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="196"/>
+        <source>When you switch between light and dark background in OpenBoard, each color is replaced by its counterpart so your annotations stay readable.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="207"/>
+        <source>Default settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="311"/>
+        <source>Select Pen Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="336"/>
+        <source>Select Marker Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="708"/>
+        <source>Color %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="710"/>
+        <source>Shortcut: %1</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1621,7 +1787,7 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBDocumentController</name>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="1997"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1872"/>
         <source>New Folder</source>
         <translation>Νέος φάκελος</translation>
     </message>
@@ -1630,124 +1796,124 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Σελίδα %1</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2169"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2044"/>
         <source>Add Folder of Images</source>
         <translation>Προσθήκη φακέλου εικόνων</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2170"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2045"/>
         <source>Add Images</source>
         <translation>Προσθήκη εικόνων</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2171"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2046"/>
         <source>Add Pages from File</source>
         <translation>Προσθήκη σελίδων από αρχείο</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2465"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2477"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3329"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2357"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2369"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3223"/>
         <source>Opening document in Board. Please wait...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2483"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3335"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2375"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3229"/>
         <source>Document opened successfully</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2537"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2429"/>
         <source>Duplicating Document %1</source>
         <translation>Δημιουργία αντιγράφου του εγγράφου %1</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2541"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2433"/>
         <source>Document %1 copied</source>
         <translation>Δημιουργήθηκε αντίγραφο του εγγράφου %1</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3228"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3122"/>
         <source>Open Supported File</source>
         <translation>Άνοιγμα υποστηριζόμενου αρχείου</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3156"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3243"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3050"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3137"/>
         <source>Importing file %1...</source>
         <translation>Εισαγωγή αρχείου %1...</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3165"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3260"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3059"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3154"/>
         <source>Failed to import file ... </source>
         <translation>Αποτυχία εισαγωγής αρχείου ... </translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3185"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3079"/>
         <source>Import all Images from Folder</source>
         <translation>Εισαγωγή όλων των εικόνων από φάκελο</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3729"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3730"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3750"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3751"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3619"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3620"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3640"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3641"/>
         <source>Delete</source>
         <translation>Διαγραφή</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3744"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3745"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3756"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3757"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3634"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3635"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3646"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3647"/>
         <source>Empty</source>
         <translation>Αδειασμα</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="1909"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3704"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3705"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3725"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3726"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3761"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3762"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1780"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3594"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3595"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3615"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3616"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3651"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3652"/>
         <source>Trash</source>
         <translation>Κάδος απορριμμάτων</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3439"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3333"/>
         <source>Open Document</source>
         <translation>Ανοιγμα εγγράφου</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3495"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3389"/>
         <source>Add all Images to Document</source>
         <translation>Προσθήκη όλων των εικόνων στο έγγραφο</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3496"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3390"/>
         <source>All Images (%1)</source>
         <translation>Ολες οι εικονες (%1)</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3517"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3411"/>
         <source>Selection does not contain any image files!</source>
         <translation>Η επιλογή δεν περιέχει αρχεία εικόνας!</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3206"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3100"/>
         <source>Folder does not contain any image files</source>
         <translation>Ο φάκελος δεν περιέχει αρχεία εικόνων</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="1910"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1781"/>
         <source>Untitled Documents</source>
         <translation>Εγγραφα χωρίς τίτλο</translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/document/UBDocumentController.cpp" line="2527"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2419"/>
         <source>duplicated %1 page</source>
         <comment>duplicated %1 pages</comment>
         <translation>
@@ -1756,7 +1922,7 @@ Do you wish to override the security check and continue ?   </source>
         </translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3440"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3334"/>
         <source>The document &apos;%1&apos; has been generated with a newer version of OpenBoard (%2). By opening it, you may lose some information. Do you want to proceed?</source>
         <translation>Το έγγραφο &apos;%1&apos; έχει δημιουργηθεί με μια νεότερη έκδοση του OpenBoard (%2). Αν το ανοίξετε, μπορεί να χάσετε κάποιες πληροφορίες. Θέλετε να συνεχίσετε;</translation>
     </message>
@@ -1769,165 +1935,191 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Ανανέωση προβολής μικρογραφιών εγγράφου (%1/%2)</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2584"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2476"/>
         <source>Complete deletion of %1 documents/folders</source>
         <translation>Οριστική διαγραφή %1 εγγράφων/φακέλων</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2585"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2477"/>
         <source>You are about to permanantly delete %1 documents and/or folders. Are you sure ?</source>
         <translation>Πρόκειται να διαγράψετε οριστικά %1 έγγραφα ή/και φακέλους. Είστε σίγουρος/η ;</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2669"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2561"/>
         <source>Complete deletion of folder &quot;%1&quot;</source>
         <translation>Οριστική διαγραφή του φακέλου &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2670"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2562"/>
         <source>You are about to permanantly delete folder &quot;%1&quot;. Are you sure ?</source>
         <translation>Πρόκειται να διαγράψετε οριστικά τον φάκελο &quot;%1&quot;. Είστε σίγουρος/η ;</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2675"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2567"/>
         <source>Complete deletion of document &quot;%1&quot;</source>
         <translation>Οριστική διαγραφή του εγγράφου &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2676"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2568"/>
         <source>You are about to permanantly delete document &quot;%1&quot;. Are you sure ?</source>
         <translation>Πρόκειται να διαγράψετε οριστικά το έγγραφο &quot;%1&quot;. Είστε σίγουρος/η ;</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2693"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2585"/>
         <source>Emptying My Documents</source>
         <translation>Αδειασμα του φακέλου Τα Εγγραφά μου</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2694"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2586"/>
         <source>You are about to entirely empty the folder &quot;My Documents&quot;. All your documents will be moved to trash. Are you sure ?</source>
         <translation>Πρόκειται να αδειάσετε εντελώς τον φάκελο &quot;Τα έγγραφά μου&quot;. Ολα τα έγγραφά σας θα μετακινηθούν στον κάδο απορριμμάτων. Είστε σίγουρος/η ;</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2730"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2622"/>
         <source>Emptying Trash</source>
         <translation>Αδειασμα κάδου απορριμμάτων</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2731"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2623"/>
         <source>You are about to entirely empty the trash. All documents and folders in it will be permanently deleted. Are you sure ?</source>
         <translation>Πρόκειται να αδειάσετε εντελώς τον κάδο απορριμμάτων. Ολα τα έγγραφα και οι φάκελοι σε αυτόν θα διαγραφούν οριστικά. Είστε σίγουρος/η ?</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2747"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2639"/>
         <source>Moving %1 elements to trash</source>
         <translation>Μετακίνηση %1 στοιχείων στον κάδο απορριμμάτων</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2748"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2640"/>
         <source>You are about to move %1 documents and/or folders to trash. Are you sure ?</source>
         <translation>Πρόκειται να μετακινήσετε %1 έγγραφα ή/και φακέλους στον κάδο απορριμμάτων. Είστε σίγουρος/η ;</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2756"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2648"/>
         <source>Move folder &quot;%1&quot;to trash</source>
         <translation>Μετακίνηση φακέλου &quot;%1&quot; στον κάδο απορριμμάτων</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2757"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2649"/>
         <source>You are about to move folder &quot;%1&quot; to trash. Are you sure ?</source>
         <translation>Πρόκειται να μετακινήσετε το φάκελο &quot;%1&quot; στον κάδο απορριμμάτων. Είστε σίγουρος/η ;</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2763"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2655"/>
         <source>Move document &quot;%1&quot;to trash</source>
         <translation>Μετακίνηση εγγράφου &quot;%1&quot; στον κάδο απορριμμάτων</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2764"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2656"/>
         <source>You are about to move document &quot;%1&quot; to trash. Are you sure ?</source>
         <translation>Πρόκειται να μετακινήσετε το έγγραφο &quot;%1&quot; στον κάδο απορριμμάτων. Είστε σίγουρος/η ;</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3116"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3010"/>
         <source>Open Supported File(s)</source>
         <translation>Ανοιγμα υποστηριζόμενου(ων) αρχείου(ων)</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="64"/>
+        <location filename="../../src/document/UBDocument.cpp" line="90"/>
         <source>Moving %1 pages of the document &quot;%2&quot; to trash</source>
         <translation>Μετακίνηση %1 σελίδων του εγγράφου &quot;%2&quot; στον κάδο απορριμμάτων</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="66"/>
+        <location filename="../../src/document/UBDocument.cpp" line="92"/>
         <source>You are about to move %1 pages of the document &quot;%2&quot; to trash. Are you sure ?</source>
         <translation>Πρόκειται να μετακινήσετε %1 σελίδες του εγγράφου &quot;%2&quot; στον κάδο απορριμμάτων. Είστε σίγουρος/η ?</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="73"/>
+        <location filename="../../src/document/UBDocument.cpp" line="99"/>
         <source>Remove page %1</source>
         <translation>Διαγραφή σελίδας %1</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="74"/>
+        <location filename="../../src/document/UBDocument.cpp" line="100"/>
         <source>You are about to remove page %1 of the document &quot;%2&quot;. Are you sure ?</source>
         <translation>Πρόκειται να διαγράψετε τη σελίδα %1 του εγγράφου &quot;%2&quot;. Είστε σίγουρος/η ;</translation>
+    </message>
+    <message>
+        <location filename="../../src/document/UBDocument.cpp" line="482"/>
+        <location filename="../../src/document/UBDocument.cpp" line="606"/>
+        <source>Scanning page %1 of %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/document/UBDocument.cpp" line="516"/>
+        <source>Scan terminated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/document/UBDocument.cpp" line="649"/>
+        <location filename="../../src/document/UBDocument.cpp" line="689"/>
+        <source>Scan completed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/document/UBDocument.cpp" line="751"/>
+        <source>Wait for the document scan to finish</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/document/UBDocument.cpp" line="761"/>
+        <source>Document scan finished</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>UBDocumentManager</name>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="77"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="76"/>
         <source>images</source>
         <translation>εικόνες</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="78"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="77"/>
         <source>videos</source>
         <translation>βίντεο</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="79"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="78"/>
         <source>objects</source>
         <translation>αντικείμενα</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="80"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="79"/>
         <source>widgets</source>
         <translation>γραφικά στοιχεία</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="134"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="129"/>
         <source>All supported files (*.%1)</source>
         <translation>Ολα τα υποστηριζόμενα αρχεία (*.%1)</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="219"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="337"/>
         <source>Creating %1 pages. Please wait...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="350"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="299"/>
         <source>File %1 saved</source>
         <translation>Το αρχείο %1 αποθηκεύτηκε</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="297"/>
         <source>Inserting page %1 of %2</source>
-        <translation>Εισαγωγή σελίδας %1 από %2</translation>
+        <translation type="vanished">Εισαγωγή σελίδας %1 από %2</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="234"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="206"/>
         <source>Import successful.</source>
         <translation>Η εισαγωγή έγινε με επιτυχία.</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="305"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="254"/>
         <source>Import of file %1 successful.</source>
         <translation>Η εισαγωγή του αρχείου %1 έγινε με επιτυχία.</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="255"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="226"/>
         <source>Importing file %1</source>
         <translation>Εισαγωγή αρχείου %1</translation>
     </message>
@@ -1956,7 +2148,7 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Αντικατάσταση</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="185"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="183"/>
         <source>The name %1 is allready used.
 Keeping this name will replace the document.
 Providing a new name will create a new document.</source>
@@ -1970,17 +2162,17 @@ Providing a new name will create a new document.</source>
         <translation>Μετονομασία</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="133"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="131"/>
         <source>Replace all</source>
         <translation>Αντικατάσταση όλων</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="134"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="132"/>
         <source>Skip</source>
         <translation>Παράλειψη</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="135"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="133"/>
         <source>Skip all</source>
         <translation>Παράλειψη όλων</translation>
     </message>
@@ -1988,20 +2180,19 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBDocumentTreeModel</name>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="394"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="388"/>
         <source>Trash</source>
         <translation>Κάδος απορριμμάτων</translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/document/UBDocumentController.cpp" line="749"/>
         <source>%1 pages copied</source>
-        <translation>
+        <translation type="vanished">
             <numerusform>%1 σελίδα αντιγράφηκε</numerusform>
             <numerusform>%1 σελίδες αντιγράφηκαν</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="390"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="384"/>
         <source>My documents</source>
         <translation>Τα έγγραφά μου</translation>
     </message>
@@ -2009,7 +2200,7 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBDocumentTreeView</name>
     <message numerus="yes">
-        <location filename="../../src/document/UBDocumentController.cpp" line="1690"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1576"/>
         <source>%1 pages copied</source>
         <translation>
             <numerusform>%1 σελίδα αντιγράφηκε</numerusform>
@@ -2017,7 +2208,7 @@ Providing a new name will create a new document.</source>
         </translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="1650"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1567"/>
         <source>Copying page %1/%2</source>
         <translation>Αντιγραφή σελίδας %1/%2</translation>
     </message>
@@ -2025,12 +2216,12 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBDownloadWidget</name>
     <message>
-        <location filename="../../src/gui/UBDownloadWidget.cpp" line="55"/>
+        <location filename="../../src/gui/UBDownloadWidget.cpp" line="56"/>
         <source>Downloading files</source>
         <translation>Λήψη αρχείων</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBDownloadWidget.cpp" line="74"/>
+        <location filename="../../src/gui/UBDownloadWidget.cpp" line="75"/>
         <source>Cancel</source>
         <translation>Ακυρο</translation>
     </message>
@@ -2070,7 +2261,7 @@ Providing a new name will create a new document.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/web/UBEmbedController.cpp" line="236"/>
+        <location filename="../../src/web/UBEmbedController.cpp" line="240"/>
         <source>Web</source>
         <translation>Διαδίκτυο</translation>
     </message>
@@ -2117,50 +2308,45 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBExportCFF</name>
     <message>
-        <location filename="../../src/adaptors/UBExportCFF.cpp" line="53"/>
         <source>Export to IWB</source>
-        <translation>Εξαγωγή σε IWB</translation>
+        <translation type="vanished">Εξαγωγή σε IWB</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportCFF.cpp" line="68"/>
         <source>Export as IWB File</source>
-        <translation>Εξαγωγή ως αρχείο IWB</translation>
+        <translation type="vanished">Εξαγωγή ως αρχείο IWB</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportCFF.cpp" line="75"/>
         <source>Exporting document...</source>
-        <translation>Εξαγωγή εγγράφου...</translation>
+        <translation type="vanished">Εξαγωγή εγγράφου...</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportCFF.cpp" line="81"/>
         <source>Export successful.</source>
-        <translation>Η εξαγωγή έγινε με επιτυχία.</translation>
+        <translation type="vanished">Η εξαγωγή έγινε με επιτυχία.</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportCFF.cpp" line="85"/>
         <source>Export failed.</source>
-        <translation>Η εξαγωγή απέτυχε.</translation>
+        <translation type="vanished">Η εξαγωγή απέτυχε.</translation>
     </message>
 </context>
 <context>
     <name>UBExportDocument</name>
     <message>
-        <location filename="../../src/adaptors/UBExportDocument.cpp" line="55"/>
+        <location filename="../../src/adaptors/UBExportDocument.cpp" line="57"/>
         <source>Page</source>
         <translation>Σελίδα</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocument.cpp" line="65"/>
+        <location filename="../../src/adaptors/UBExportDocument.cpp" line="67"/>
         <source>Export as UBZ File</source>
         <translation>Εξαγωγή ως αρχείο UBZ</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocument.cpp" line="104"/>
+        <location filename="../../src/adaptors/UBExportDocument.cpp" line="116"/>
         <source>Exporting %1 %2 of %3</source>
         <translation>Εξαγωγή %1 %2 από %3</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocument.cpp" line="116"/>
+        <location filename="../../src/adaptors/UBExportDocument.cpp" line="128"/>
         <source>Export to OpenBoard Format</source>
         <translation>Εξαγωγή σε μορφή OpenBoard</translation>
     </message>
@@ -2168,34 +2354,34 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBExportDocumentSetAdaptor</name>
     <message>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="99"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="100"/>
         <source>Exporting document...</source>
         <translation>Εξαγωγή εγγράφου...</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="103"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="104"/>
         <source>Export successful.</source>
         <translation>Η εξαγωγή έγινε με επιτυχία.</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="75"/>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="84"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="76"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="85"/>
         <source>Failed to export...</source>
         <translation>Η εξαγωγή απέτυχε...</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="78"/>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="91"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="79"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="92"/>
         <source>Export as UBX File</source>
         <translation>Εξαγωγή ως αρχείο UBX</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="107"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="108"/>
         <source>Export failed.</source>
         <translation>Η εξαγωγή απέτυχε.</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="153"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="154"/>
         <source>Export to OpenBoard UBX Format</source>
         <translation>Εξαγωγή σε μορφή OpenBoard UBX</translation>
     </message>
@@ -2203,18 +2389,18 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBExportFullPDF</name>
     <message>
-        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="185"/>
+        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="191"/>
         <source>Export as PDF File</source>
         <translation>Εξαγωγή ως αρχείο PDF</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="363"/>
+        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="376"/>
         <source>Export to PDF</source>
         <translation>Εξαγωγή σε PDF</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="313"/>
-        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="327"/>
+        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="326"/>
+        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="340"/>
         <source>The original PDF imported in OpenBoard seems not valid and could not be merged with your annotations. Please repair it and then reimport it in OpenBoard. The current export will be done with detailed (heavy) images of the pages of the original PDF instead, to avoid complete export failure.</source>
         <translation>Το αρχικό PDF που εισήχθη στο OpenBoard δεν φαίνεται έγκυρο και δεν ήταν δυνατή η συγχώνευσή του με τους σχολιασμούς σας. Παρακαλώ διορθώστε το και ύστερα εισάγετέ το ξανά στο OpenBoard. Η τρέχουσα εξαγωγή θα γίνει με (εξαιρετικά) λεπτομερείς εικόνες των σελίδων του αρχικού PDF, για να αποφευχθεί η πλήρης αποτυχία εξαγωγής.</translation>
     </message>
@@ -2222,17 +2408,17 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBExportPDF</name>
     <message>
-        <location filename="../../src/adaptors/UBExportPDF.cpp" line="67"/>
+        <location filename="../../src/adaptors/UBExportPDF.cpp" line="64"/>
         <source>Export as PDF File</source>
         <translation>Εξαγωγή ως αρχείο PDF</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportPDF.cpp" line="105"/>
+        <location filename="../../src/adaptors/UBExportPDF.cpp" line="109"/>
         <source>Exporting page %1 of %2</source>
         <translation>Εξαγωγή σελίδας %1 από %2</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportPDF.cpp" line="165"/>
+        <location filename="../../src/adaptors/UBExportPDF.cpp" line="169"/>
         <source>Export to PDF</source>
         <translation>Εξαγωγή σε PDF</translation>
     </message>
@@ -2291,42 +2477,42 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBFeaturesActionBar</name>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="71"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="70"/>
         <source>Add to favorites</source>
         <translation>Προσθήκη στα αγαπημένα</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="73"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="72"/>
         <source>Share</source>
         <translation>Διαμοιρασμός</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="74"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="73"/>
         <source>Search</source>
         <translation>Αναζήτηση</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="76"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="75"/>
         <source>Delete</source>
         <translation>Διαγραφή</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="77"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="76"/>
         <source>Back to folder</source>
         <translation>Επιστροφή στον φάκελο</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="72"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="71"/>
         <source>Remove from favorites</source>
         <translation>Αφαίρεση από τα αγαπημένα</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="78"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="77"/>
         <source>Create new folder</source>
         <translation>Δημουργία νέου φακέλου</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="75"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="74"/>
         <source>Rescan file system</source>
         <translation>Επανασάρωση συστήματος αρχείων</translation>
     </message>
@@ -2334,59 +2520,61 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBFeaturesController</name>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="915"/>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="1044"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="949"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="1075"/>
         <source>ImportedImage</source>
         <translation>Εισηγμένη εικόνα</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="337"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="376"/>
         <source>Audios</source>
         <translation>Ηχοι</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="338"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="377"/>
         <source>Movies</source>
         <translation>Ταινίες</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="339"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="378"/>
         <source>Pictures</source>
         <translation>Εικόνες</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="341"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="379"/>
         <source>Interactivities</source>
         <translation>Διαδραστικά εφαρμογίδια</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="342"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="380"/>
         <source>Applications</source>
         <translation>Εφαρμογές</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="343"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="381"/>
         <source>Shapes</source>
         <translation>Σχήματα</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="344"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="382"/>
         <source>Favorites</source>
         <translation>Αγαπημένα</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="345"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="383"/>
         <source>Web search</source>
         <translation>Διαδικτυακή αναζήτηση</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="347"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="385"/>
         <source>Trash</source>
         <translation>Κάδος απορριμμάτων</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="741"/>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="747"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="781"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="781"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="781"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="787"/>
         <source>Web</source>
         <translation type="unfinished">Διαδίκτυο</translation>
     </message>
@@ -2394,17 +2582,17 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBFeaturesNewFolderDialog</name>
     <message>
-        <location filename="../../src/gui/UBFeaturesWidget.cpp" line="657"/>
+        <location filename="../../src/gui/UBFeaturesWidget.cpp" line="653"/>
         <source>Accept</source>
         <translation>Αποδοχή</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesWidget.cpp" line="658"/>
+        <location filename="../../src/gui/UBFeaturesWidget.cpp" line="654"/>
         <source>Cancel</source>
         <translation>Ακυρο</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesWidget.cpp" line="659"/>
+        <location filename="../../src/gui/UBFeaturesWidget.cpp" line="655"/>
         <source>Enter a new folder name</source>
         <translation>Εισαγωγή νέου ονόματος φακέλου</translation>
     </message>
@@ -2415,6 +2603,14 @@ Providing a new name will create a new document.</source>
         <location filename="../../src/gui/UBFeaturesWidget.cpp" line="762"/>
         <source>Loading </source>
         <translation>Φόρτωση </translation>
+    </message>
+</context>
+<context>
+    <name>UBFloatingPalette</name>
+    <message>
+        <location filename="../../src/gui/UBFloatingPalette.cpp" line="350"/>
+        <source>Close</source>
+        <translation type="unfinished">Κλείσιμο</translation>
     </message>
 </context>
 <context>
@@ -2438,27 +2634,27 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBGraphicsItemDelegate</name>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="788"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="782"/>
         <source>Locked</source>
         <translation>Κλειδωμένο</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="795"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="789"/>
         <source>Visible on Extended Screen</source>
         <translation>Ορατό σε Εκταταμένη Οθόνη</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="811"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="805"/>
         <source>Set as background</source>
         <translation>Ορισμός ως παρασκήνιο</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="821"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="815"/>
         <source>Web Inspector</source>
         <translation>Επιθεωρητής Ιστού</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="803"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="797"/>
         <source>Hide on Extended Screen when selected</source>
         <translation>Απόκρυψη σε Εκτεταμένη Οθόνη όταν είναι επιλεγμένο</translation>
     </message>
@@ -2481,23 +2677,23 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBGraphicsMediaItem</name>
     <message>
-        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="490"/>
+        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="484"/>
         <source>Media resource couldn&apos;t be resolved</source>
         <translation>Δεν ήταν δυνατή η ανάλυση του πόρου μέσων</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="493"/>
+        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="487"/>
         <source>Unsupported media format</source>
         <translation>Μη υποστηριζόμενη μορφή πολυμέσων</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="497"/>
+        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="491"/>
         <source>Media playback service not found</source>
         <translation>Δεν βρέθηκε υπηρεσία αναπαραγωγής πολυμέσων</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="500"/>
-        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="503"/>
+        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="494"/>
+        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="497"/>
         <source>Media error: </source>
         <translation>Σφάλμα πολυμέσων: </translation>
     </message>
@@ -2513,8 +2709,8 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBGraphicsRuler</name>
     <message>
-        <location filename="../../src/tools/UBGraphicsRuler.cpp" line="167"/>
-        <location filename="../../src/tools/UBGraphicsRuler.cpp" line="171"/>
+        <location filename="../../src/tools/UBGraphicsRuler.cpp" line="166"/>
+        <location filename="../../src/tools/UBGraphicsRuler.cpp" line="170"/>
         <source>use arrow keys for precise moves</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2543,8 +2739,8 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBGraphicsTriangle</name>
     <message>
-        <location filename="../../src/tools/UBGraphicsTriangle.cpp" line="449"/>
-        <location filename="../../src/tools/UBGraphicsTriangle.cpp" line="453"/>
+        <location filename="../../src/tools/UBGraphicsTriangle.cpp" line="447"/>
+        <location filename="../../src/tools/UBGraphicsTriangle.cpp" line="451"/>
         <source>use arrow keys for precise moves</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2552,15 +2748,14 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBGraphicsW3CWidgetItem</name>
     <message>
-        <location filename="../../src/domain/UBGraphicsWidgetItem.cpp" line="1248"/>
         <source>Web</source>
-        <translation>Διαδίκτυο</translation>
+        <translation type="vanished">Διαδίκτυο</translation>
     </message>
 </context>
 <context>
     <name>UBGraphicsWidgetItem</name>
     <message>
-        <location filename="../../src/domain/UBGraphicsWidgetItem.cpp" line="837"/>
+        <location filename="../../src/domain/UBGraphicsWidgetItem.cpp" line="792"/>
         <source>Loading ...</source>
         <translation>Φόρτωση ...</translation>
     </message>
@@ -2581,33 +2776,24 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBImportCFF</name>
     <message>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="81"/>
         <source>Common File Format (</source>
-        <translation>Συνηθισμένη μορφή αρχείου (</translation>
+        <translation type="vanished">Συνηθισμένη μορφή αρχείου (</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="103"/>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="246"/>
         <source>Importing file %1...</source>
-        <translation>Εισαγωγή αρχείου %1...</translation>
+        <translation type="vanished">Εισαγωγή αρχείου %1...</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="117"/>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="262"/>
         <source>Import of file %1 failed.</source>
-        <translation>Η εισαγωγή του αρχείου %1 απέτυχε.</translation>
+        <translation type="vanished">Η εισαγωγή του αρχείου %1 απέτυχε.</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="133"/>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="290"/>
         <source>Import successful.</source>
-        <translation>Η εισαγωγή έγινε με επιτυχία.</translation>
+        <translation type="vanished">Η εισαγωγή έγινε με επιτυχία.</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="139"/>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="295"/>
         <source>Import failed.</source>
-        <translation>Η εισαγωγή απέτυχε.</translation>
+        <translation type="vanished">Η εισαγωγή απέτυχε.</translation>
     </message>
 </context>
 <context>
@@ -2699,7 +2885,7 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBKeyboardPalette</name>
     <message>
-        <location filename="../../src/gui/UBKeyboardPalette_linux.cpp" line="173"/>
+        <location filename="../../src/gui/UBKeyboardPalette_linux.cpp" line="68"/>
         <location filename="../../src/gui/UBKeyboardPalette_win.cpp" line="87"/>
         <source>Enter</source>
         <translation>Εισαγωγή</translation>
@@ -2708,17 +2894,17 @@ Providing a new name will create a new document.</source>
 <context>
     <name>UBMainWindow</name>
     <message>
-        <location filename="../../src/gui/UBMainWindow.cpp" line="205"/>
+        <location filename="../../src/gui/UBMainWindow.cpp" line="200"/>
         <source>Yes</source>
         <translation>Ναι</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBMainWindow.cpp" line="206"/>
+        <location filename="../../src/gui/UBMainWindow.cpp" line="201"/>
         <source>No</source>
         <translation>Όχι</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBMainWindow.cpp" line="231"/>
+        <location filename="../../src/gui/UBMainWindow.cpp" line="226"/>
         <source>Ok</source>
         <translation>Εντάξει</translation>
     </message>
@@ -2801,37 +2987,36 @@ Do you want to ignore these errors for this host?</source>
 <context>
     <name>UBPersistenceManager</name>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="266"/>
+        <location filename="../../src/core/UBPersistenceManager.cpp" line="264"/>
         <source>Retrieved - %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="280"/>
+        <location filename="../../src/document/UBDocument.cpp" line="574"/>
         <source>Broken - %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="748"/>
+        <location filename="../../src/core/UBPersistenceManager.cpp" line="740"/>
         <source>(copy)</source>
         <translation>(αντιγραφή)</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="1419"/>
+        <location filename="../../src/core/UBPersistenceManager.cpp" line="1123"/>
         <source>Document Repository Loss</source>
         <translation>Απώλεια αποθετηρίου του εγγράφου</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="1419"/>
+        <location filename="../../src/core/UBPersistenceManager.cpp" line="1123"/>
         <source>OpenBoard has lost access to the document repository &apos;%1&apos;. Unfortunately the application must shut down to avoid data corruption. Latest changes may be lost as well.</source>
         <translation>Το OpenBoard έχασε την πρόσβαση στο αποθετήριο εγγράφων &apos;%1&apos;. Δυστυχώς, η εφαρμογή πρέπει να τερματιστεί για να αποφευχθεί η καταστροφή των δεδομένων. Οι τελευταίες αλλαγές μπορεί επίσης να χαθούν.</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="1172"/>
         <source>Renaming pages (%1/%2)</source>
-        <translation>Μετονομασία σελίδων (%1/%2)</translation>
+        <translation type="vanished">Μετονομασία σελίδων (%1/%2)</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="227"/>
+        <location filename="../../src/core/UBPersistenceManager.cpp" line="219"/>
         <source>Retrieving all your documents (found : %1)</source>
         <translation>Ανάκτηση όλων των εγγράφων σας (βρέθηκαν : %1)</translation>
     </message>
@@ -2839,32 +3024,32 @@ Do you want to ignore these errors for this host?</source>
 <context>
     <name>UBPlatformUtils</name>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="462"/>
-        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="429"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="476"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="446"/>
         <source>English</source>
         <translation>Αγγλικά</translation>
     </message>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="463"/>
-        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="430"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="477"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="447"/>
         <source>Russian</source>
         <translation>Ρωσικά</translation>
     </message>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="464"/>
-        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="433"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="478"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="450"/>
         <source>German</source>
         <translation>Γερμανικά</translation>
     </message>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="465"/>
-        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="431"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="479"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="448"/>
         <source>French</source>
         <translation>Γαλλικά</translation>
     </message>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="466"/>
-        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="432"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="480"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="449"/>
         <source>Swiss French</source>
         <translation>Γαλλικά της Ελβετίας</translation>
     </message>
@@ -2872,77 +3057,77 @@ Do you want to ignore these errors for this host?</source>
 <context>
     <name>UBPodcastController</name>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="399"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="406"/>
         <source>Failed to start encoder ...</source>
         <translation>Αποτυχία έναρξης του κωδικοποιητή...</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="404"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="411"/>
         <source>No Podcast encoder available ...</source>
         <translation>Δεν υπάρχει διαθέσιμος κωδικοποιητής βίντεο...</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="531"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="549"/>
         <source>Part %1</source>
         <translation>Μέρος %1</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="682"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="751"/>
         <source>on your desktop ...</source>
         <translation>στην επιφάνεια εργασίας σας...</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="686"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="755"/>
         <source>in folder %1</source>
         <translation>στον φάκελο %1</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="689"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="758"/>
         <source>Podcast created %1</source>
         <translation>Ποσοστό δημιουργίας βίντεο %1</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="708"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="777"/>
         <source>Podcast recording error (%1)</source>
         <translation>Σφάλμα εγγραφής βίντεο (%1)</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="860"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="936"/>
         <source>Default Audio Input</source>
         <translation>Προκαθορισμένα δεδομένα εισόδου για τον ήχο</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="863"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="939"/>
         <source>No Audio Recording</source>
         <translation>Χωρίς εγγραφή ήχου</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="902"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="978"/>
         <source>Small</source>
         <translation>Μικρό</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="903"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="979"/>
         <source>Medium</source>
         <translation>Μεσαίο</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="904"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="980"/>
         <source>Full</source>
         <translation>Πλήρες</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="939"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="1015"/>
         <source>Publish to Intranet</source>
         <translation>Δημοσίευση στο διαδίκτυο</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="946"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="1022"/>
         <source>Publish to Youtube</source>
         <translation>Δημοσίευση στο Youtube</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="371"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="378"/>
         <source>OpenBoard Cast</source>
         <translation>OpenBoard Cast</translation>
     </message>
@@ -2950,25 +3135,66 @@ Do you want to ignore these errors for this host?</source>
 <context>
     <name>UBPreferencesController</name>
     <message>
-        <location filename="../../src/core/UBPreferencesController.cpp" line="155"/>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="139"/>
+        <source>Mouse button already in use</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="164"/>
+        <source>Stylus button already in use</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="286"/>
         <source>version: </source>
         <translation>έκδοση: </translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPreferencesController.cpp" line="284"/>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="404"/>
         <source>Marker is pressure sensitive</source>
         <translation>Ο μαρκαδόρος είναι ευαίσθητος στην πίεση</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPreferencesController.cpp" line="113"/>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="443"/>
+        <source>Key sequence already in use</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="179"/>
         <source>Use all available displays</source>
         <translation>Χρήση όλων των διαθέσιμων οθονών</translation>
     </message>
 </context>
 <context>
+    <name>UBPreferredBackgroundWidget</name>
+    <message>
+        <location filename="../../src/gui/UBPreferredBackgroundWidget.cpp" line="142"/>
+        <source>Delete background</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/UBPreferredBackgroundWidget.cpp" line="143"/>
+        <source>Do you want to delete the background</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>UBScreenLayoutPreview</name>
+    <message>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="1051"/>
+        <source>No displays detected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="1066"/>
+        <source>Invalid display layout</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>UBSettings</name>
     <message>
-        <location filename="../../src/core/UBSettings.cpp" line="1022"/>
+        <location filename="../../src/core/UBSettings.cpp" line="1393"/>
         <source>My Movies</source>
         <translation>Οι ταινίες μου</translation>
     </message>
@@ -2976,195 +3202,196 @@ Do you want to ignore these errors for this host?</source>
 <context>
     <name>UBShortcutManager</name>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="120"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="61"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="135"/>
         <source>Common</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="136"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="156"/>
         <source>Board</source>
         <translation type="unfinished">Πίνακας</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="151"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="170"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="173"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="171"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="190"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="193"/>
         <source>Stylus Palette</source>
         <translation type="unfinished">Παλέτα εργαλείων</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="175"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="195"/>
         <source>Lines and colours</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="189"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="214"/>
         <source>Background</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="201"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="220"/>
         <source>Podcast</source>
         <translation type="unfinished">Βίντεο</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="224"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="243"/>
         <source>First scene</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="225"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="244"/>
         <source>Show first scene</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="231"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="250"/>
         <source>Last scene</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="232"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="251"/>
         <source>Show last scene</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="259"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="278"/>
         <source>Zoom reset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="260"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="279"/>
         <source>Reset zoom factor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="266"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="285"/>
         <source>Scroll left</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="267"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="286"/>
         <source>Scroll page left</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="273"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="292"/>
         <source>Scroll right</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="274"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="293"/>
         <source>Scroll page right</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="280"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="299"/>
         <source>Scroll up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="281"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="300"/>
         <source>Scroll page up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="287"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="306"/>
         <source>Scroll down</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="288"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="307"/>
         <source>Scroll page down</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="293"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="312"/>
         <source>Built-in (not editable)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="466"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="485"/>
         <source>Command</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="469"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="488"/>
         <source>Description</source>
         <translation type="unfinished">Περιγραφή</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="472"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="491"/>
         <source>Key Sequence</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="475"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="494"/>
         <source>Mouse Button</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="478"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="497"/>
         <source>Tablet Button</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="629"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="650"/>
         <source>Left</source>
         <comment>MouseButton</comment>
         <translation type="unfinished">Αριστερά</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="630"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="651"/>
         <source>Right</source>
         <comment>MouseButton</comment>
         <translation type="unfinished">Δεξιά</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="631"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="652"/>
         <source>Middle</source>
         <comment>MouseButton</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="632"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="653"/>
         <source>Back</source>
         <comment>MouseButton</comment>
         <translation type="unfinished">Πίσω</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="633"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="654"/>
         <source>Forward</source>
         <comment>MouseButton</comment>
         <translation type="unfinished">Μπροστά</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="634"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="655"/>
         <source>Task</source>
         <comment>MouseButton</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="635"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="636"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="637"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="638"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="639"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="640"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="641"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="642"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="643"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="644"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="645"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="646"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="647"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="648"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="649"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="650"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="651"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="652"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="653"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="654"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="655"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="656"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="657"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="658"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="659"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="660"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="661"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="662"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="663"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="664"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="665"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="666"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="667"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="668"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="669"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="670"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="671"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="672"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="673"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="674"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="675"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="676"/>
         <source>Extra</source>
         <comment>MouseButton</comment>
         <translation type="unfinished"></translation>
@@ -3173,34 +3400,20 @@ Do you want to ignore these errors for this host?</source>
 <context>
     <name>UBStartupHintsPalette</name>
     <message>
-        <location filename="../../src/gui/UBStartupHintsPalette.cpp" line="67"/>
+        <location filename="../../src/gui/UBStartupHintsPalette.cpp" line="69"/>
         <source>Visible next time</source>
         <translation>Εμφάνιση την επόμενη φορά</translation>
     </message>
 </context>
 <context>
-    <name>UBTeacherBarWidget</name>
-    <message>
-        <source></source>
-        <translation></translation>
-    </message>
-</context>
-<context>
     <name>UBThumbnailAdaptor</name>
     <message>
-        <location filename="../../src/adaptors/UBThumbnailAdaptor.cpp" line="74"/>
         <source>Generating preview thumbnails ...</source>
-        <translation>Δημιουργία μικρογραφιών προεπισκόπησης ...</translation>
+        <translation type="vanished">Δημιουργία μικρογραφιών προεπισκόπησης ...</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBThumbnailAdaptor.cpp" line="80"/>
         <source>%1 thumbnails generated ...</source>
-        <translation>Δημιουργήθηκαν %1 μικρογραφίες...</translation>
-    </message>
-    <message>
-        <location filename="../../src/adaptors/UBThumbnailAdaptor.cpp" line="128"/>
-        <source>Loading thumbnails (%1 pages)</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">Δημιουργήθηκαν %1 μικρογραφίες...</translation>
     </message>
     <message>
         <source>Loading thumbnail (%1/%2)</source>
@@ -3430,7 +3643,7 @@ Please reboot the application to access the updated documents.</source>
 <context>
     <name>UBZLayerController</name>
     <message>
-        <location filename="../../src/domain/UBGraphicsScene.cpp" line="205"/>
+        <location filename="../../src/domain/UBGraphicsScene.cpp" line="204"/>
         <source>Bottom layer limit reached</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3472,66 +3685,74 @@ Please reboot the application to access the updated documents.</source>
 <context>
     <name>WebPage</name>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="110"/>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="119"/>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="136"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="114"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="123"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="140"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="144"/>
         <source>Certificate Error</source>
         <translation>Σφάλμα πιστοποιητικού</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="159"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="163"/>
         <source>Enter username and password for &quot;%1&quot; at %2</source>
         <translation>Εισάγετε όνομα χρήστη και κωδικό πρόσβασης για &quot;%1&quot; στο %2</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="177"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="194"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="205"/>
         <source>Allow %1 to access your location information?</source>
         <translation>Να επιτρέπεται στο %1 να έχει πρόσβαση στις πληροφορίες τοποθεσίας;</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="179"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="182"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="207"/>
         <source>Allow %1 to access your microphone?</source>
         <translation>Να επιτρέπεται στο %1 να έχει πρόσβαση στο μικρόφωνό σας;</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="181"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="184"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="209"/>
         <source>Allow %1 to access your webcam?</source>
         <translation>Να επιτρέπεται στο %1 να έχει πρόσβαση στην κάμερά σας;</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="183"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="186"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="211"/>
         <source>Allow %1 to access your microphone and webcam?</source>
         <translation>Να επιτρέπεται στο %1 να έχει πρόσβαση στην κάμερα και το μικρόφωνο σας;</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="185"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="192"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="213"/>
         <source>Allow %1 to lock your mouse cursor?</source>
         <translation>Να επιτρέπεται στο %1 να κλειδώνει τον δείκτη του ποντικιού σας;</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="187"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="188"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="215"/>
         <source>Allow %1 to capture video of your desktop?</source>
         <translation>Να επιτρέπεται στο %1 να καταγράφει βίντεο από την επιφάνεια εργασίας;</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="189"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="190"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="217"/>
         <source>Allow %1 to capture audio and video of your desktop?</source>
         <translation>Να επιτρέπεται στο %1 να καταγράφει βίντεο και ήχο από την επιφάνεια εργασίας;</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="202"/>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="249"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="230"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="246"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="294"/>
         <source>Permission Request</source>
         <translation>Αίτημα άδειας</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="230"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="275"/>
         <source>Connect to proxy &quot;%1&quot; using:</source>
         <translation>Σύνδεση σε διακομιστή μεσολάβησης (proxy) &quot;%1&quot; με χρήση:</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="250"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="295"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation>Να επιτραπεί στο %1 να ανοίξει και τους %2 συνδέσμους;</translation>
     </message>
@@ -3584,12 +3805,12 @@ Do you want to reload the page ?</source>
 <context>
     <name>XPDFRenderer</name>
     <message>
-        <location filename="../../src/pdf/XPDFRenderer.cpp" line="334"/>
+        <location filename="../../src/pdf/XPDFRenderer.cpp" line="313"/>
         <source>Processing...</source>
         <translation>Επεξεργασία...</translation>
     </message>
     <message>
-        <location filename="../../src/pdf/XPDFRenderer.cpp" line="79"/>
+        <location filename="../../src/pdf/XPDFRenderer.cpp" line="81"/>
         <source>an error occured while trying to open the PDF file</source>
         <translation>παρουσιάστηκε σφάλμα κατά την προσπάθεια ανοίγματος του αρχείου PDF</translation>
     </message>
@@ -3658,52 +3879,49 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>brushProperties</name>
     <message>
-        <location filename="../forms/brushProperties.ui" line="98"/>
         <source>Opacity</source>
-        <translation>Διαφάνεια</translation>
+        <translation type="vanished">Διαφάνεια</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="167"/>
         <source>On Light Background</source>
-        <translation>Σε ανοιχτόχρωμο παρασκήνιο</translation>
+        <translation type="vanished">Σε ανοιχτόχρωμο παρασκήνιο</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="228"/>
         <source>On Dark Background</source>
-        <translation>Σε σκουρόχρωμο παρασκήνιο</translation>
+        <translation type="vanished">Σε σκουρόχρωμο παρασκήνιο</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="276"/>
+        <location filename="../forms/brushProperties.ui" line="32"/>
         <source>Line Width</source>
         <translation>Πλάτος γραμμής</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="336"/>
+        <location filename="../forms/brushProperties.ui" line="92"/>
         <source>Medium</source>
         <translation>Μέτριο</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="362"/>
+        <location filename="../forms/brushProperties.ui" line="118"/>
         <source>Strong</source>
         <translation>Μεγάλο</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="454"/>
+        <location filename="../forms/brushProperties.ui" line="210"/>
         <source>Fine</source>
         <translation>Κανονικό</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="53"/>
+        <location filename="../forms/brushProperties.ui" line="247"/>
         <source>Pen is Pressure Sensitive</source>
         <translation>Η πένα είναι ευαίσθητη στην πίεση</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="504"/>
+        <location filename="../forms/brushProperties.ui" line="297"/>
         <source>Show preview circle from</source>
         <translation>Προεπισκόπιση κύκλου από</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="514"/>
+        <location filename="../forms/brushProperties.ui" line="307"/>
         <source>px</source>
         <translation>px</translation>
     </message>
@@ -3759,9 +3977,14 @@ p, li { white-space: pre-wrap; }
         <translation>Αλφαβητική σειρά</translation>
     </message>
     <message>
-        <location filename="../forms/documents.ui" line="130"/>
+        <location filename="../forms/documents.ui" line="114"/>
         <source>Sort Order</source>
         <translation>Σειρά ταξινόμησης</translation>
+    </message>
+    <message>
+        <location filename="../forms/documents.ui" line="135"/>
+        <source>filter the documents</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3772,97 +3995,167 @@ p, li { white-space: pre-wrap; }
         <translation>Ρυθμίσεις</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="48"/>
+        <location filename="../forms/preferences.ui" line="45"/>
         <source>Default Settings</source>
         <translation>Προκαθορισμένες ρυθμίσεις</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="70"/>
+        <location filename="../forms/preferences.ui" line="64"/>
         <source>Close</source>
         <translation>Κλείσιμο</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="89"/>
+        <location filename="../forms/preferences.ui" line="83"/>
         <source>Display</source>
         <translation>Εμφάνιση</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="992"/>
+        <location filename="../forms/preferences.ui" line="1007"/>
         <source>Show Page with External Browser</source>
         <translation>Εμφάνιση της σελίδας με εξωτερικό περιηγητή</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="196"/>
+        <location filename="../forms/preferences.ui" line="184"/>
         <source>Virtual Keyboard</source>
         <translation>Εικονικό πληκτρολόγιο</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="389"/>
+        <location filename="../forms/preferences.ui" line="362"/>
         <source>Positioned at the Top (recommended for tablets)</source>
         <translation>Τοποθετημένη στο επάνω μέρος (ενδείκνυται για tablets)</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="382"/>
+        <location filename="../forms/preferences.ui" line="355"/>
         <source>Positioned at the Bottom (recommended for white boards)</source>
         <translation>Τοποθετημένη στο κάτω μέρος (ενδείκνυται για διαδραστικούς πίνακες)</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="373"/>
+        <location filename="../forms/preferences.ui" line="346"/>
         <source>Display Text Under Button</source>
         <translation>Εμφάνιση κειμένου κάτω από το πλήκτρο</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="429"/>
+        <location filename="../forms/preferences.ui" line="399"/>
         <source>Stylus Palette</source>
         <translation>Παλέτα εργαλείων</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="455"/>
+        <location filename="../forms/preferences.ui" line="425"/>
         <source>Horizontal</source>
         <translation>Οριζόντια</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="465"/>
+        <location filename="../forms/preferences.ui" line="435"/>
         <source>Vertical</source>
         <translation>Κάθετα</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="3212"/>
+        <location filename="../forms/preferences.ui" line="532"/>
+        <source>Theme:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="540"/>
+        <source>Auto</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="545"/>
+        <source>Light</source>
+        <translation type="unfinished">Ανοιχτόχρωμο</translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="550"/>
+        <source>Dark</source>
+        <translation type="unfinished">Σκουρόχρωμο</translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1109"/>
+        <source>Shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1115"/>
+        <source>Filter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1186"/>
+        <source>Active keyboard shortcuts without pressing Ctrl key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1198"/>
+        <source>Shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1209"/>
+        <source>Key Sequence</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1226"/>
+        <source>Mouse Button</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1240"/>
+        <source>Stylus Button</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1281"/>
+        <source>Reset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1288"/>
+        <source>Abort</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1298"/>
+        <source>Record</source>
+        <translation type="unfinished">Εγγραφή</translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="3426"/>
         <source>About</source>
         <translation>Σχετικά</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="3261"/>
+        <location filename="../forms/preferences.ui" line="3475"/>
         <source>Software Update</source>
         <translation>Ενημέρωση λογισμικού</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="3276"/>
+        <location filename="../forms/preferences.ui" line="3490"/>
         <source>Check software update at launch</source>
         <translation>Ελεγχος για ενημέρωση του λογισμικού κατά το άνοιγμα της εφαρμογής</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="984"/>
+        <location filename="../forms/preferences.ui" line="999"/>
         <source>Internet</source>
         <translation>Διαδίκτυο</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="1013"/>
+        <location filename="../forms/preferences.ui" line="1028"/>
         <source>Home Page:</source>
         <translation>Αρχική σελίδα:</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="351"/>
+        <location filename="../forms/preferences.ui" line="327"/>
         <source>Toolbar</source>
         <translation>Εργαλειοθήκη</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="938"/>
+        <location filename="../forms/preferences.ui" line="950"/>
         <source>Pen</source>
         <translation>Πένα</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="955"/>
+        <location filename="../forms/preferences.ui" line="973"/>
         <source>Marker</source>
         <translation>Μαρκαδόρος</translation>
     </message>
@@ -3872,22 +4165,22 @@ p, li { white-space: pre-wrap; }
         <translation>έκδοση : …</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="1103"/>
+        <location filename="../forms/preferences.ui" line="1317"/>
         <source>Licences</source>
         <translation>Αδειες</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="972"/>
+        <location filename="../forms/preferences.ui" line="987"/>
         <source>Network</source>
         <translation>Δίκτυο</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="647"/>
+        <location filename="../forms/preferences.ui" line="678"/>
         <source>Show internal web page content on secondary screen or projector</source>
         <translation>Εμφάνιση περιεχομένου εσωτερικής ιστοσελίδας στη δευτερεύουσα οθόνη ή τον προτζέκτορα</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="611"/>
+        <location filename="../forms/preferences.ui" line="604"/>
         <source>Multi display</source>
         <translation>Πολλαπλές οθόνες</translation>
     </message>
@@ -3896,68 +4189,68 @@ p, li { white-space: pre-wrap; }
         <translation type="vanished">Εναλλαγή οθόνης χειρισμού και οθόνης προβολής</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="537"/>
+        <location filename="../forms/preferences.ui" line="498"/>
         <source>Mode</source>
         <translation>Λειτουργία</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="545"/>
+        <location filename="../forms/preferences.ui" line="506"/>
         <source>Mode to start in:</source>
         <translation>Λειτουργια κατά την έναρξη:</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="553"/>
+        <location filename="../forms/preferences.ui" line="514"/>
         <source>Board</source>
         <translation>Πίνακας</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="558"/>
+        <location filename="../forms/preferences.ui" line="519"/>
         <source>Desktop</source>
         <translation>Επιφάνεια εργασίας</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="1020"/>
+        <location filename="../forms/preferences.ui" line="1035"/>
         <source>Proxy User:</source>
         <translation>Χρήστης εξουσιοδοτημένου διακομιστή:</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="1048"/>
+        <location filename="../forms/preferences.ui" line="1063"/>
         <source>Pass:</source>
         <translation>Κωδικός πρόσβασης:</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="3104"/>
+        <location filename="../forms/preferences.ui" line="3318"/>
         <source>Credits</source>
         <translation>Εύσημα</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="815"/>
+        <location filename="../forms/preferences.ui" line="845"/>
         <source>On Dark Background</source>
         <translation>Σε σκουρόχρωμο παρασκήνιο</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="761"/>
-        <location filename="../forms/preferences.ui" line="876"/>
+        <location filename="../forms/preferences.ui" line="797"/>
+        <location filename="../forms/preferences.ui" line="894"/>
         <source>Opacity</source>
         <translation>Διαφάνεια</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="700"/>
+        <location filename="../forms/preferences.ui" line="748"/>
         <source>On Light Background</source>
         <translation>Σε ανοιχτόχρωμο παρασκήνιο</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="207"/>
+        <location filename="../forms/preferences.ui" line="195"/>
         <source>Built-in virtual keyboard button size:</source>
         <translation>Μέγεθος κουμπιών ενσωματωμένου εικονικού πληκτρολογίου:</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="214"/>
+        <location filename="../forms/preferences.ui" line="202"/>
         <source>Use system keyboard (recommended)</source>
         <translation>Χρήση πληκτρολογίου συστήματος (προτείνεται)</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="673"/>
+        <location filename="../forms/preferences.ui" line="707"/>
         <source>Grid</source>
         <translation>Πλέγμα</translation>
     </message>
@@ -3970,22 +4263,22 @@ p, li { white-space: pre-wrap; }
         <translation type="vanished">Ελεγχος εάν τα δεδομένα Open-Sankoré μπορούν να εισαχθούν κατά την εκκίνηση</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="267"/>
+        <location filename="../forms/preferences.ui" line="249"/>
         <source>Documents Mode</source>
         <translation>Λειτουργία εγγράφων</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="281"/>
+        <location filename="../forms/preferences.ui" line="263"/>
         <source>Display date column on alphabetical sort</source>
         <translation>Εμφάνιση στήλης ημερομηνίας σε ταξινόμηση με αλφαβητική σειρά</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="288"/>
+        <location filename="../forms/preferences.ui" line="270"/>
         <source>Empty trash for documents older than</source>
         <translation>Αδειασμα κάδου απορριμμάτων για έγγραφα παλαιότερα από</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="298"/>
+        <location filename="../forms/preferences.ui" line="280"/>
         <source>days</source>
         <translation>ημέρες</translation>
     </message>
@@ -3994,27 +4287,27 @@ p, li { white-space: pre-wrap; }
         <translation type="vanished">Βελτίωση του χρόνου εκτέλεσης ζουμ (μπορεί να επηρεάσει ελαφρώς την ποιότητα)</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="128"/>
+        <location filename="../forms/preferences.ui" line="122"/>
         <source>PDF</source>
         <translation>PDF</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="136"/>
+        <location filename="../forms/preferences.ui" line="130"/>
         <source>Export background grid</source>
         <translation>Εξαγωγή πλέγματος παρασκηνίου</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="143"/>
+        <location filename="../forms/preferences.ui" line="137"/>
         <source>Export background color</source>
         <translation>Εξαγωγή χρώματος παρασκηνίου</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="563"/>
+        <location filename="../forms/preferences.ui" line="524"/>
         <source>Documents</source>
         <translation>Εγγραφα</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="624"/>
+        <location filename="../forms/preferences.ui" line="685"/>
         <source>List of screens used for Control, Display and Previous pages</source>
         <translation>Λίστα οθονών που χρησιμοποιούνται για Χειριστήρια, Προβολή και Προηγούμενες σελίδες</translation>
     </message>

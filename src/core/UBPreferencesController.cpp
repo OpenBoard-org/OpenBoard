@@ -88,7 +88,6 @@ UBPreferencesController::UBPreferencesController(QWidget *parent)
     mPreferencesWindow = new UBPreferencesDialog(this,parent, Qt::Dialog);
     mPreferencesUI = new Ui::preferencesDialog();  // deleted in destructor
     mPreferencesUI->setupUi(mPreferencesWindow);
-    adjustScreensPreferences();
 
     connect(UBApplication::displayManager, &UBDisplayManager::availableScreenCountChanged, this, &UBPreferencesController::adjustScreensPreferences);
 
@@ -96,7 +95,16 @@ UBPreferencesController::UBPreferencesController(QWidget *parent)
     mPreferencesUI->keySequence->setMaximumSequenceLength(1);
 #endif
 
+    // apply screen settings when the dialog is closed, also by Esc or the window close button
+    connect(mPreferencesWindow, &QDialog::finished, this, [this](){
+        if (mScreenList != UBSettings::settings()->appScreenList->get().toStringList())
+        {
+            UBSettings::settings()->appScreenList->set(mScreenList);
+        }
+    });
+
     wire();
+    adjustScreensPreferences();
 }
 
 
@@ -194,6 +202,8 @@ void UBPreferencesController::adjustScreensPreferences()
         QVariant value = UBSettings::settings()->value(path);
         UBSettings::settings()->appScreenList->set(value);
         mPreferencesUI->screenList->loadScreenList(value.toStringList());
+        // keep in sync even if the loaded text is not accepted by the validator
+        mScreenList = value.toStringList();
     }
 
     if (mPreferencesUI->screenLayoutPreview)
@@ -518,12 +528,6 @@ void UBPreferencesController::close()
     UBSettings::settings()->webHomePage->set(homePage);
     UBSettings::settings()->setProxyUsername(mPreferencesUI->proxyUsername->text());
     UBSettings::settings()->setProxyPassword(mPreferencesUI->proxyPassword->text());
-
-    // screen settings
-    if (mScreenList != UBSettings::settings()->appScreenList->get().toStringList())
-    {
-        UBSettings::settings()->appScreenList->set(mScreenList);
-    }
 
     mPreferencesWindow->accept();
 }

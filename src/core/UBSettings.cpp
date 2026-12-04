@@ -30,6 +30,7 @@
 #include "UBSettings.h"
 
 #include <QtGui>
+#include <QStorageInfo>
 
 
 #include "frameworks/UBPlatformUtils.h"
@@ -107,6 +108,13 @@ QColor UBSettings::boardThumbnailsViewColor = QColor(237, 242, 247);
 QColor UBSettings::pageNavigationWidgetColor = QColor(Qt::white);
 
 QPointer<QSettings> UBSettings::sAppSettings = 0;
+QPointer<QSettings> UBSettings::sAdminSettings = 0;
+QPointer<QSettings> UBSettings::sPolicySettings = 0;
+
+// the data directory used in this session, and the decision taken when the configured one is not available
+static QString sDataDirPath;
+static bool sUseLocalDataDirectory = false;
+static bool sDataDirectoryDecisionPending = false;
 
 const int UBSettings::maxThumbnailWidth = 400;
 const int UBSettings::defaultThumbnailWidth = 150;
@@ -203,6 +211,99 @@ QSettings* UBSettings::getAppSettings()
     }
 
     return UBSettings::sAppSettings;
+}
+
+// system wide directory of the administrator configuration files, kept on updates
+static QString systemConfigDirectory()
+{
+#if defined(Q_OS_WIN)
+    QString programData = qEnvironmentVariable("ProgramData");
+
+    if (programData.isEmpty())
+    {
+        programData = "C:/ProgramData";
+    }
+
+    return QDir::fromNativeSeparators(programData) + "/" + qApp->applicationName();
+#elif defined(Q_OS_MACOS)
+    return "/Library/Application Support/" + qApp->applicationName();
+#else
+    return "/etc/" + qApp->applicationName().toLower();
+#endif
+}
+
+// an optional, read-only configuration file, searched in the system configuration directory
+// first, then next to OpenBoard.config, once the application name is known
+static QSettings* openOptionalSettings(QPointer<QSettings>& settings, bool& loaded, const QString& fileSuffix, const char* description)
+{
+    if (loaded || qApp->applicationName().isEmpty())
+    {
+        return settings;
+    }
+
+    loaded = true;
+    const QStringList directories{systemConfigDirectory(), UBPlatformUtils::applicationEtcDirectory()};
+
+    for (const QString& directory : directories)
+    {
+        const QString path = directory + "/" + qApp->applicationName() + fileSuffix;
+
+        if (QFile::exists(path))
+        {
+            settings = new QSettings(path, QSettings::IniFormat, nullptr);
+#if (QT_VERSION < QT_VERSION_CHECK(6, 0, 0))
+            settings->setIniCodec("utf-8");
+#endif
+            qInfo() << description << settings->fileName();
+            break;
+        }
+    }
+
+    return settings;
+}
+
+QSettings* UBSettings::getAdminSettings()
+{
+    static bool loaded = false;
+    return openOptionalSettings(sAdminSettings, loaded, "Admin.config", "Administrator settings:");
+}
+
+QSettings* UBSettings::getPolicySettings()
+{
+    static bool loaded = false;
+    return openOptionalSettings(sPolicySettings, loaded, "Policy.config", "Policy settings:");
+}
+
+bool UBSettings::isPolicyManaged(const QString& key)
+{
+    QSettings* policy = getPolicySettings();
+    return policy && policy->contains(key);
+}
+
+bool UBSettings::systemContains(const QString& key)
+{
+    QSettings* admin = getAdminSettings();
+    return isPolicyManaged(key) || (admin && admin->contains(key)) || getAppSettings()->contains(key);
+}
+
+QVariant UBSettings::systemValue(const QString& key, const QVariant& defaultValue)
+{
+    // Policy > Admin > Default (OpenBoard.config), for settings which cannot be set by the user
+    QSettings* policy = getPolicySettings();
+
+    if (policy && policy->contains(key))
+    {
+        return policy->value(key);
+    }
+
+    QSettings* admin = getAdminSettings();
+
+    if (admin && admin->contains(key))
+    {
+        return admin->value(key);
+    }
+
+    return getAppSettings()->value(key, defaultValue);
 }
 
 
@@ -314,6 +415,8 @@ void UBSettings::init()
     boardMarkerPressureSensitive = new UBSetting(this, "Board", "MarkerPressureSensitive", false);
 
     boardUseHighResTabletEvent = new UBSetting(this, "Board", "UseHighResTabletEvent", true);
+
+    boardDisplayFullViewportUpdate = new UBSetting(this, "Board", "DisplayFullViewportUpdate", false);
 
     boardInterpolatePenStrokes = new UBSetting(this, "Board", "InterpolatePenStrokes", true);
     boardSimplifyPenStrokes = new UBSetting(this, "Board", "SimplifyPenStrokes", true);
@@ -538,8 +641,17 @@ void UBSettings::init()
  */
 QVariant UBSettings::value ( const QString & key, const QVariant & defaultValue)
 {
-    // Check first the settings queue, then the app settings, then the user settings.
+    // Priority: Policy > User > Admin > Default (OpenBoard.config).
+    // Check first the policy settings, then the settings queue, then the user settings,
+    // then the admin settings, then the app settings.
     // If the key exists in neither of these, then defaultValue is returned.
+
+    QSettings* policy = getPolicySettings();
+
+    if (policy && policy->contains(key))
+    {
+        return policy->value(key);
+    }
 
     if (mSettingsQueue.contains(key))
         return mSettingsQueue.value(key);
@@ -548,8 +660,8 @@ QVariant UBSettings::value ( const QString & key, const QVariant & defaultValue)
     if (!sAppSettings->contains(key) && !(defaultValue == QVariant()))
         sAppSettings->setValue(key, defaultValue);
 
-    // Get the value from the user settings (or if it doesn't exist there, from the app settings)
-    QVariant val = mUserSettings->value(key, sAppSettings->value(key, defaultValue));
+    // Get the value from the user settings (or if it doesn't exist there, from the admin or app settings)
+    QVariant val = mUserSettings->value(key, baseValue(key, defaultValue));
 
     // Add the value to the settings queue for faster access next time it is requested
     mSettingsQueue[key] = val;
@@ -558,10 +670,24 @@ QVariant UBSettings::value ( const QString & key, const QVariant & defaultValue)
 }
 
 
+QVariant UBSettings::baseValue(const QString& key, const QVariant& defaultValue)
+{
+    // value used when the user did not change the setting: Admin > Default
+    QSettings* admin = getAdminSettings();
+
+    if (admin && admin->contains(key))
+    {
+        return admin->value(key);
+    }
+
+    return getAppSettings()->value(key, defaultValue);
+}
+
 void UBSettings::setValue (const QString & key, const QVariant & value)
 {
     // Save the setting to the queue only; a call to save() is necessary to persist the settings
     mSettingsQueue[key] = value;
+    mChangedSettings.insert(key);
 }
 
 /**
@@ -572,13 +698,27 @@ void UBSettings::save()
     QHash<QString, QVariant>::const_iterator it = mSettingsQueue.constBegin();
 
     while (it != mSettingsQueue.constEnd()) {
+        // values imposed by the policy are never stored in the user settings
+        if (isPolicyManaged(it.key()))
+        {
+            ++it;
+            continue;
+        }
+
         /*
          * We save the setting to the user settings if
          * a) it is different from the (non-null) value stored in the user settings, or
          * b) it doesn't currently exist in the user settings AND has changed from the app settings
          * An invalid value indicates removal of the setting
         */
-        if (mUserSettings->contains(it.key())
+        if (mChangedSettings.contains(it.key())
+                && (!it.value().isValid() || it.value() == baseValue(it.key())))
+        {
+            // Changed back to the value of the administrator or the default: not stored, so that the
+            // setting follows later changes of the administrator.
+            mUserSettings->remove(it.key());
+        }
+        else if (mUserSettings->contains(it.key())
                 && it.value() != mUserSettings->value(it.key()))
         {
             if (it.value().isValid())
@@ -592,7 +732,7 @@ void UBSettings::save()
         }
 
         else if (!mUserSettings->contains(it.key())
-                 && it.value() != mAppSettings->value(it.key()))
+                 && it.value() != baseValue(it.key()))
         {
             if (it.value().isValid())
             {
@@ -1033,26 +1173,182 @@ void UBSettings::setItalicFont(bool italic)
 }
 
 
+static QString localDataDirectory()
+{
+    QString dataDirPath = UBFileSystemUtils::normalizeFilePath(QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation));
+
+    if (qApp->organizationName().size() > 0)
+    {
+        dataDirPath.replace(qApp->organizationName() + "/", "");
+    }
+
+    return dataDirPath;
+}
+
+// true if the existing path is inside the given mount point, and this mount point is currently
+// the root of a mounted volume
+static bool isMountedAt(const QString& existingPath, const QString& mountPoint)
+{
+    const QFileInfo mountInfo(mountPoint);
+
+    if (!mountInfo.isDir())
+    {
+        return false;
+    }
+
+    const QStorageInfo volume(mountInfo.absoluteFilePath());
+
+    if (volume.isValid())
+    {
+        if (!volume.isReady() || !UBFileSystemUtils::isSamePath(volume.rootPath(), mountPoint))
+        {
+            return false;
+        }
+    }
+    else if (!QDir(mountInfo.absoluteFilePath()).isRoot())
+    {
+        // Qt cannot read the volume information of every drive (e.g. one created with subst):
+        // its root is then unknown, only the root of a drive can be such a mount point
+        return false;
+    }
+
+    return UBFileSystemUtils::isSamePath(existingPath, mountPoint) || UBFileSystemUtils::isInside(existingPath, mountPoint);
+}
+
+// True if the data directory can be used: part of its path exists, the directory can be read
+// if it exists and, if a mount point is given, this mount point is currently the root of a
+// mounted volume containing the directory. A share which is not mounted may leave an empty
+// local directory at its mount point; writing there would hide the documents once the share
+// is mounted again.
+static bool isReachable(const QString& dataDirectory, const QString& mountPoint)
+{
+    if (dataDirectory.isEmpty())
+    {
+        return false;
+    }
+
+    // Find the nearest existing directory: the data directory itself or a parent.
+    // Drive letters or shares which are not connected have no existing directory.
+    QString existingPath = dataDirectory;
+    const bool dataDirectoryExists = QDir(dataDirectory).exists();
+
+    while (!QDir(existingPath).exists())
+    {
+        const QString next = QFileInfo(existingPath).absolutePath();
+
+        if (next.isEmpty() || next == existingPath || QDir(existingPath).isRoot())
+        {
+            return false;
+        }
+
+        existingPath = next;
+    }
+
+    if (!mountPoint.isEmpty() && !isMountedAt(existingPath, mountPoint))
+    {
+        return false;
+    }
+
+    // A data directory which exists but cannot be read (e.g. access denied once the user's
+    // credentials to a share expired) would show an empty list of documents. If it does not
+    // exist yet, it is created: its parent only needs to exist.
+    return !dataDirectoryExists || UBPlatformUtils::canListDirectory(dataDirectory);
+}
+
+QString UBSettings::configuredDataDirectory()
+{
+    if (systemContains("App/DataDirectory"))
+    {
+        QString dataDirPath = systemValue("App/DataDirectory").toString();
+        dataDirPath = replaceWildcard(dataDirPath);
+        // remove trailing separators etc., so that the parent directory is determined correctly
+        return dataDirPath.isEmpty() ? dataDirPath : QDir::cleanPath(dataDirPath);
+    }
+
+    return QString();
+}
+
+bool UBSettings::isDataDirectoryAvailable(const QString& path)
+{
+    return isReachable(path, configuredDataDirectoryMountPoint());
+}
+
+QString UBSettings::configuredDataDirectoryMountPoint()
+{
+    QString mountPoint = systemValue("App/DataDirectoryMountPoint").toString();
+    mountPoint = replaceWildcard(mountPoint);
+    return mountPoint.isEmpty() ? mountPoint : QDir::cleanPath(mountPoint);
+}
+
+void UBSettings::useLocalDataDirectory()
+{
+    sUseLocalDataDirectory = true;
+    sDataDirPath.clear();
+}
+
+bool UBSettings::isUsingLocalDataDirectory()
+{
+    return sUseLocalDataDirectory;
+}
+
+void UBSettings::setDataDirectoryDecisionPending(bool pending)
+{
+    sDataDirectoryDecisionPending = pending;
+}
+
+bool UBSettings::isDataDirectoryKnown()
+{
+    return !sDataDirPath.isEmpty();
+}
+
 QString UBSettings::userDataDirectory()
 {
-    static QString dataDirPath = "";
-    if(dataDirPath.isEmpty()){
-        if (getAppSettings() && getAppSettings()->contains("App/DataDirectory")) {
-            qDebug() << "getAppSettings()->contains(App/DataDirectory):" << getAppSettings()->contains("App/DataDirectory");
-            dataDirPath = getAppSettings()->value("App/DataDirectory").toString();
-            dataDirPath = replaceWildcard(dataDirPath);
-
-            if(checkDirectory(dataDirPath))
-                return dataDirPath;
-            else
-                qCritical() << "Impossible to create datadirpath " << dataDirPath;
-
-        }
-        dataDirPath = UBFileSystemUtils::normalizeFilePath(QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation));
-        if (qApp->organizationName().size() > 0)
-            dataDirPath.replace(qApp->organizationName() + "/", "");
+    if (!sDataDirPath.isEmpty())
+    {
+        return sDataDirPath;
     }
-    return dataDirPath;
+
+    QString configured = configuredDataDirectory();
+
+    if (!configured.isEmpty() && !sUseLocalDataDirectory)
+    {
+        if (sDataDirectoryDecisionPending)
+        {
+            // the user is asked right now, do not access the (possibly blocking) path again
+            return localDataDirectory();
+        }
+
+        if (isDataDirectoryAvailable(configured))
+        {
+            if (checkDirectory(configured))
+            {
+                sDataDirPath = configured;
+                qInfo() << "Configured data directory:" << configured << "- used data directory:" << sDataDirPath;
+                return sDataDirPath;
+            }
+
+            // Cannot create the directory: switch explicitly to a local session, so that the
+            // user is warned (see UBApplication::exec) instead of silently using another location.
+            sUseLocalDataDirectory = true;
+            sDataDirPath = localDataDirectory();
+            qCritical() << "Impossible to create datadirpath" << configured << "- starting a local session in" << sDataDirPath;
+            return sDataDirPath;
+        }
+
+        // Do not silently fall back to another location: as long as no decision was taken
+        // (see UBApplication::checkDataDirectory), the local path is returned without caching.
+        // No logging here: the verbose message handler itself calls userDataDirectory().
+        return localDataDirectory();
+    }
+
+    sDataDirPath = localDataDirectory();
+
+    if (!configured.isEmpty())
+    {
+        qWarning() << "Configured data directory:" << configured << "- used data directory (local session):" << sDataDirPath;
+    }
+
+    return sDataDirPath;
 }
 
 
@@ -1060,8 +1356,8 @@ QString UBSettings::userImageDirectory()
 {
     static QString imageDirectory = "";
     if(imageDirectory.isEmpty()){
-        if (sAppSettings && getAppSettings()->contains("App/UserImageDirectory")) {
-            imageDirectory = getAppSettings()->value("App/UserImageDirectory").toString();
+        if (systemContains("App/UserImageDirectory")) {
+            imageDirectory = systemValue("App/UserImageDirectory").toString();
 
             imageDirectory = replaceWildcard(imageDirectory);
             if(checkDirectory(imageDirectory))
@@ -1081,8 +1377,8 @@ QString UBSettings::userVideoDirectory()
 {
     static QString videoDirectory = "";
     if(videoDirectory.isEmpty()){
-        if (sAppSettings && getAppSettings()->contains("App/UserVideoDirectory")) {
-            videoDirectory = getAppSettings()->value("App/UserVideoDirectory").toString();
+        if (systemContains("App/UserVideoDirectory")) {
+            videoDirectory = systemValue("App/UserVideoDirectory").toString();
             videoDirectory = replaceWildcard(videoDirectory);
             if(checkDirectory(videoDirectory))
                 return videoDirectory;
@@ -1107,8 +1403,8 @@ QString UBSettings::userAudioDirectory()
 {
     static QString audioDirectory = "";
     if(audioDirectory.isEmpty()){
-        if (sAppSettings && getAppSettings()->contains("App/UserAudioDirectory")) {
-            audioDirectory = getAppSettings()->value("App/UserAudioDirectory").toString();
+        if (systemContains("App/UserAudioDirectory")) {
+            audioDirectory = systemValue("App/UserAudioDirectory").toString();
 
             audioDirectory = replaceWildcard(audioDirectory);
             if(checkDirectory(audioDirectory))
@@ -1128,9 +1424,9 @@ QString UBSettings::userPodcastRecordingDirectory()
 {
     static QString dirPath = "";
     if(dirPath.isEmpty()){
-        if (sAppSettings && getAppSettings()->contains("Podcast/RecordingDirectory"))
+        if (systemContains("Podcast/RecordingDirectory"))
         {
-            dirPath = getAppSettings()->value("Podcast/RecordingDirectory").toString();
+            dirPath = systemValue("Podcast/RecordingDirectory").toString();
             dirPath = replaceWildcard(dirPath);
             if(checkDirectory(dirPath))
                 return dirPath;
@@ -1243,8 +1539,8 @@ QString UBSettings::userInteractiveDirectory()
 {
     static QString interactiveDirectory = "";
     if(interactiveDirectory.isEmpty()){
-        if (sAppSettings && getAppSettings()->contains("App/UserInteractiveContentDirectory")) {
-            interactiveDirectory = getAppSettings()->value("App/UserInteractiveContentDirectory").toString();
+        if (systemContains("App/UserInteractiveContentDirectory")) {
+            interactiveDirectory = systemValue("App/UserInteractiveContentDirectory").toString();
             interactiveDirectory = replaceWildcard(interactiveDirectory);
             if(checkDirectory(interactiveDirectory))
                 return interactiveDirectory;
@@ -1257,6 +1553,25 @@ QString UBSettings::userInteractiveDirectory()
     return interactiveDirectory;
 }
 
+
+QString UBSettings::adminLibraryDirectory()
+{
+    // Library content added by the administrator for all users, kept on updates. It has the same
+    // structure as the library shipped with OpenBoard (applications, interactivities, pictures,
+    // audios, videos, shape). Default: "library" in the system configuration directory, can be
+    // changed with Library/AdminLibraryDirectory in the admin or policy file.
+    static QString dirPath;
+
+    if (dirPath.isEmpty())
+    {
+        dirPath = systemValue("Library/AdminLibraryDirectory", systemConfigDirectory() + "/library").toString();
+        dirPath = replaceWildcard(dirPath);
+        dirPath = UBFileSystemUtils::normalizeFilePath(QDir::cleanPath(dirPath));
+        qInfo() << "Administrator library directory:" << dirPath;
+    }
+
+    return dirPath;
+}
 
 QString UBSettings::applicationInteractivesDirectory()
 {
@@ -1332,8 +1647,8 @@ QString UBSettings::userInteractiveFavoritesDirectory()
 {
     static QString dirPath = "";
     if(dirPath.isEmpty()){
-        if (sAppSettings && getAppSettings()->contains("App/UserInteractiveFavoritesDirectory")) {
-            dirPath = getAppSettings()->value("App/UserInteractiveFavoritesDirectory").toString();
+        if (systemContains("App/UserInteractiveFavoritesDirectory")) {
+            dirPath = systemValue("App/UserInteractiveFavoritesDirectory").toString();
             dirPath = replaceWildcard(dirPath);
             if(checkDirectory(dirPath))
                 return dirPath;
@@ -1352,19 +1667,19 @@ QNetworkProxy* UBSettings::httpProxy()
 {
     QNetworkProxy* proxy = 0;
 
-    if (mAppSettings->value("Proxy/Enabled", false).toBool()) {
+    if (systemValue("Proxy/Enabled", false).toBool()) {
 
         proxy = new QNetworkProxy();
 
-        if (mAppSettings->value("Proxy/Type", "HTTP").toString() == "Socks5")
+        if (systemValue("Proxy/Type", "HTTP").toString() == "Socks5")
             proxy->setType(QNetworkProxy::Socks5Proxy);
         else
             proxy->setType(QNetworkProxy::HttpProxy);
 
-        proxy->setHostName(mAppSettings->value("Proxy/HostName").toString());
-        proxy->setPort(mAppSettings->value("Proxy/Port", 1080).toInt());
-        proxy->setUser(mAppSettings->value("Proxy/UserName").toString());
-        proxy->setPassword(mAppSettings->value("Proxy/Password").toString());
+        proxy->setHostName(systemValue("Proxy/HostName").toString());
+        proxy->setPort(systemValue("Proxy/Port", 1080).toInt());
+        proxy->setUser(systemValue("Proxy/UserName").toString());
+        proxy->setPassword(systemValue("Proxy/Password").toString());
     }
 
     return proxy;

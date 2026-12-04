@@ -12,12 +12,12 @@
 <context>
     <name>BrowserWindow</name>
     <message>
-        <location filename="../../src/web/simplebrowser/browserwindow.cpp" line="151"/>
+        <location filename="../../src/web/simplebrowser/browserwindow.cpp" line="158"/>
         <source>Navigation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/browserwindow.cpp" line="179"/>
+        <location filename="../../src/web/simplebrowser/browserwindow.cpp" line="186"/>
         <source>Show downloads</source>
         <translation type="unfinished"></translation>
     </message>
@@ -166,7 +166,7 @@ Do you wish to override the security check and continue ?   </source>
     <name>MainWindow</name>
     <message>
         <location filename="../forms/mainWindow.ui" line="43"/>
-        <location filename="../forms/mainWindow.ui" line="657"/>
+        <location filename="../forms/mainWindow.ui" line="759"/>
         <source>Board</source>
         <translation>Pizarra</translation>
     </message>
@@ -230,7 +230,7 @@ Do you wish to override the security check and continue ?   </source>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="280"/>
-        <location filename="../forms/mainWindow.ui" line="567"/>
+        <location filename="../forms/mainWindow.ui" line="669"/>
         <source>Previous Page</source>
         <translation>Página anterior</translation>
     </message>
@@ -246,7 +246,7 @@ Do you wish to override the security check and continue ?   </source>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="300"/>
-        <location filename="../forms/mainWindow.ui" line="587"/>
+        <location filename="../forms/mainWindow.ui" line="689"/>
         <source>Next Page</source>
         <translation>Página siguiente</translation>
     </message>
@@ -277,7 +277,7 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="366"/>
         <location filename="../forms/mainWindow.ui" line="381"/>
         <location filename="../forms/mainWindow.ui" line="396"/>
-        <location filename="../forms/mainWindow.ui" line="1567"/>
+        <location filename="../forms/mainWindow.ui" line="1517"/>
         <source>Line</source>
         <translation>Línea</translation>
     </message>
@@ -305,7 +305,7 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="429"/>
         <location filename="../forms/mainWindow.ui" line="447"/>
         <location filename="../forms/mainWindow.ui" line="462"/>
-        <location filename="../forms/mainWindow.ui" line="1449"/>
+        <location filename="../forms/mainWindow.ui" line="1399"/>
         <source>Eraser</source>
         <translation>Borrador</translation>
     </message>
@@ -320,62 +320,127 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Borrador grande</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="564"/>
+        <location filename="../forms/mainWindow.ui" line="567"/>
+        <location filename="../forms/mainWindow.ui" line="570"/>
+        <source>Color 6</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="573"/>
+        <source>6</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="585"/>
+        <location filename="../forms/mainWindow.ui" line="588"/>
+        <source>Color 7</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="591"/>
+        <source>7</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="603"/>
+        <location filename="../forms/mainWindow.ui" line="606"/>
+        <source>Color 8</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="609"/>
+        <source>8</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="621"/>
+        <location filename="../forms/mainWindow.ui" line="624"/>
+        <source>Color 9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="627"/>
+        <source>9</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="639"/>
+        <location filename="../forms/mainWindow.ui" line="642"/>
+        <source>Color 10</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="645"/>
+        <source>0</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="654"/>
+        <source>Color Preferences</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="657"/>
+        <source>Open color preferences</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="666"/>
         <source>Back</source>
         <translation>Atrás</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="575"/>
+        <location filename="../forms/mainWindow.ui" line="677"/>
         <source>Left</source>
         <translation>Izquierda</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="584"/>
+        <location filename="../forms/mainWindow.ui" line="686"/>
         <source>Forward</source>
         <translation>Hacia delante</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="595"/>
+        <location filename="../forms/mainWindow.ui" line="697"/>
         <source>Right</source>
         <translation>Derecha</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="604"/>
+        <location filename="../forms/mainWindow.ui" line="706"/>
         <source>Reload</source>
         <translation>Volver a cargar</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="607"/>
+        <location filename="../forms/mainWindow.ui" line="709"/>
         <source>Reload Current Page</source>
         <translation>Volver a cargar página actual</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="621"/>
+        <location filename="../forms/mainWindow.ui" line="723"/>
         <source>Home</source>
         <translation>Inicio</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="624"/>
+        <location filename="../forms/mainWindow.ui" line="726"/>
         <source>Load Home Page</source>
         <translation>Cargar página de inicio</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="633"/>
+        <location filename="../forms/mainWindow.ui" line="735"/>
         <source>Bookmarks</source>
         <translation>Favoritos</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="636"/>
+        <location filename="../forms/mainWindow.ui" line="738"/>
         <source>Show Bookmarks</source>
         <translation>Mostrar favoritos</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="645"/>
+        <location filename="../forms/mainWindow.ui" line="747"/>
         <source>Bookmark</source>
         <translation>Favorito</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="648"/>
+        <location filename="../forms/mainWindow.ui" line="750"/>
         <source>Add Bookmark</source>
         <translation>Añadir a favoritos</translation>
     </message>
@@ -384,47 +449,47 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Mostrar pizarra</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="668"/>
+        <location filename="../forms/mainWindow.ui" line="770"/>
         <source>Ctrl+B</source>
         <translation>Ctrl+B</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="680"/>
+        <location filename="../forms/mainWindow.ui" line="782"/>
         <source>Erase</source>
         <translation>Borrar</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="683"/>
+        <location filename="../forms/mainWindow.ui" line="785"/>
         <source>Erase Content</source>
         <translation>Borrar contenido</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="697"/>
+        <location filename="../forms/mainWindow.ui" line="799"/>
         <source>Preferences</source>
         <translation>Preferencias</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="700"/>
+        <location filename="../forms/mainWindow.ui" line="802"/>
         <source>Display Preferences</source>
         <translation>Mostrar preferencias</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="712"/>
+        <location filename="../forms/mainWindow.ui" line="814"/>
         <source>Library</source>
         <translation>Biblioteca</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="715"/>
+        <location filename="../forms/mainWindow.ui" line="817"/>
         <source>Show Library</source>
         <translation>Mostrar biblioteca</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="718"/>
+        <location filename="../forms/mainWindow.ui" line="820"/>
         <source>Ctrl+L</source>
         <translation>Ctrl+L</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="750"/>
+        <location filename="../forms/mainWindow.ui" line="852"/>
         <source>Show Desktop</source>
         <translation>Mostrar escritorio</translation>
     </message>
@@ -433,119 +498,119 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Mostrar escritorio del ordenador</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="764"/>
+        <location filename="../forms/mainWindow.ui" line="866"/>
         <source>Ctrl+Shift+H</source>
         <translation>Ctrl+Shift+H</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="773"/>
+        <location filename="../forms/mainWindow.ui" line="875"/>
         <source>Bigger</source>
         <translation>Más grande</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="776"/>
-        <location filename="../forms/mainWindow.ui" line="1522"/>
+        <location filename="../forms/mainWindow.ui" line="878"/>
+        <location filename="../forms/mainWindow.ui" line="1472"/>
         <source>Zoom In</source>
         <translation>Acercar</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="784"/>
+        <location filename="../forms/mainWindow.ui" line="886"/>
         <source>Ctrl++</source>
         <translation>Ctrl++</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="793"/>
+        <location filename="../forms/mainWindow.ui" line="895"/>
         <source>Smaller</source>
         <translation>Más pequeño</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="796"/>
-        <location filename="../forms/mainWindow.ui" line="1535"/>
+        <location filename="../forms/mainWindow.ui" line="898"/>
+        <location filename="../forms/mainWindow.ui" line="1485"/>
         <source>Zoom Out</source>
         <translation>Alejar</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="804"/>
+        <location filename="../forms/mainWindow.ui" line="906"/>
         <source>Ctrl+-</source>
         <translation>Ctrl+-</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="813"/>
+        <location filename="../forms/mainWindow.ui" line="915"/>
         <source>New Folder</source>
         <translation>Nueva carpeta</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="816"/>
+        <location filename="../forms/mainWindow.ui" line="918"/>
         <source>Create a New Folder</source>
         <translation>Crear una nueva carpeta</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="830"/>
+        <location filename="../forms/mainWindow.ui" line="932"/>
         <source>New Document</source>
         <translation>Nuevo documento</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="833"/>
+        <location filename="../forms/mainWindow.ui" line="935"/>
         <source>Create a New Document</source>
         <translation>Crear un nuevo documento</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="847"/>
+        <location filename="../forms/mainWindow.ui" line="949"/>
         <source>Import</source>
         <translation>Importar</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="850"/>
+        <location filename="../forms/mainWindow.ui" line="952"/>
         <source>Import a Document</source>
         <translation>Importar un documento</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="864"/>
+        <location filename="../forms/mainWindow.ui" line="966"/>
         <source>Export</source>
         <translation>Exportar</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="867"/>
+        <location filename="../forms/mainWindow.ui" line="969"/>
         <source>Export a Document</source>
         <translation>Exportar un Documento</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="881"/>
+        <location filename="../forms/mainWindow.ui" line="983"/>
         <source>Open in Board</source>
         <translation>Abrir en la pizarra</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="884"/>
+        <location filename="../forms/mainWindow.ui" line="986"/>
         <source>Open Page in Board</source>
         <translation>Abrir la página en la pizarra</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="892"/>
+        <location filename="../forms/mainWindow.ui" line="994"/>
         <source>Ctrl+O</source>
         <translation>Ctrl+O</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="901"/>
+        <location filename="../forms/mainWindow.ui" line="1003"/>
         <source>Duplicate</source>
         <translation>Duplicar</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="904"/>
+        <location filename="../forms/mainWindow.ui" line="1006"/>
         <source>Duplicate Selected Content</source>
         <translation>Duplicar el contenido seleccionado</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="918"/>
+        <location filename="../forms/mainWindow.ui" line="1020"/>
         <source>Delete</source>
         <translation>Eliminar</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="921"/>
+        <location filename="../forms/mainWindow.ui" line="1023"/>
         <source>Delete Selected Content</source>
         <translation>Eliminar el contenido seleccionado</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="929"/>
+        <location filename="../forms/mainWindow.ui" line="1031"/>
         <source>Del</source>
         <translation>Eliminar</translation>
     </message>
@@ -554,239 +619,229 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Añadir al documento de trabajo</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="941"/>
+        <location filename="../forms/mainWindow.ui" line="1043"/>
         <source>Add Selected Content to Open Document</source>
         <translation>Añadir el contenido seleccionado al documento abierto</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="955"/>
-        <location filename="../forms/mainWindow.ui" line="1414"/>
+        <location filename="../forms/mainWindow.ui" line="1057"/>
+        <location filename="../forms/mainWindow.ui" line="1364"/>
         <source>Add</source>
         <translation>Añadir</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="958"/>
+        <location filename="../forms/mainWindow.ui" line="1060"/>
         <source>Add Content to Document</source>
         <translation>Añadir contenido al documento</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="972"/>
+        <location filename="../forms/mainWindow.ui" line="1074"/>
         <source>Rename</source>
         <translation>Cambiar nombre</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="975"/>
+        <location filename="../forms/mainWindow.ui" line="1077"/>
         <source>Rename Content</source>
         <translation>Cambiar nombre al documento</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="992"/>
-        <location filename="../forms/mainWindow.ui" line="1007"/>
+        <location filename="../forms/mainWindow.ui" line="1094"/>
+        <location filename="../forms/mainWindow.ui" line="1109"/>
         <source>Tools</source>
         <translation>Herramientas</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="995"/>
-        <location filename="../forms/mainWindow.ui" line="1010"/>
+        <location filename="../forms/mainWindow.ui" line="1097"/>
+        <location filename="../forms/mainWindow.ui" line="1112"/>
         <source>Display Tools</source>
         <translation>Mostrar Herramientas</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1030"/>
+        <location filename="../forms/mainWindow.ui" line="1132"/>
         <source>Multi Screen</source>
         <translation>Multipantalla</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1042"/>
-        <location filename="../forms/mainWindow.ui" line="1045"/>
+        <location filename="../forms/mainWindow.ui" line="1144"/>
+        <location filename="../forms/mainWindow.ui" line="1147"/>
         <source>Wide Size (16/9)</source>
         <translation>Tamaño ancho (16/9)</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1048"/>
+        <location filename="../forms/mainWindow.ui" line="1150"/>
         <source>Use Document Wide Size (16/9)</source>
         <translation>Usar tamaño ancho de documento (16/9)</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1063"/>
-        <location filename="../forms/mainWindow.ui" line="1066"/>
+        <location filename="../forms/mainWindow.ui" line="1165"/>
+        <location filename="../forms/mainWindow.ui" line="1168"/>
         <source>Regular Size (4/3)</source>
         <translation>Tamaño regular (4/3)</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1069"/>
+        <location filename="../forms/mainWindow.ui" line="1171"/>
         <source>Use Document Regular Size (4/3)</source>
         <translation>Usar tamaño regular de documento (4/3)</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1087"/>
-        <location filename="../forms/mainWindow.ui" line="1090"/>
+        <location filename="../forms/mainWindow.ui" line="1189"/>
+        <location filename="../forms/mainWindow.ui" line="1192"/>
         <source>Custom Size</source>
         <translation>Tamaño personalizado</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1093"/>
+        <location filename="../forms/mainWindow.ui" line="1195"/>
         <source>Use Custom Document Size</source>
         <translation>Usar tamaño personalizado de documento</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1105"/>
+        <location filename="../forms/mainWindow.ui" line="1207"/>
         <source>Stop Loading</source>
         <translation>Detener carga</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1108"/>
+        <location filename="../forms/mainWindow.ui" line="1210"/>
         <source>Stop Loading Web Page</source>
         <translation>Detener carga de la página web</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1122"/>
+        <location filename="../forms/mainWindow.ui" line="1224"/>
         <source>Cut</source>
         <translation>Cortar</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1134"/>
+        <location filename="../forms/mainWindow.ui" line="1236"/>
         <source>Copy</source>
         <translation>Copiar</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1146"/>
+        <location filename="../forms/mainWindow.ui" line="1248"/>
         <source>Paste</source>
         <translation>Pegar</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1162"/>
+        <location filename="../forms/mainWindow.ui" line="1264"/>
         <source>Sleep</source>
         <translation>Dormir</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1165"/>
+        <location filename="../forms/mainWindow.ui" line="1267"/>
         <source>Put Presentation to Sleep</source>
         <translation>Poner la presentación en modo dormir</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1178"/>
+        <location filename="../forms/mainWindow.ui" line="1280"/>
         <source>Virtual Keyboard</source>
         <translation>Teclado virtual</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1181"/>
+        <location filename="../forms/mainWindow.ui" line="1283"/>
         <source>Display Virtual Keyboard</source>
         <translation>Mostrar teclado virtual</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1199"/>
-        <location filename="../forms/mainWindow.ui" line="1205"/>
         <source>Plain Light Background</source>
-        <translation>Fondo claro liso</translation>
+        <translation type="vanished">Fondo claro liso</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1202"/>
-        <location filename="../forms/mainWindow.ui" line="1221"/>
-        <location filename="../forms/mainWindow.ui" line="1240"/>
-        <location filename="../forms/mainWindow.ui" line="1259"/>
         <source>Light</source>
-        <translation>Claro</translation>
+        <translation type="vanished">Claro</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1218"/>
-        <location filename="../forms/mainWindow.ui" line="1224"/>
         <source>Grid Light Background</source>
-        <translation>Fondo claro cuadriculado</translation>
+        <translation type="vanished">Fondo claro cuadriculado</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1275"/>
-        <location filename="../forms/mainWindow.ui" line="1281"/>
         <source>Plain Dark Background</source>
-        <translation>Fondo oscuro liso</translation>
+        <translation type="vanished">Fondo oscuro liso</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1278"/>
-        <location filename="../forms/mainWindow.ui" line="1297"/>
-        <location filename="../forms/mainWindow.ui" line="1316"/>
-        <location filename="../forms/mainWindow.ui" line="1335"/>
         <source>Dark</source>
-        <translation>Oscuro</translation>
+        <translation type="vanished">Oscuro</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1294"/>
-        <location filename="../forms/mainWindow.ui" line="1300"/>
         <source>Grid Dark Background</source>
-        <translation>Fondo oscuro cuadriculado</translation>
+        <translation type="vanished">Fondo oscuro cuadriculado</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1350"/>
+        <location filename="../forms/mainWindow.ui" line="1300"/>
         <source>Podcast</source>
         <translation>Podcast</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1353"/>
+        <location filename="../forms/mainWindow.ui" line="1303"/>
         <source>Record Presentation to Video</source>
         <translation>Grabar presentación en vídeo</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1366"/>
+        <location filename="../forms/mainWindow.ui" line="1316"/>
         <source>Record</source>
         <translation>Grabar</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1369"/>
+        <location filename="../forms/mainWindow.ui" line="1319"/>
         <source>Start Screen Recording</source>
         <translation>Iniciar grabación de pantalla</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1378"/>
+        <location filename="../forms/mainWindow.ui" line="1328"/>
         <source>Erase Items</source>
         <translation>Borrar elementos</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1381"/>
+        <location filename="../forms/mainWindow.ui" line="1331"/>
         <source>Erase All Items</source>
         <translation>Borrar todos los elementos</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1390"/>
-        <location filename="../forms/mainWindow.ui" line="1831"/>
+        <location filename="../forms/mainWindow.ui" line="1340"/>
+        <location filename="../forms/mainWindow.ui" line="1781"/>
         <source>Erase Annotations</source>
         <translation>Borrar anotaciones</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1393"/>
+        <location filename="../forms/mainWindow.ui" line="1343"/>
         <source>Erase All Annotations</source>
         <translation>Borrar todas las anotaciones</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1402"/>
+        <location filename="../forms/mainWindow.ui" line="1352"/>
         <source>Clear Page</source>
         <translation>Borrar página</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1405"/>
+        <location filename="../forms/mainWindow.ui" line="1355"/>
         <source>Clear All Elements</source>
         <translation>Borrar todos los elementos</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1430"/>
+        <location filename="../forms/mainWindow.ui" line="1380"/>
         <source>Pen</source>
         <translation>Bolígrafo</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1433"/>
+        <location filename="../forms/mainWindow.ui" line="1383"/>
         <source>Annotate Document</source>
         <translation>Anotar documento</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1972"/>
+        <location filename="../forms/mainWindow.ui" line="1873"/>
+        <location filename="../forms/mainWindow.ui" line="1876"/>
+        <source>Switch between light and dark background</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/mainWindow.ui" line="1922"/>
         <source>Snap to grid</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1975"/>
+        <location filename="../forms/mainWindow.ui" line="1925"/>
         <source>Snap to grid and angle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1978"/>
+        <location filename="../forms/mainWindow.ui" line="1928"/>
         <source>Ctrl+S</source>
         <translation type="unfinished"></translation>
     </message>
@@ -795,165 +850,165 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Ctrl+I</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1452"/>
+        <location filename="../forms/mainWindow.ui" line="1402"/>
         <source>Erase Annotation</source>
         <translation>Borrar anotación</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1455"/>
+        <location filename="../forms/mainWindow.ui" line="1405"/>
         <source>Ctrl+E</source>
         <translation>Ctrl+E</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1468"/>
+        <location filename="../forms/mainWindow.ui" line="1418"/>
         <source>Marker</source>
         <translation>Marcador</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1471"/>
+        <location filename="../forms/mainWindow.ui" line="1421"/>
         <source>Highlight </source>
         <translation>Destacar</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1474"/>
+        <location filename="../forms/mainWindow.ui" line="1424"/>
         <source>Ctrl+M</source>
         <translation>Ctrl+M</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1487"/>
+        <location filename="../forms/mainWindow.ui" line="1437"/>
         <source>Selector</source>
         <translation>Selector</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1490"/>
+        <location filename="../forms/mainWindow.ui" line="1440"/>
         <source>Select And Modify Objects</source>
         <translation>Seleccionar y modificar objetos</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1493"/>
+        <location filename="../forms/mainWindow.ui" line="1443"/>
         <source>Ctrl+F</source>
         <translation>Ctrl+F</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1506"/>
+        <location filename="../forms/mainWindow.ui" line="1456"/>
         <source>Hand</source>
         <translation>Mano</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1509"/>
+        <location filename="../forms/mainWindow.ui" line="1459"/>
         <source>Scroll Page</source>
         <translation>Desplazar página</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1548"/>
+        <location filename="../forms/mainWindow.ui" line="1498"/>
         <source>Laser Pointer</source>
         <translation>Puntero láser</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1551"/>
+        <location filename="../forms/mainWindow.ui" line="1501"/>
         <source>Virtual Laser Pointer</source>
         <translation>Puntero láser virtual</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1554"/>
+        <location filename="../forms/mainWindow.ui" line="1504"/>
         <source>Ctrl+G</source>
         <translation>Ctrl+G</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1570"/>
+        <location filename="../forms/mainWindow.ui" line="1520"/>
         <source>Draw Lines</source>
         <translation>Dibujar líneas</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1573"/>
+        <location filename="../forms/mainWindow.ui" line="1523"/>
         <source>Ctrl+J</source>
         <translation>Ctrl+J</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1586"/>
+        <location filename="../forms/mainWindow.ui" line="1536"/>
         <source>Text</source>
         <translation>Texto</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1589"/>
+        <location filename="../forms/mainWindow.ui" line="1539"/>
         <source>Write Text</source>
         <translation>Escribir texto</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1592"/>
+        <location filename="../forms/mainWindow.ui" line="1542"/>
         <source>Ctrl+K</source>
         <translation>Ctrl+K</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1605"/>
+        <location filename="../forms/mainWindow.ui" line="1555"/>
         <source>Capture</source>
         <translation>Captura</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1608"/>
-        <location filename="../forms/mainWindow.ui" line="1773"/>
+        <location filename="../forms/mainWindow.ui" line="1558"/>
+        <location filename="../forms/mainWindow.ui" line="1723"/>
         <source>Capture Part of the Screen</source>
         <translation>Capturar parte de la pantalla</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1617"/>
-        <location filename="../forms/mainWindow.ui" line="1620"/>
+        <location filename="../forms/mainWindow.ui" line="1567"/>
+        <location filename="../forms/mainWindow.ui" line="1570"/>
         <source>Add To Current Page</source>
         <translation>Añadir a la página actual</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1623"/>
+        <location filename="../forms/mainWindow.ui" line="1573"/>
         <source>Add Item To Current Page</source>
         <translation>Añadir elemento a la página actual</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1632"/>
+        <location filename="../forms/mainWindow.ui" line="1582"/>
         <source>Add To New Page</source>
         <translation>Añadir a la nueva página</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1635"/>
+        <location filename="../forms/mainWindow.ui" line="1585"/>
         <source>Add Item To New Page</source>
         <translation>Añadir elemento a la nueva página</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1644"/>
+        <location filename="../forms/mainWindow.ui" line="1594"/>
         <source>Add To Library</source>
         <translation>Añadir a la biblioteca</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1647"/>
+        <location filename="../forms/mainWindow.ui" line="1597"/>
         <source>Add Item To Library</source>
         <translation>Añadir elemento a la biblioteca</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1659"/>
+        <location filename="../forms/mainWindow.ui" line="1609"/>
         <source>Pages</source>
         <translation>Páginas</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1662"/>
-        <location filename="../forms/mainWindow.ui" line="1679"/>
+        <location filename="../forms/mainWindow.ui" line="1612"/>
+        <location filename="../forms/mainWindow.ui" line="1629"/>
         <source>Create a New Page</source>
         <translation>Crear una nueva página</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1676"/>
+        <location filename="../forms/mainWindow.ui" line="1626"/>
         <source>New Page</source>
         <translation>Nueva página</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1688"/>
+        <location filename="../forms/mainWindow.ui" line="1638"/>
         <source>Duplicate Page</source>
         <translation>Duplicar página</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1691"/>
+        <location filename="../forms/mainWindow.ui" line="1641"/>
         <source>Duplicate the Current Page</source>
         <translation>Duplicar la página actual</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1700"/>
+        <location filename="../forms/mainWindow.ui" line="1650"/>
         <source>Import Page</source>
         <translation>Importar página</translation>
     </message>
@@ -962,22 +1017,22 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Importar una página externa</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1718"/>
+        <location filename="../forms/mainWindow.ui" line="1668"/>
         <source>Pause</source>
         <translation>Pausa</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1721"/>
+        <location filename="../forms/mainWindow.ui" line="1671"/>
         <source>Pause Podcast Recording</source>
         <translation>Pausar la grabación de Podcast</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1730"/>
+        <location filename="../forms/mainWindow.ui" line="1680"/>
         <source>Podcast Config</source>
         <translation>Config de podcast</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1733"/>
+        <location filename="../forms/mainWindow.ui" line="1683"/>
         <source>Configure Podcast Recording</source>
         <translation>Configurar grabación de podcast</translation>
     </message>
@@ -998,42 +1053,42 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Capturar contenido web</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1770"/>
+        <location filename="../forms/mainWindow.ui" line="1720"/>
         <source>Custom Capture</source>
         <translation>Captura personalizada</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1782"/>
+        <location filename="../forms/mainWindow.ui" line="1732"/>
         <source>Window Capture</source>
         <translation>Captura de ventana</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1785"/>
+        <location filename="../forms/mainWindow.ui" line="1735"/>
         <source>Capture a Window</source>
         <translation>Capturar una ventana</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1797"/>
+        <location filename="../forms/mainWindow.ui" line="1747"/>
         <source>Embed Web Content</source>
         <translation>Integrar contenido web</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1800"/>
+        <location filename="../forms/mainWindow.ui" line="1750"/>
         <source>Capture Embeddable Web Content</source>
         <translation>Capturar contenido web integrable</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1813"/>
+        <location filename="../forms/mainWindow.ui" line="1763"/>
         <source>Show on Display</source>
         <translation>Mostrar en pantalla</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1816"/>
+        <location filename="../forms/mainWindow.ui" line="1766"/>
         <source>Show Main Screen on Display Screen</source>
         <translation>Mostrar pantalla principal en la pantalla del monitor</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1834"/>
+        <location filename="../forms/mainWindow.ui" line="1784"/>
         <source>Erase all Annotations</source>
         <translation>Borrar todas las anotaciones</translation>
     </message>
@@ -1046,19 +1101,19 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Importar simulación eduMedia</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1843"/>
+        <location filename="../forms/mainWindow.ui" line="1793"/>
         <source>Check Update</source>
         <translation>Comprobar actualizaciones</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1858"/>
+        <location filename="../forms/mainWindow.ui" line="1808"/>
         <source>Ctrl+H</source>
         <translation>Ctrl+H</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="14"/>
-        <location filename="../forms/mainWindow.ui" line="727"/>
-        <location filename="../forms/mainWindow.ui" line="730"/>
+        <location filename="../forms/mainWindow.ui" line="829"/>
+        <location filename="../forms/mainWindow.ui" line="832"/>
         <source>OpenBoard</source>
         <translation>OpenBoard</translation>
     </message>
@@ -1068,60 +1123,56 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Salir de OpenBoard</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1852"/>
+        <location filename="../forms/mainWindow.ui" line="1802"/>
         <source>Hide OpenBoard</source>
         <translation>Ocultar OpenBoard</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1855"/>
+        <location filename="../forms/mainWindow.ui" line="1805"/>
         <source>Hide OpenBoard Application</source>
         <translation>Ocultar aplicación OpenBoard</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1871"/>
+        <location filename="../forms/mainWindow.ui" line="1821"/>
         <source>Play</source>
         <translation>Reproducir</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1874"/>
+        <location filename="../forms/mainWindow.ui" line="1824"/>
         <source>Interact with items</source>
         <translation>Interactuar con los elementos</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1883"/>
+        <location filename="../forms/mainWindow.ui" line="1833"/>
         <source>Erase Background</source>
         <translation>Borrar el Fondo</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1886"/>
+        <location filename="../forms/mainWindow.ui" line="1836"/>
         <source>Remove the backgound</source>
         <translation>Eliminar el fondo</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1895"/>
+        <location filename="../forms/mainWindow.ui" line="1845"/>
         <source>Open Tutorial</source>
         <translation>Abrir Tutorial</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1898"/>
+        <location filename="../forms/mainWindow.ui" line="1848"/>
         <source>Open the tutorial web page</source>
         <translation>Abrir el tutorial en página web</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1237"/>
-        <location filename="../forms/mainWindow.ui" line="1243"/>
         <source>Ruled Light Background</source>
-        <translation>Fondo claro con cuadrícula</translation>
+        <translation type="vanished">Fondo claro con cuadrícula</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1313"/>
-        <location filename="../forms/mainWindow.ui" line="1319"/>
         <source>Ruled Dark Background</source>
-        <translation>Fondo oscuro con cuadrícula</translation>
+        <translation type="vanished">Fondo oscuro con cuadrícula</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1907"/>
-        <location filename="../forms/mainWindow.ui" line="1910"/>
+        <location filename="../forms/mainWindow.ui" line="1857"/>
+        <location filename="../forms/mainWindow.ui" line="1860"/>
         <source>Reset grid size</source>
         <translation>Restablecer el tamaño de lacuadrícula</translation>
     </message>
@@ -1161,16 +1212,10 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1923"/>
-        <location filename="../forms/mainWindow.ui" line="1926"/>
-        <source>Draw intermediate grid lines</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../forms/mainWindow.ui" line="1742"/>
-        <location filename="../forms/mainWindow.ui" line="1745"/>
-        <location filename="../forms/mainWindow.ui" line="1758"/>
-        <location filename="../forms/mainWindow.ui" line="1761"/>
+        <location filename="../forms/mainWindow.ui" line="1692"/>
+        <location filename="../forms/mainWindow.ui" line="1695"/>
+        <location filename="../forms/mainWindow.ui" line="1708"/>
+        <location filename="../forms/mainWindow.ui" line="1711"/>
         <source>Capture Web Content</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1210,44 +1255,32 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="660"/>
+        <location filename="../forms/mainWindow.ui" line="762"/>
         <source>Board Mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="753"/>
+        <location filename="../forms/mainWindow.ui" line="855"/>
         <source>Desktop</source>
         <translation type="unfinished">Escritorio</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="756"/>
+        <location filename="../forms/mainWindow.ui" line="858"/>
         <source>Desktop Mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="938"/>
+        <location filename="../forms/mainWindow.ui" line="1040"/>
         <source>Add to document</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1256"/>
-        <location filename="../forms/mainWindow.ui" line="1262"/>
-        <source>Seyes ruled Light Background</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../forms/mainWindow.ui" line="1332"/>
-        <location filename="../forms/mainWindow.ui" line="1338"/>
-        <source>Seyes ruled Dark Background</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../forms/mainWindow.ui" line="1436"/>
+        <location filename="../forms/mainWindow.ui" line="1386"/>
         <source>Ctrl+P</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1703"/>
+        <location filename="../forms/mainWindow.ui" line="1653"/>
         <source>Import one or more pages (supported formats : jpg, png, svg, ubz, pdf)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1256,22 +1289,22 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="obsolete">Añadir a favoritos</translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1942"/>
+        <location filename="../forms/mainWindow.ui" line="1892"/>
         <source>Add Document to favorites</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1956"/>
+        <location filename="../forms/mainWindow.ui" line="1906"/>
         <source>Hints and tips</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1959"/>
+        <location filename="../forms/mainWindow.ui" line="1909"/>
         <source>Open Hints and tips</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/mainWindow.ui" line="1939"/>
+        <location filename="../forms/mainWindow.ui" line="1889"/>
         <source>Favorite</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1307,14 +1340,12 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../../plugins/cffadaptor/src/UBCFFAdaptor.cpp" line="1181"/>
         <source>Element ID = </source>
-        <translation>Elemento ID = </translation>
+        <translation type="vanished">Elemento ID = </translation>
     </message>
     <message>
-        <location filename="../../plugins/cffadaptor/src/UBCFFAdaptor.cpp" line="1183"/>
         <source>Content is not supported in destination format.</source>
-        <translation>El formato de destino no permite este contenido</translation>
+        <translation type="vanished">El formato de destino no permite este contenido</translation>
     </message>
     <message>
         <source>Remove Page</source>
@@ -1324,56 +1355,42 @@ Do you wish to override the security check and continue ?   </source>
         <source>Are you sure you want to remove 1 page from the selected document &apos;%0&apos;?</source>
         <translation type="vanished">¿Está seguro de que quiere eliminar 1 página del documento seleccionado.&apos;%0?</translation>
     </message>
-    <message>
-        <location filename="../../src/adaptors/UBSvgSubsetAdaptor.cpp" line="247"/>
-        <source>Loading scene (%1/%2)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../src/core/UBSceneCache.cpp" line="243"/>
-        <source>Moving cached scenes (%1/%2)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="46"/>
-        <source>Common</source>
-        <translation type="unfinished"></translation>
-    </message>
 </context>
 <context>
     <name>TabWidget</name>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="123"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="124"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="126"/>
         <source>New &amp;Tab</source>
         <translation>Nueva &amp;Pestaña</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="126"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="130"/>
         <source>Clone Tab</source>
         <translation>Duplicar pestaña</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="131"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="135"/>
         <source>&amp;Close Tab</source>
         <translation>&amp;Cerrar pestaña</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="136"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="140"/>
         <source>Close &amp;Other Tabs</source>
         <translation>Cerrar &amp; Otras pestañas</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="141"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="145"/>
         <source>Reload Tab</source>
         <translation>Recargar pestaña</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="149"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="153"/>
         <source>Reload All Tabs</source>
         <translation>Volver a cargar todas las pestañas</translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="223"/>
+        <location filename="../../src/web/simplebrowser/tabwidget.cpp" line="227"/>
         <source>(Untitled)</source>
         <translation>(Sin título)</translation>
     </message>
@@ -1381,19 +1398,63 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBApplication</name>
     <message>
+        <location filename="../../src/core/UBApplication.cpp" line="503"/>
+        <source>Data directory not available</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBApplication.cpp" line="504"/>
+        <source>The OpenBoard data directory is not available:
+%1
+
+OpenBoard will start automatically as soon as this location becomes available.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBApplication.cpp" line="507"/>
+        <source>You can also start OpenBoard locally for this session only, without access to your documents stored in this directory. Documents created in this session are stored on this computer only. The data directory is used again at the next start.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBApplication.cpp" line="511"/>
+        <source>Retry</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBApplication.cpp" line="512"/>
+        <source>Start locally</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBApplication.cpp" line="572"/>
+        <source>Local session</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../../src/core/UBApplication.cpp" line="573"/>
+        <source>OpenBoard is running locally for this session, without access to the configured data directory:
+%1
+
+Documents created in this session are stored on this computer in:
+%2
+
+The configured data directory is used again at the next start.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBApplication.cpp" line="727"/>
         <source>Page Size</source>
         <translation>Tamaño de página</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBApplication.cpp" line="594"/>
+        <location filename="../../src/core/UBApplication.cpp" line="748"/>
         <source>Podcast</source>
         <translation>Podcast</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBApplication.cpp" line="358"/>
-        <location filename="../../src/core/UBApplication.cpp" line="404"/>
-        <location filename="../../src/core/UBApplication.cpp" line="649"/>
+        <location filename="../../src/core/UBApplication.cpp" line="377"/>
+        <location filename="../../src/core/UBApplication.cpp" line="423"/>
+        <location filename="../../src/core/UBApplication.cpp" line="804"/>
         <source>Cannot open your UBX file directly. Please import it in Documents mode instead</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1401,27 +1462,27 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBApplicationController</name>
     <message>
-        <location filename="../../src/core/UBApplicationController.cpp" line="341"/>
+        <location filename="../../src/core/UBApplicationController.cpp" line="346"/>
         <source>Web</source>
         <translation>Web</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBApplicationController.cpp" line="587"/>
+        <location filename="../../src/core/UBApplicationController.cpp" line="592"/>
         <source>New update available, would you go to the web page ?</source>
         <translation>Nueva actualización disponible, ¿desea visitar la página web?</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBApplicationController.cpp" line="593"/>
+        <location filename="../../src/core/UBApplicationController.cpp" line="598"/>
         <source>No update available</source>
         <translation>Ninguna actualización disponible</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBApplicationController.cpp" line="587"/>
+        <location filename="../../src/core/UBApplicationController.cpp" line="592"/>
         <source>Update available</source>
         <translation>Actualización disponible</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBApplicationController.cpp" line="593"/>
+        <location filename="../../src/core/UBApplicationController.cpp" line="598"/>
         <source>Update</source>
         <translation>Actualizar</translation>
     </message>
@@ -1429,98 +1490,94 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBBackgroundPalette</name>
     <message>
-        <location filename="../../src/gui/UBBackgroundPalette.cpp" line="49"/>
+        <location filename="../../src/gui/UBBackgroundPalette.cpp" line="59"/>
         <source>Grid size</source>
         <translation>Tamaño de la cuadrícula</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBBackgroundPalette.cpp" line="50"/>
-        <source>Draw intermediate grid lines</source>
+        <location filename="../../src/gui/UBBackgroundPalette.cpp" line="61"/>
+        <source>Switch background color</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>UBBoardController</name>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1294"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1232"/>
         <source>Downloading content %1 failed</source>
         <translation>Fallo al descargar contenido %1</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1303"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1241"/>
         <source>Download finished</source>
         <translation>Descarga terminada</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1630"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1476"/>
         <source>Unknown tool type %1</source>
         <translation>Tipo de herramienta desconocida %1</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1675"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1521"/>
         <source>Unknown content type %1</source>
         <translation>Tipo de contenido desconocido %1</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="2791"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="2665"/>
         <source>Add Item</source>
         <translation>Añadir elemento</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="2793"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="2667"/>
         <source>All Supported (%1)</source>
         <translation>Todos compatibles (%1)</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="927"/>
         <source>Page %1 deleted</source>
-        <translation>Página %1 eliminada</translation>
+        <translation type="vanished">Página %1 eliminada</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1434"/>
-        <location filename="../../src/board/UBBoardController.cpp" line="1479"/>
-        <location filename="../../src/board/UBBoardController.cpp" line="2396"/>
-        <location filename="../../src/board/UBBoardController.cpp" line="2432"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1330"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1369"/>
         <source>Add file operation failed: file copying error</source>
         <translation>Todas las operaciones con ficheros han fallado. Error al copiar los ficheros</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="109"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="111"/>
         <source>Group</source>
         <translation>Agrupar</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="110"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="112"/>
         <source>Ungroup</source>
         <translation>Desagrupar</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="486"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="558"/>
         <source>Saving document...</source>
         <translation>Guardando documento</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="492"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="564"/>
         <source>Document has just been saved...</source>
         <translation>Acaba de guardarse el documento...</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="915"/>
         <source>Deleting page %1</source>
-        <translation>Borrando página %1</translation>
+        <translation type="vanished">Borrando página %1</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="362"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="368"/>
         <source>Color</source>
         <translation type="unfinished">Color</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1643"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1489"/>
         <source>Untitled</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardController.cpp" line="1670"/>
+        <location filename="../../src/board/UBBoardController.cpp" line="1516"/>
         <source>Could not find document.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1528,12 +1585,12 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBBoardPaletteManager</name>
     <message>
-        <location filename="../../src/board/UBBoardPaletteManager.cpp" line="934"/>
+        <location filename="../../src/board/UBBoardPaletteManager.cpp" line="886"/>
         <source>Error Adding Image to Library</source>
         <translation>Error al añadir la imagen a la biblioteca</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardPaletteManager.cpp" line="929"/>
+        <location filename="../../src/board/UBBoardPaletteManager.cpp" line="881"/>
         <source>CapturedImage</source>
         <translation>Imagen capturada</translation>
     </message>
@@ -1548,12 +1605,12 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBBoardView</name>
     <message>
-        <location filename="../../src/board/UBBoardView.cpp" line="1809"/>
+        <location filename="../../src/board/UBBoardView.cpp" line="1806"/>
         <source>Is it for Board or Widget ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/board/UBBoardView.cpp" line="1810"/>
+        <location filename="../../src/board/UBBoardView.cpp" line="1807"/>
         <source>Are you trying to drop the object(s) inside the widget ?</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1561,29 +1618,114 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBCachePropertiesWidget</name>
     <message>
-        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="81"/>
+        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="80"/>
         <source>Cache Properties</source>
         <translation>Almacenar propiedades en caché</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="95"/>
+        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="94"/>
         <source>Color:</source>
         <translation>Color:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="106"/>
+        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="105"/>
         <source>Shape:</source>
         <translation>Forma:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="125"/>
+        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="124"/>
         <source>Size:</source>
         <translation>Tamaño:</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="136"/>
+        <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="135"/>
         <source>Close</source>
         <translation>Cerrar</translation>
+    </message>
+</context>
+<context>
+    <name>UBColorPreferencesDialog</name>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="73"/>
+        <source>Color Preferences</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="88"/>
+        <source>This setting applies to the pen and marker palettes.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="96"/>
+        <source>Palette size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="122"/>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="141"/>
+        <source>Light background</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="123"/>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="142"/>
+        <source>Dark background</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="136"/>
+        <source>Reset pen</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="139"/>
+        <source>Pen</source>
+        <translation type="unfinished">Bolígrafo</translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="155"/>
+        <source>Reset marker</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="163"/>
+        <source>Marker opacity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="179"/>
+        <source>Marker</source>
+        <translation type="unfinished">Marcador</translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="196"/>
+        <source>When you switch between light and dark background in OpenBoard, each color is replaced by its counterpart so your annotations stay readable.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="207"/>
+        <source>Default settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="311"/>
+        <source>Select Pen Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="336"/>
+        <source>Select Marker Color</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="708"/>
+        <source>Color %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="710"/>
+        <source>Shortcut: %1</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1622,7 +1764,7 @@ Do you wish to override the security check and continue ?   </source>
 <context>
     <name>UBDocumentController</name>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="1997"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1872"/>
         <source>New Folder</source>
         <translation>Nueva carpeta</translation>
     </message>
@@ -1631,129 +1773,129 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Página %1</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2169"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2044"/>
         <source>Add Folder of Images</source>
         <translation>Añadir carpeta de imágenes</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2170"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2045"/>
         <source>Add Images</source>
         <translation>Añadir imágenes</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2171"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2046"/>
         <source>Add Pages from File</source>
         <translation>Añadir página desde archivo</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2465"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2477"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3329"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2357"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2369"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3223"/>
         <source>Opening document in Board. Please wait...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2483"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3335"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2375"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3229"/>
         <source>Document opened successfully</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2537"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2429"/>
         <source>Duplicating Document %1</source>
         <translation>Duplicando documento %1</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2541"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2433"/>
         <source>Document %1 copied</source>
         <translation>Documento %1 copiado</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3228"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3122"/>
         <source>Open Supported File</source>
         <translation>Abrir archivo compatible</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3156"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3243"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3050"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3137"/>
         <source>Importing file %1...</source>
         <translation>Importando archivo %1...</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3165"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3260"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3059"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3154"/>
         <source>Failed to import file ... </source>
         <translation>Fallo al importar archivo ...</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3185"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3079"/>
         <source>Import all Images from Folder</source>
         <translation>Importar todas las imágenes desde la carpeta</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3729"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3730"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3750"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3751"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3619"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3620"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3640"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3641"/>
         <source>Delete</source>
         <translation>Eliminar</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3744"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3745"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3756"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3757"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3634"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3635"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3646"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3647"/>
         <source>Empty</source>
         <translation>Vaciar</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="1909"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3704"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3705"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3725"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3726"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3761"/>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3762"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1780"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3594"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3595"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3615"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3616"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3651"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3652"/>
         <source>Trash</source>
         <translation>Papelera</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3439"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3333"/>
         <source>Open Document</source>
         <translation>Abrir documento</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3495"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3389"/>
         <source>Add all Images to Document</source>
         <translation>Añadir todas las imágenes al documento</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3496"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3390"/>
         <source>All Images (%1)</source>
         <translation>Todas las imágenes (%1)</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3517"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3411"/>
         <source>Selection does not contain any image files!</source>
         <translation>¡La selección no contiene ningún archivo de imágenes!</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3206"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3100"/>
         <source>Folder does not contain any image files</source>
         <translation>La carpeta no contiene ningún fichero con imágenes</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="1910"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1781"/>
         <source>Untitled Documents</source>
         <translation>Documentos sin título</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3440"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3334"/>
         <source>The document &apos;%1&apos; has been generated with a newer version of OpenBoard (%2). By opening it, you may lose some information. Do you want to proceed?</source>
         <translation>El documento &apos;%1&apos; fue generado con una nueva versión de OpenBoard (%2). Al abrirlo, puede perder información. Desea continuar?</translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/document/UBDocumentController.cpp" line="2527"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2419"/>
         <source>duplicated %1 page</source>
         <comment>duplicated %1 pages</comment>
         <translation>
@@ -1774,165 +1916,191 @@ Do you wish to override the security check and continue ?   </source>
         <translation type="vanished">Página de título</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2584"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2476"/>
         <source>Complete deletion of %1 documents/folders</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2585"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2477"/>
         <source>You are about to permanantly delete %1 documents and/or folders. Are you sure ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2669"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2561"/>
         <source>Complete deletion of folder &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2670"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2562"/>
         <source>You are about to permanantly delete folder &quot;%1&quot;. Are you sure ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2675"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2567"/>
         <source>Complete deletion of document &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2676"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2568"/>
         <source>You are about to permanantly delete document &quot;%1&quot;. Are you sure ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2693"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2585"/>
         <source>Emptying My Documents</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2694"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2586"/>
         <source>You are about to entirely empty the folder &quot;My Documents&quot;. All your documents will be moved to trash. Are you sure ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2730"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2622"/>
         <source>Emptying Trash</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2731"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2623"/>
         <source>You are about to entirely empty the trash. All documents and folders in it will be permanently deleted. Are you sure ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2747"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2639"/>
         <source>Moving %1 elements to trash</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2748"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2640"/>
         <source>You are about to move %1 documents and/or folders to trash. Are you sure ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2756"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2648"/>
         <source>Move folder &quot;%1&quot;to trash</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2757"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2649"/>
         <source>You are about to move folder &quot;%1&quot; to trash. Are you sure ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2763"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2655"/>
         <source>Move document &quot;%1&quot;to trash</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="2764"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="2656"/>
         <source>You are about to move document &quot;%1&quot; to trash. Are you sure ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="3116"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="3010"/>
         <source>Open Supported File(s)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="64"/>
+        <location filename="../../src/document/UBDocument.cpp" line="90"/>
         <source>Moving %1 pages of the document &quot;%2&quot; to trash</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="66"/>
+        <location filename="../../src/document/UBDocument.cpp" line="92"/>
         <source>You are about to move %1 pages of the document &quot;%2&quot; to trash. Are you sure ?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="73"/>
+        <location filename="../../src/document/UBDocument.cpp" line="99"/>
         <source>Remove page %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocument.cpp" line="74"/>
+        <location filename="../../src/document/UBDocument.cpp" line="100"/>
         <source>You are about to remove page %1 of the document &quot;%2&quot;. Are you sure ?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/document/UBDocument.cpp" line="482"/>
+        <location filename="../../src/document/UBDocument.cpp" line="606"/>
+        <source>Scanning page %1 of %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/document/UBDocument.cpp" line="516"/>
+        <source>Scan terminated</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/document/UBDocument.cpp" line="649"/>
+        <location filename="../../src/document/UBDocument.cpp" line="689"/>
+        <source>Scan completed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/document/UBDocument.cpp" line="751"/>
+        <source>Wait for the document scan to finish</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/document/UBDocument.cpp" line="761"/>
+        <source>Document scan finished</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>UBDocumentManager</name>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="77"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="76"/>
         <source>images</source>
         <translation>Imágenes</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="78"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="77"/>
         <source>videos</source>
         <translation>Vídeos</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="79"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="78"/>
         <source>objects</source>
         <translation>Objetos</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="80"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="79"/>
         <source>widgets</source>
         <translation>Widgets</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="134"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="129"/>
         <source>All supported files (*.%1)</source>
         <translation>Todos los archivos compatibles (*.%1)</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="219"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="337"/>
         <source>Creating %1 pages. Please wait...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="350"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="299"/>
         <source>File %1 saved</source>
         <translation>Archivo %1 guardado</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="297"/>
         <source>Inserting page %1 of %2</source>
-        <translation>Insertando página %1 de %2</translation>
+        <translation type="vanished">Insertando página %1 de %2</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="234"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="206"/>
         <source>Import successful.</source>
         <translation>Importación correcta</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="305"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="254"/>
         <source>Import of file %1 successful.</source>
         <translation>El archivo %1 se ha importado correctamente</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBDocumentManager.cpp" line="255"/>
+        <location filename="../../src/core/UBDocumentManager.cpp" line="226"/>
         <source>Importing file %1</source>
         <translation>Importando el fichero %1</translation>
     </message>
@@ -1961,7 +2129,7 @@ Do you wish to override the security check and continue ?   </source>
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="185"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="183"/>
         <source>The name %1 is allready used.
 Keeping this name will replace the document.
 Providing a new name will create a new document.</source>
@@ -1975,17 +2143,17 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
         <translation type="unfinished">Cambiar nombre</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="133"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="131"/>
         <source>Replace all</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="134"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="132"/>
         <source>Skip</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="135"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="133"/>
         <source>Skip all</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1993,19 +2161,18 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBDocumentTreeModel</name>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="390"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="384"/>
         <source>My documents</source>
         <translation>Mis documentos</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="394"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="388"/>
         <source>Trash</source>
         <translation>Papelera</translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/document/UBDocumentController.cpp" line="749"/>
         <source>%1 pages copied</source>
-        <translation>
+        <translation type="vanished">
             <numerusform>%1 páginas copiadas</numerusform>
             <numerusform></numerusform>
         </translation>
@@ -2014,7 +2181,7 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBDocumentTreeView</name>
     <message numerus="yes">
-        <location filename="../../src/document/UBDocumentController.cpp" line="1690"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1576"/>
         <source>%1 pages copied</source>
         <translation>
             <numerusform>%1 páginas copiadas</numerusform>
@@ -2030,7 +2197,7 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
         <translation type="vanished">¿Está seguro de que desea eliminar el/los elemento(s) seleccionado(s)?</translation>
     </message>
     <message>
-        <location filename="../../src/document/UBDocumentController.cpp" line="1650"/>
+        <location filename="../../src/document/UBDocumentController.cpp" line="1567"/>
         <source>Copying page %1/%2</source>
         <translation type="unfinished">Copiando página %1/%2</translation>
     </message>
@@ -2038,12 +2205,12 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBDownloadWidget</name>
     <message>
-        <location filename="../../src/gui/UBDownloadWidget.cpp" line="55"/>
+        <location filename="../../src/gui/UBDownloadWidget.cpp" line="56"/>
         <source>Downloading files</source>
         <translation>Descargando archivos</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBDownloadWidget.cpp" line="74"/>
+        <location filename="../../src/gui/UBDownloadWidget.cpp" line="75"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
@@ -2077,7 +2244,7 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
         <translation>Página completa</translation>
     </message>
     <message>
-        <location filename="../../src/web/UBEmbedController.cpp" line="236"/>
+        <location filename="../../src/web/UBEmbedController.cpp" line="240"/>
         <source>Web</source>
         <translation>Web</translation>
     </message>
@@ -2124,50 +2291,45 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBExportCFF</name>
     <message>
-        <location filename="../../src/adaptors/UBExportCFF.cpp" line="53"/>
         <source>Export to IWB</source>
-        <translation>Exportar a IWB</translation>
+        <translation type="vanished">Exportar a IWB</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportCFF.cpp" line="68"/>
         <source>Export as IWB File</source>
-        <translation>Exportar como fichero IWB</translation>
+        <translation type="vanished">Exportar como fichero IWB</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportCFF.cpp" line="75"/>
         <source>Exporting document...</source>
-        <translation>Exportando documento...</translation>
+        <translation type="vanished">Exportando documento...</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportCFF.cpp" line="81"/>
         <source>Export successful.</source>
-        <translation>Exportación satisfactoria.</translation>
+        <translation type="vanished">Exportación satisfactoria.</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportCFF.cpp" line="85"/>
         <source>Export failed.</source>
-        <translation>Fallo en la exportación</translation>
+        <translation type="vanished">Fallo en la exportación</translation>
     </message>
 </context>
 <context>
     <name>UBExportDocument</name>
     <message>
-        <location filename="../../src/adaptors/UBExportDocument.cpp" line="55"/>
+        <location filename="../../src/adaptors/UBExportDocument.cpp" line="57"/>
         <source>Page</source>
         <translation>Página</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocument.cpp" line="65"/>
+        <location filename="../../src/adaptors/UBExportDocument.cpp" line="67"/>
         <source>Export as UBZ File</source>
         <translation>Exportar como archivo UBZ</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocument.cpp" line="104"/>
+        <location filename="../../src/adaptors/UBExportDocument.cpp" line="116"/>
         <source>Exporting %1 %2 of %3</source>
         <translation>Exportando %1 %2 de %3</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocument.cpp" line="116"/>
+        <location filename="../../src/adaptors/UBExportDocument.cpp" line="128"/>
         <source>Export to OpenBoard Format</source>
         <translation>Exportar al formato OpenBoard</translation>
     </message>
@@ -2175,34 +2337,34 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBExportDocumentSetAdaptor</name>
     <message>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="75"/>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="84"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="76"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="85"/>
         <source>Failed to export...</source>
         <translation>Fallo en la exportación...</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="78"/>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="91"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="79"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="92"/>
         <source>Export as UBX File</source>
         <translation>Exportar como archivo UBX</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="99"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="100"/>
         <source>Exporting document...</source>
         <translation>Exportando documento...</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="103"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="104"/>
         <source>Export successful.</source>
         <translation>Exportación satisfactoria.</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="107"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="108"/>
         <source>Export failed.</source>
         <translation>Fallo de la exportación.</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="153"/>
+        <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="154"/>
         <source>Export to OpenBoard UBX Format</source>
         <translation>Exportar al formato OpenBoard UBX</translation>
     </message>
@@ -2210,18 +2372,18 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBExportFullPDF</name>
     <message>
-        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="185"/>
+        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="191"/>
         <source>Export as PDF File</source>
         <translation>Exportar como archivo PDF</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="363"/>
+        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="376"/>
         <source>Export to PDF</source>
         <translation>Exportar a PDF</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="313"/>
-        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="327"/>
+        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="326"/>
+        <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="340"/>
         <source>The original PDF imported in OpenBoard seems not valid and could not be merged with your annotations. Please repair it and then reimport it in OpenBoard. The current export will be done with detailed (heavy) images of the pages of the original PDF instead, to avoid complete export failure.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2229,17 +2391,17 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBExportPDF</name>
     <message>
-        <location filename="../../src/adaptors/UBExportPDF.cpp" line="67"/>
+        <location filename="../../src/adaptors/UBExportPDF.cpp" line="64"/>
         <source>Export as PDF File</source>
         <translation>Exportar como archivo PDF</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportPDF.cpp" line="105"/>
+        <location filename="../../src/adaptors/UBExportPDF.cpp" line="109"/>
         <source>Exporting page %1 of %2</source>
         <translation>Exportando página %1 de %2</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBExportPDF.cpp" line="165"/>
+        <location filename="../../src/adaptors/UBExportPDF.cpp" line="169"/>
         <source>Export to PDF</source>
         <translation>Exportación a PDF</translation>
     </message>
@@ -2298,42 +2460,42 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBFeaturesActionBar</name>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="71"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="70"/>
         <source>Add to favorites</source>
         <translation>Añadir a favoritos</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="73"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="72"/>
         <source>Share</source>
         <translation>Compartir</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="74"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="73"/>
         <source>Search</source>
         <translation>Buscar</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="76"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="75"/>
         <source>Delete</source>
         <translation>Eliminar</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="77"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="76"/>
         <source>Back to folder</source>
         <translation>Regresar a la carpeta</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="72"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="71"/>
         <source>Remove from favorites</source>
         <translation>Eliminar de favoritos</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="78"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="77"/>
         <source>Create new folder</source>
         <translation>Crear nueva carpeta</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="75"/>
+        <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="74"/>
         <source>Rescan file system</source>
         <translation>Comprobar los ficheros del sistema</translation>
     </message>
@@ -2341,59 +2503,61 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBFeaturesController</name>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="915"/>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="1044"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="949"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="1075"/>
         <source>ImportedImage</source>
         <translation>Imagen importada</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="337"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="376"/>
         <source>Audios</source>
         <translation>Ficheros de Audio</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="338"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="377"/>
         <source>Movies</source>
         <translation>Películas</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="339"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="378"/>
         <source>Pictures</source>
         <translation>Imágenes</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="341"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="379"/>
         <source>Interactivities</source>
         <translation>Interactividades</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="342"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="380"/>
         <source>Applications</source>
         <translation>Aplicaciones</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="343"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="381"/>
         <source>Shapes</source>
         <translation>Formas</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="344"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="382"/>
         <source>Favorites</source>
         <translation>Favoritos</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="345"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="383"/>
         <source>Web search</source>
         <translation>Búsqueda Web</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="347"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="385"/>
         <source>Trash</source>
         <translation>Papelera</translation>
     </message>
     <message>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="741"/>
-        <location filename="../../src/board/UBFeaturesController.cpp" line="747"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="781"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="781"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="781"/>
+        <location filename="../../src/board/UBFeaturesController.cpp" line="787"/>
         <source>Web</source>
         <translation type="unfinished">Web</translation>
     </message>
@@ -2401,17 +2565,17 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBFeaturesNewFolderDialog</name>
     <message>
-        <location filename="../../src/gui/UBFeaturesWidget.cpp" line="657"/>
+        <location filename="../../src/gui/UBFeaturesWidget.cpp" line="653"/>
         <source>Accept</source>
         <translation>Aceptar</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesWidget.cpp" line="658"/>
+        <location filename="../../src/gui/UBFeaturesWidget.cpp" line="654"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBFeaturesWidget.cpp" line="659"/>
+        <location filename="../../src/gui/UBFeaturesWidget.cpp" line="655"/>
         <source>Enter a new folder name</source>
         <translation>Introduzca en nuevo nombre para la carpeta</translation>
     </message>
@@ -2422,6 +2586,14 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
         <location filename="../../src/gui/UBFeaturesWidget.cpp" line="762"/>
         <source>Loading </source>
         <translation>Cargando </translation>
+    </message>
+</context>
+<context>
+    <name>UBFloatingPalette</name>
+    <message>
+        <location filename="../../src/gui/UBFloatingPalette.cpp" line="350"/>
+        <source>Close</source>
+        <translation type="unfinished">Cerrar</translation>
     </message>
 </context>
 <context>
@@ -2445,27 +2617,27 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBGraphicsItemDelegate</name>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="788"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="782"/>
         <source>Locked</source>
         <translation>Bloqueado</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="795"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="789"/>
         <source>Visible on Extended Screen</source>
         <translation>Visible en pantalla extendida</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="811"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="805"/>
         <source>Set as background</source>
         <translation>Definir como fondo</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="821"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="815"/>
         <source>Web Inspector</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="803"/>
+        <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="797"/>
         <source>Hide on Extended Screen when selected</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2488,23 +2660,23 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBGraphicsMediaItem</name>
     <message>
-        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="490"/>
+        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="484"/>
         <source>Media resource couldn&apos;t be resolved</source>
         <translation>No se pudo resolver el recurso multimedia</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="493"/>
+        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="487"/>
         <source>Unsupported media format</source>
         <translation>Formato multimedia no soportado</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="497"/>
+        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="491"/>
         <source>Media playback service not found</source>
         <translation>Servicio de reprodución multimedia no encontrado</translation>
     </message>
     <message>
-        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="500"/>
-        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="503"/>
+        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="494"/>
+        <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="497"/>
         <source>Media error: </source>
         <translation>Error multimedia:</translation>
     </message>
@@ -2520,8 +2692,8 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBGraphicsRuler</name>
     <message>
-        <location filename="../../src/tools/UBGraphicsRuler.cpp" line="167"/>
-        <location filename="../../src/tools/UBGraphicsRuler.cpp" line="171"/>
+        <location filename="../../src/tools/UBGraphicsRuler.cpp" line="166"/>
+        <location filename="../../src/tools/UBGraphicsRuler.cpp" line="170"/>
         <source>use arrow keys for precise moves</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2550,8 +2722,8 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBGraphicsTriangle</name>
     <message>
-        <location filename="../../src/tools/UBGraphicsTriangle.cpp" line="449"/>
-        <location filename="../../src/tools/UBGraphicsTriangle.cpp" line="453"/>
+        <location filename="../../src/tools/UBGraphicsTriangle.cpp" line="447"/>
+        <location filename="../../src/tools/UBGraphicsTriangle.cpp" line="451"/>
         <source>use arrow keys for precise moves</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2559,15 +2731,14 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBGraphicsW3CWidgetItem</name>
     <message>
-        <location filename="../../src/domain/UBGraphicsWidgetItem.cpp" line="1248"/>
         <source>Web</source>
-        <translation>Web</translation>
+        <translation type="vanished">Web</translation>
     </message>
 </context>
 <context>
     <name>UBGraphicsWidgetItem</name>
     <message>
-        <location filename="../../src/domain/UBGraphicsWidgetItem.cpp" line="837"/>
+        <location filename="../../src/domain/UBGraphicsWidgetItem.cpp" line="792"/>
         <source>Loading ...</source>
         <translation>Cargando...</translation>
     </message>
@@ -2588,33 +2759,24 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBImportCFF</name>
     <message>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="81"/>
         <source>Common File Format (</source>
-        <translation>Formato de archivo común (</translation>
+        <translation type="vanished">Formato de archivo común (</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="103"/>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="246"/>
         <source>Importing file %1...</source>
-        <translation>Importando archivo %1...</translation>
+        <translation type="vanished">Importando archivo %1...</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="117"/>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="262"/>
         <source>Import of file %1 failed.</source>
-        <translation>Fallo en la importanción del archivo %1.</translation>
+        <translation type="vanished">Fallo en la importanción del archivo %1.</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="133"/>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="290"/>
         <source>Import successful.</source>
-        <translation>Importación satisfactoria.</translation>
+        <translation type="vanished">Importación satisfactoria.</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="139"/>
-        <location filename="../../src/adaptors/UBImportCFF.cpp" line="295"/>
         <source>Import failed.</source>
-        <translation>Fallo de la importación.</translation>
+        <translation type="vanished">Fallo de la importación.</translation>
     </message>
 </context>
 <context>
@@ -2706,7 +2868,7 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBKeyboardPalette</name>
     <message>
-        <location filename="../../src/gui/UBKeyboardPalette_linux.cpp" line="173"/>
+        <location filename="../../src/gui/UBKeyboardPalette_linux.cpp" line="68"/>
         <location filename="../../src/gui/UBKeyboardPalette_win.cpp" line="87"/>
         <source>Enter</source>
         <translation>Entrar</translation>
@@ -2715,17 +2877,17 @@ Proporcionar un nuevo nombre creará un nuevo documento.</translation>
 <context>
     <name>UBMainWindow</name>
     <message>
-        <location filename="../../src/gui/UBMainWindow.cpp" line="205"/>
+        <location filename="../../src/gui/UBMainWindow.cpp" line="200"/>
         <source>Yes</source>
         <translation>Sí</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBMainWindow.cpp" line="206"/>
+        <location filename="../../src/gui/UBMainWindow.cpp" line="201"/>
         <source>No</source>
         <translation>No</translation>
     </message>
     <message>
-        <location filename="../../src/gui/UBMainWindow.cpp" line="231"/>
+        <location filename="../../src/gui/UBMainWindow.cpp" line="226"/>
         <source>Ok</source>
         <translation>Ok</translation>
     </message>
@@ -2802,37 +2964,32 @@ Do you want to ignore these errors for this host?</source>
 <context>
     <name>UBPersistenceManager</name>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="266"/>
+        <location filename="../../src/core/UBPersistenceManager.cpp" line="264"/>
         <source>Retrieved - %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="280"/>
+        <location filename="../../src/document/UBDocument.cpp" line="574"/>
         <source>Broken - %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="748"/>
+        <location filename="../../src/core/UBPersistenceManager.cpp" line="740"/>
         <source>(copy)</source>
         <translation>(copiar)</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="1419"/>
+        <location filename="../../src/core/UBPersistenceManager.cpp" line="1123"/>
         <source>Document Repository Loss</source>
         <translation>Pérdida de depósito de documentos</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="1419"/>
+        <location filename="../../src/core/UBPersistenceManager.cpp" line="1123"/>
         <source>OpenBoard has lost access to the document repository &apos;%1&apos;. Unfortunately the application must shut down to avoid data corruption. Latest changes may be lost as well.</source>
         <translation>OpenBoard perdió el acceso al repositorio de documentos &apos;%1&apos;. Desafortunadamente, la aplicación debe cerrarse para evitar la corrrupción de datos. También se pueden perder los últimos cambios. </translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="1172"/>
-        <source>Renaming pages (%1/%2)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../src/core/UBPersistenceManager.cpp" line="227"/>
+        <location filename="../../src/core/UBPersistenceManager.cpp" line="219"/>
         <source>Retrieving all your documents (found : %1)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2840,32 +2997,32 @@ Do you want to ignore these errors for this host?</source>
 <context>
     <name>UBPlatformUtils</name>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="462"/>
-        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="429"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="476"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="446"/>
         <source>English</source>
         <translation>Inglés</translation>
     </message>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="463"/>
-        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="430"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="477"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="447"/>
         <source>Russian</source>
         <translation>Ruso</translation>
     </message>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="464"/>
-        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="433"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="478"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="450"/>
         <source>German</source>
         <translation>Alemán</translation>
     </message>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="465"/>
-        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="431"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="479"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="448"/>
         <source>French</source>
         <translation>Francés</translation>
     </message>
     <message>
-        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="466"/>
-        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="432"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="480"/>
+        <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="449"/>
         <source>Swiss French</source>
         <translation>Francés-Suizo</translation>
     </message>
@@ -2873,77 +3030,77 @@ Do you want to ignore these errors for this host?</source>
 <context>
     <name>UBPodcastController</name>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="399"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="406"/>
         <source>Failed to start encoder ...</source>
         <translation>Fallo al iniciar el codificador...</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="404"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="411"/>
         <source>No Podcast encoder available ...</source>
         <translation>Ningún condificador de Podcast disponible...</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="531"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="549"/>
         <source>Part %1</source>
         <translation>Parte %1</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="682"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="751"/>
         <source>on your desktop ...</source>
         <translation>en su escritorio...</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="686"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="755"/>
         <source>in folder %1</source>
         <translation>en carpeta %1</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="689"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="758"/>
         <source>Podcast created %1</source>
         <translation>Podcast creado %1</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="708"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="777"/>
         <source>Podcast recording error (%1)</source>
         <translation>Error en la grabación de podcast (%1)</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="860"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="936"/>
         <source>Default Audio Input</source>
         <translation>Entrada de audio predeterminada</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="863"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="939"/>
         <source>No Audio Recording</source>
         <translation>Ninguna grabación de audio</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="902"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="978"/>
         <source>Small</source>
         <translation>Pequeño</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="903"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="979"/>
         <source>Medium</source>
         <translation>Medio</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="904"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="980"/>
         <source>Full</source>
         <translation>Completo</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="939"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="1015"/>
         <source>Publish to Intranet</source>
         <translation>Publicar en Intranet</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="946"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="1022"/>
         <source>Publish to Youtube</source>
         <translation>Publicar en Youtube</translation>
     </message>
     <message>
-        <location filename="../../src/podcast/UBPodcastController.cpp" line="371"/>
+        <location filename="../../src/podcast/UBPodcastController.cpp" line="378"/>
         <source>OpenBoard Cast</source>
         <translation>OpenBoard Cast</translation>
     </message>
@@ -2951,25 +3108,66 @@ Do you want to ignore these errors for this host?</source>
 <context>
     <name>UBPreferencesController</name>
     <message>
-        <location filename="../../src/core/UBPreferencesController.cpp" line="155"/>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="139"/>
+        <source>Mouse button already in use</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="164"/>
+        <source>Stylus button already in use</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="286"/>
         <source>version: </source>
         <translation>versión:</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPreferencesController.cpp" line="284"/>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="404"/>
         <source>Marker is pressure sensitive</source>
         <translation>El marcador es sensible a la presión</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBPreferencesController.cpp" line="113"/>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="443"/>
+        <source>Key sequence already in use</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="179"/>
         <source>Use all available displays</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>UBPreferredBackgroundWidget</name>
+    <message>
+        <location filename="../../src/gui/UBPreferredBackgroundWidget.cpp" line="142"/>
+        <source>Delete background</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/gui/UBPreferredBackgroundWidget.cpp" line="143"/>
+        <source>Do you want to delete the background</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>UBScreenLayoutPreview</name>
+    <message>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="1051"/>
+        <source>No displays detected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/core/UBPreferencesController.cpp" line="1066"/>
+        <source>Invalid display layout</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>UBSettings</name>
     <message>
-        <location filename="../../src/core/UBSettings.cpp" line="1022"/>
+        <location filename="../../src/core/UBSettings.cpp" line="1393"/>
         <source>My Movies</source>
         <translation>Mis películas</translation>
     </message>
@@ -2977,195 +3175,196 @@ Do you want to ignore these errors for this host?</source>
 <context>
     <name>UBShortcutManager</name>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="120"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="61"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="135"/>
         <source>Common</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="136"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="156"/>
         <source>Board</source>
         <translation type="unfinished">Pizarra</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="151"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="170"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="173"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="171"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="190"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="193"/>
         <source>Stylus Palette</source>
         <translation type="unfinished">Paleta del lápiz</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="175"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="195"/>
         <source>Lines and colours</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="189"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="214"/>
         <source>Background</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="201"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="220"/>
         <source>Podcast</source>
         <translation type="unfinished">Podcast</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="224"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="243"/>
         <source>First scene</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="225"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="244"/>
         <source>Show first scene</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="231"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="250"/>
         <source>Last scene</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="232"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="251"/>
         <source>Show last scene</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="259"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="278"/>
         <source>Zoom reset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="260"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="279"/>
         <source>Reset zoom factor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="266"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="285"/>
         <source>Scroll left</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="267"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="286"/>
         <source>Scroll page left</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="273"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="292"/>
         <source>Scroll right</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="274"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="293"/>
         <source>Scroll page right</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="280"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="299"/>
         <source>Scroll up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="281"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="300"/>
         <source>Scroll page up</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="287"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="306"/>
         <source>Scroll down</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="288"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="307"/>
         <source>Scroll page down</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="293"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="312"/>
         <source>Built-in (not editable)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="466"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="485"/>
         <source>Command</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="469"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="488"/>
         <source>Description</source>
         <translation type="unfinished">Descripción</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="472"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="491"/>
         <source>Key Sequence</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="475"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="494"/>
         <source>Mouse Button</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="478"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="497"/>
         <source>Tablet Button</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="629"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="650"/>
         <source>Left</source>
         <comment>MouseButton</comment>
         <translation type="unfinished">Izquierda</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="630"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="651"/>
         <source>Right</source>
         <comment>MouseButton</comment>
         <translation type="unfinished">Derecha</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="631"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="652"/>
         <source>Middle</source>
         <comment>MouseButton</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="632"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="653"/>
         <source>Back</source>
         <comment>MouseButton</comment>
         <translation type="unfinished">Atrás</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="633"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="654"/>
         <source>Forward</source>
         <comment>MouseButton</comment>
         <translation type="unfinished">Hacia delante</translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="634"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="655"/>
         <source>Task</source>
         <comment>MouseButton</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="635"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="636"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="637"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="638"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="639"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="640"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="641"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="642"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="643"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="644"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="645"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="646"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="647"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="648"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="649"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="650"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="651"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="652"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="653"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="654"/>
-        <location filename="../../src/core/UBShortcutManager.cpp" line="655"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="656"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="657"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="658"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="659"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="660"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="661"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="662"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="663"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="664"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="665"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="666"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="667"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="668"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="669"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="670"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="671"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="672"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="673"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="674"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="675"/>
+        <location filename="../../src/core/UBShortcutManager.cpp" line="676"/>
         <source>Extra</source>
         <comment>MouseButton</comment>
         <translation type="unfinished"></translation>
@@ -3174,34 +3373,20 @@ Do you want to ignore these errors for this host?</source>
 <context>
     <name>UBStartupHintsPalette</name>
     <message>
-        <location filename="../../src/gui/UBStartupHintsPalette.cpp" line="67"/>
+        <location filename="../../src/gui/UBStartupHintsPalette.cpp" line="69"/>
         <source>Visible next time</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
-    <name>UBTeacherBarWidget</name>
-    <message>
-        <source></source>
-        <translation></translation>
-    </message>
-</context>
-<context>
     <name>UBThumbnailAdaptor</name>
     <message>
-        <location filename="../../src/adaptors/UBThumbnailAdaptor.cpp" line="74"/>
         <source>Generating preview thumbnails ...</source>
-        <translation>Generando miniaturas de previsualización...</translation>
+        <translation type="vanished">Generando miniaturas de previsualización...</translation>
     </message>
     <message>
-        <location filename="../../src/adaptors/UBThumbnailAdaptor.cpp" line="80"/>
         <source>%1 thumbnails generated ...</source>
-        <translation>%1 miniaturas generadas...</translation>
-    </message>
-    <message>
-        <location filename="../../src/adaptors/UBThumbnailAdaptor.cpp" line="128"/>
-        <source>Loading thumbnails (%1 pages)</source>
-        <translation type="unfinished"></translation>
+        <translation type="vanished">%1 miniaturas generadas...</translation>
     </message>
     <message>
         <source>loading thumbnail of page %1</source>
@@ -3431,7 +3616,7 @@ Por favor, reinicie la aplicación para acceder a los documentos actualizados.</
 <context>
     <name>UBZLayerController</name>
     <message>
-        <location filename="../../src/domain/UBGraphicsScene.cpp" line="205"/>
+        <location filename="../../src/domain/UBGraphicsScene.cpp" line="204"/>
         <source>Bottom layer limit reached</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3473,66 +3658,74 @@ Por favor, reinicie la aplicación para acceder a los documentos actualizados.</
 <context>
     <name>WebPage</name>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="110"/>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="119"/>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="136"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="114"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="123"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="140"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="144"/>
         <source>Certificate Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="159"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="163"/>
         <source>Enter username and password for &quot;%1&quot; at %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="177"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="194"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="205"/>
         <source>Allow %1 to access your location information?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="179"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="182"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="207"/>
         <source>Allow %1 to access your microphone?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="181"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="184"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="209"/>
         <source>Allow %1 to access your webcam?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="183"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="186"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="211"/>
         <source>Allow %1 to access your microphone and webcam?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="185"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="192"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="213"/>
         <source>Allow %1 to lock your mouse cursor?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="187"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="188"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="215"/>
         <source>Allow %1 to capture video of your desktop?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="189"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="190"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="217"/>
         <source>Allow %1 to capture audio and video of your desktop?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="202"/>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="249"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="230"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="246"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="294"/>
         <source>Permission Request</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="230"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="275"/>
         <source>Connect to proxy &quot;%1&quot; using:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/web/simplebrowser/webpage.cpp" line="250"/>
+        <location filename="../../src/web/simplebrowser/webpage.cpp" line="295"/>
         <source>Allow %1 to open all %2 links?</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3584,12 +3777,12 @@ Do you want to reload the page ?</source>
 <context>
     <name>XPDFRenderer</name>
     <message>
-        <location filename="../../src/pdf/XPDFRenderer.cpp" line="334"/>
+        <location filename="../../src/pdf/XPDFRenderer.cpp" line="313"/>
         <source>Processing...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/pdf/XPDFRenderer.cpp" line="79"/>
+        <location filename="../../src/pdf/XPDFRenderer.cpp" line="81"/>
         <source>an error occured while trying to open the PDF file</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3658,52 +3851,49 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>brushProperties</name>
     <message>
-        <location filename="../forms/brushProperties.ui" line="167"/>
         <source>On Light Background</source>
-        <translation>Sobre fondo claro</translation>
+        <translation type="vanished">Sobre fondo claro</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="228"/>
         <source>On Dark Background</source>
-        <translation>Sobre fondo oscuro</translation>
+        <translation type="vanished">Sobre fondo oscuro</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="98"/>
         <source>Opacity</source>
-        <translation>Opacidad</translation>
+        <translation type="vanished">Opacidad</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="276"/>
+        <location filename="../forms/brushProperties.ui" line="32"/>
         <source>Line Width</source>
         <translation>Ancho de línea</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="336"/>
+        <location filename="../forms/brushProperties.ui" line="92"/>
         <source>Medium</source>
         <translation>Medio</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="362"/>
+        <location filename="../forms/brushProperties.ui" line="118"/>
         <source>Strong</source>
         <translation>Fuerte</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="454"/>
+        <location filename="../forms/brushProperties.ui" line="210"/>
         <source>Fine</source>
         <translation>Fino</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="53"/>
+        <location filename="../forms/brushProperties.ui" line="247"/>
         <source>Pen is Pressure Sensitive</source>
         <translation>El bolígrafo es sensible a la presión</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="504"/>
+        <location filename="../forms/brushProperties.ui" line="297"/>
         <source>Show preview circle from</source>
         <translation>Mostrar vista previa del círculo de</translation>
     </message>
     <message>
-        <location filename="../forms/brushProperties.ui" line="514"/>
+        <location filename="../forms/brushProperties.ui" line="307"/>
         <source>px</source>
         <translation>px</translation>
     </message>
@@ -3759,9 +3949,14 @@ p, li { white-space: pre-wrap; }
         <translation>Orden alfabético</translation>
     </message>
     <message>
-        <location filename="../forms/documents.ui" line="130"/>
+        <location filename="../forms/documents.ui" line="114"/>
         <source>Sort Order</source>
         <translation>Orden de clasificación</translation>
+    </message>
+    <message>
+        <location filename="../forms/documents.ui" line="135"/>
+        <source>filter the documents</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -3777,117 +3972,187 @@ p, li { white-space: pre-wrap; }
         <translation>versión : …</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="48"/>
+        <location filename="../forms/preferences.ui" line="45"/>
         <source>Default Settings</source>
         <translation>Configuración predeterminada</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="70"/>
+        <location filename="../forms/preferences.ui" line="64"/>
         <source>Close</source>
         <translation>Cerrar</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="89"/>
+        <location filename="../forms/preferences.ui" line="83"/>
         <source>Display</source>
         <translation>Mostrar</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="984"/>
+        <location filename="../forms/preferences.ui" line="999"/>
         <source>Internet</source>
         <translation>Internet</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="992"/>
+        <location filename="../forms/preferences.ui" line="1007"/>
         <source>Show Page with External Browser</source>
         <translation>Mostrar página con explorador externo</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="1013"/>
+        <location filename="../forms/preferences.ui" line="1028"/>
         <source>Home Page:</source>
         <translation>Página de inicio:</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="196"/>
+        <location filename="../forms/preferences.ui" line="184"/>
         <source>Virtual Keyboard</source>
         <translation>Teclado virtual</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="351"/>
+        <location filename="../forms/preferences.ui" line="327"/>
         <source>Toolbar</source>
         <translation>Barra de herramientas</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="389"/>
+        <location filename="../forms/preferences.ui" line="362"/>
         <source>Positioned at the Top (recommended for tablets)</source>
         <translation>Colocar en la parte superior (recomendado para computadores tipo tablet)</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="382"/>
+        <location filename="../forms/preferences.ui" line="355"/>
         <source>Positioned at the Bottom (recommended for white boards)</source>
         <translation>Colocar en la parte inferior (recomendado para pizarras blancas)</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="373"/>
+        <location filename="../forms/preferences.ui" line="346"/>
         <source>Display Text Under Button</source>
         <translation>Mostrar texto debajo del botón</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="429"/>
+        <location filename="../forms/preferences.ui" line="399"/>
         <source>Stylus Palette</source>
         <translation>Paleta del lápiz</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="455"/>
+        <location filename="../forms/preferences.ui" line="425"/>
         <source>Horizontal</source>
         <translation>Horizontal</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="465"/>
+        <location filename="../forms/preferences.ui" line="435"/>
         <source>Vertical</source>
         <translation>Vertical</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="938"/>
+        <location filename="../forms/preferences.ui" line="532"/>
+        <source>Theme:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="540"/>
+        <source>Auto</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="545"/>
+        <source>Light</source>
+        <translation type="unfinished">Claro</translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="550"/>
+        <source>Dark</source>
+        <translation type="unfinished">Oscuro</translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="950"/>
         <source>Pen</source>
         <translation>Bolígrafo</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="955"/>
+        <location filename="../forms/preferences.ui" line="973"/>
         <source>Marker</source>
         <translation>Marcador</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="3212"/>
+        <location filename="../forms/preferences.ui" line="1109"/>
+        <source>Shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1115"/>
+        <source>Filter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1186"/>
+        <source>Active keyboard shortcuts without pressing Ctrl key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1198"/>
+        <source>Shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1209"/>
+        <source>Key Sequence</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1226"/>
+        <source>Mouse Button</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1240"/>
+        <source>Stylus Button</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1281"/>
+        <source>Reset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1288"/>
+        <source>Abort</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="1298"/>
+        <source>Record</source>
+        <translation type="unfinished">Grabar</translation>
+    </message>
+    <message>
+        <location filename="../forms/preferences.ui" line="3426"/>
         <source>About</source>
         <translation>Acerca de</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="3261"/>
+        <location filename="../forms/preferences.ui" line="3475"/>
         <source>Software Update</source>
         <translation>Actualización del software</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="3276"/>
+        <location filename="../forms/preferences.ui" line="3490"/>
         <source>Check software update at launch</source>
         <translation>Comprobar si hay actualizaciones del software al iniciarse</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="1103"/>
+        <location filename="../forms/preferences.ui" line="1317"/>
         <source>Licences</source>
         <translation>Licencias</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="972"/>
+        <location filename="../forms/preferences.ui" line="987"/>
         <source>Network</source>
         <translation>Red</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="647"/>
+        <location filename="../forms/preferences.ui" line="678"/>
         <source>Show internal web page content on secondary screen or projector</source>
         <translation>Mostrar el contenido de la página web en un monitor secundario o proyector</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="611"/>
+        <location filename="../forms/preferences.ui" line="604"/>
         <source>Multi display</source>
         <translation>Pantalla múltiple</translation>
     </message>
@@ -3896,37 +4161,37 @@ p, li { white-space: pre-wrap; }
         <translation type="vanished">Intercambiar control de pantalla y vista de pantalla</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="537"/>
+        <location filename="../forms/preferences.ui" line="498"/>
         <source>Mode</source>
         <translation>Modalidad</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="545"/>
+        <location filename="../forms/preferences.ui" line="506"/>
         <source>Mode to start in:</source>
         <translation>Comenzar en modalidad :</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="553"/>
+        <location filename="../forms/preferences.ui" line="514"/>
         <source>Board</source>
         <translation>Pizarra</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="558"/>
+        <location filename="../forms/preferences.ui" line="519"/>
         <source>Desktop</source>
         <translation>Escritorio</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="1020"/>
+        <location filename="../forms/preferences.ui" line="1035"/>
         <source>Proxy User:</source>
         <translation>Nombre de usuario Proxy:</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="1048"/>
+        <location filename="../forms/preferences.ui" line="1063"/>
         <source>Pass:</source>
         <translation>Contraseña:</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="3104"/>
+        <location filename="../forms/preferences.ui" line="3318"/>
         <source>Credits</source>
         <translation>Créditos</translation>
     </message>
@@ -3939,33 +4204,33 @@ p, li { white-space: pre-wrap; }
         <translation type="vanished">Compruebe si los datos de Open-Sankoré se pueden importar al iniciar</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="214"/>
+        <location filename="../forms/preferences.ui" line="202"/>
         <source>Use system keyboard (recommended)</source>
         <translation>Usar el teclado del sistema (recomendado)</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="207"/>
+        <location filename="../forms/preferences.ui" line="195"/>
         <source>Built-in virtual keyboard button size:</source>
         <translation>Tamaño del botón del teclado virtual integrado</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="673"/>
+        <location filename="../forms/preferences.ui" line="707"/>
         <source>Grid</source>
         <translation>Cuadrícula</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="815"/>
+        <location filename="../forms/preferences.ui" line="845"/>
         <source>On Dark Background</source>
         <translation>Sobre fondo oscuro</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="761"/>
-        <location filename="../forms/preferences.ui" line="876"/>
+        <location filename="../forms/preferences.ui" line="797"/>
+        <location filename="../forms/preferences.ui" line="894"/>
         <source>Opacity</source>
         <translation>Opacidad</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="700"/>
+        <location filename="../forms/preferences.ui" line="748"/>
         <source>On Light Background</source>
         <translation>Sobre fondo claro</translation>
     </message>
@@ -3974,47 +4239,47 @@ p, li { white-space: pre-wrap; }
         <translation type="vanished">Intercambiar control de pantalla y vista de pantalla</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="267"/>
+        <location filename="../forms/preferences.ui" line="249"/>
         <source>Documents Mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="281"/>
+        <location filename="../forms/preferences.ui" line="263"/>
         <source>Display date column on alphabetical sort</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="288"/>
+        <location filename="../forms/preferences.ui" line="270"/>
         <source>Empty trash for documents older than</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="298"/>
+        <location filename="../forms/preferences.ui" line="280"/>
         <source>days</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="128"/>
+        <location filename="../forms/preferences.ui" line="122"/>
         <source>PDF</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="136"/>
+        <location filename="../forms/preferences.ui" line="130"/>
         <source>Export background grid</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="143"/>
+        <location filename="../forms/preferences.ui" line="137"/>
         <source>Export background color</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="563"/>
+        <location filename="../forms/preferences.ui" line="524"/>
         <source>Documents</source>
         <translation type="unfinished">Documentos</translation>
     </message>
     <message>
-        <location filename="../forms/preferences.ui" line="624"/>
+        <location filename="../forms/preferences.ui" line="685"/>
         <source>List of screens used for Control, Display and Previous pages</source>
         <translation type="unfinished"></translation>
     </message>
