@@ -446,12 +446,14 @@ void UBDocument::sceneLoaded(UBGraphicsScene* scene, std::shared_ptr<void> handl
     }
 
     // prepare next scene
-    QTimer::singleShot(5, mSceneAssetLoader, [this](){
-        if (mSceneAssetLoader)
-        {
-            mSceneAssetLoader->resultProcessed();
-        }
-    });
+    if (mSceneAssetLoader)
+    {
+        // The document may be deleted before the timer fires, e.g. when it was only created to
+        // receive this scene. Capture the loader instead: the timer is cancelled with it.
+        QTimer::singleShot(5, mSceneAssetLoader, [loader = mSceneAssetLoader](){
+            loader->resultProcessed();
+        });
+    }
 }
 
 void UBDocument::scanAssets()
