@@ -2343,6 +2343,7 @@ void UBDocumentController::openSelectedItem()
     QApplication::setOverrideCursor(QCursor(Qt::WaitCursor));
 
     QList<QGraphicsItem*> selectedItems = mDocumentUI->thumbnailWidget->selectedItems();
+    bool opened = false;
 
     if (selectedItems.count() > 0)
     {
@@ -2357,6 +2358,7 @@ void UBDocumentController::openSelectedItem()
                 UBApplication::showMessage(tr("Opening document in Board. Please wait..."), true);
                 UBApplication::applicationController->showBoard();
                 mBoardController->setActiveDocumentScene(proxy, thumb->sceneIndex());
+                opened = true;
             }
         }
     }
@@ -2369,10 +2371,14 @@ void UBDocumentController::openSelectedItem()
             UBApplication::showMessage(tr("Opening document in Board. Please wait..."), true);
             mBoardController->setActiveDocumentScene(proxy);
             UBApplication::applicationController->showBoard();
+            opened = true;
         }
     }
 
-    UBApplication::showMessage(tr("Document opened successfully"), false);
+    if (opened)
+    {
+        UBApplication::showMessage(tr("Document opened successfully"), false);
+    }
 
     QApplication::restoreOverrideCursor();
 }
@@ -3223,10 +3229,10 @@ void UBDocumentController::thumbnailPageDoubleClicked(QGraphicsItem* item, int i
             UBApplication::showMessage(tr("Opening document in Board. Please wait..."), true);
             mBoardController->setActiveDocumentScene(proxy, index);
             UBApplication::applicationController->showBoard();
+            UBApplication::showMessage(tr("Document opened successfully"), false);
         }
     }
 
-    UBApplication::showMessage(tr("Document opened successfully"), false);
     QApplication::restoreOverrideCursor();
 }
 
