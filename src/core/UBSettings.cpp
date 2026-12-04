@@ -207,90 +207,65 @@ QSettings* UBSettings::getAppSettings()
     return UBSettings::sAppSettings;
 }
 
-namespace
+// system wide directory of the administrator configuration files, kept on updates
+static QString systemConfigDirectory()
 {
-    /*
-     * System wide directory for the administrator configuration files. It is located
-     * outside of the installation directory, so that the files are kept on updates.
-     */
-    QString systemConfigDirectory()
-    {
 #if defined(Q_OS_WIN)
-        QString programData = qEnvironmentVariable("ProgramData");
+    QString programData = qEnvironmentVariable("ProgramData");
 
-        if (programData.isEmpty())
-        {
-            programData = "C:/ProgramData";
-        }
-
-        return QDir::fromNativeSeparators(programData) + "/" + qApp->applicationName();
-#elif defined(Q_OS_MACOS)
-        return "/Library/Application Support/" + qApp->applicationName();
-#else
-        return "/etc/" + qApp->applicationName().toLower();
-#endif
-    }
-
-    /*
-     * Open an optional, read-only configuration file. It is searched in the system
-     * configuration directory first, then next to OpenBoard.config.
-     */
-    QSettings* openOptionalSettings(const QString& fileName)
+    if (programData.isEmpty())
     {
-        const QStringList directories{systemConfigDirectory(), UBPlatformUtils::applicationEtcDirectory()};
-
-        for (const QString& directory : directories)
-        {
-            const QString path = directory + "/" + fileName;
-
-            if (QFile::exists(path))
-            {
-                QSettings* settings = new QSettings(path, QSettings::IniFormat, nullptr);
-#if (QT_VERSION < QT_VERSION_CHECK(6, 0, 0))
-                settings->setIniCodec("utf-8");
-#endif
-                return settings;
-            }
-        }
-
-        return nullptr;
+        programData = "C:/ProgramData";
     }
+
+    return QDir::fromNativeSeparators(programData) + "/" + qApp->applicationName();
+#elif defined(Q_OS_MACOS)
+    return "/Library/Application Support/" + qApp->applicationName();
+#else
+    return "/etc/" + qApp->applicationName().toLower();
+#endif
+}
+
+// an optional, read-only configuration file, searched in the system configuration directory
+// first, then next to OpenBoard.config, once the application name is known
+static QSettings* openOptionalSettings(QPointer<QSettings>& settings, bool& loaded, const QString& fileSuffix, const char* description)
+{
+    if (loaded || qApp->applicationName().isEmpty())
+    {
+        return settings;
+    }
+
+    loaded = true;
+    const QStringList directories{systemConfigDirectory(), UBPlatformUtils::applicationEtcDirectory()};
+
+    for (const QString& directory : directories)
+    {
+        const QString path = directory + "/" + qApp->applicationName() + fileSuffix;
+
+        if (QFile::exists(path))
+        {
+            settings = new QSettings(path, QSettings::IniFormat, nullptr);
+#if (QT_VERSION < QT_VERSION_CHECK(6, 0, 0))
+            settings->setIniCodec("utf-8");
+#endif
+            qInfo() << description << settings->fileName();
+            break;
+        }
+    }
+
+    return settings;
 }
 
 QSettings* UBSettings::getAdminSettings()
 {
     static bool loaded = false;
-
-    if (!loaded && !qApp->applicationName().isEmpty())
-    {
-        loaded = true;
-        sAdminSettings = openOptionalSettings(qApp->applicationName() + "Admin.config");
-
-        if (sAdminSettings)
-        {
-            qInfo() << "Administrator settings:" << sAdminSettings->fileName();
-        }
-    }
-
-    return sAdminSettings;
+    return openOptionalSettings(sAdminSettings, loaded, "Admin.config", "Administrator settings:");
 }
 
 QSettings* UBSettings::getPolicySettings()
 {
     static bool loaded = false;
-
-    if (!loaded && !qApp->applicationName().isEmpty())
-    {
-        loaded = true;
-        sPolicySettings = openOptionalSettings(qApp->applicationName() + "Policy.config");
-
-        if (sPolicySettings)
-        {
-            qInfo() << "Policy settings:" << sPolicySettings->fileName();
-        }
-    }
-
-    return sPolicySettings;
+    return openOptionalSettings(sPolicySettings, loaded, "Policy.config", "Policy settings:");
 }
 
 bool UBSettings::isPolicyManaged(const QString& key)
@@ -666,7 +641,9 @@ QVariant UBSettings::value ( const QString & key, const QVariant & defaultValue)
     QSettings* policy = getPolicySettings();
 
     if (policy && policy->contains(key))
+    {
         return policy->value(key);
+    }
 
     if (mSettingsQueue.contains(key))
         return mSettingsQueue.value(key);
