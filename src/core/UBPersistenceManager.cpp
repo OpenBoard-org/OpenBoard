@@ -794,12 +794,24 @@ QUuid UBPersistenceManager::copyDocumentScene(std::shared_ptr<UBDocumentProxy> f
     // copy SVG and thumbnail
     const QUuid uuid = copyPage(from, fromPageId, to, toPageId);
 
+    if (uuid.isNull())
+    {
+        qWarning() << "Cannot copy page" << fromPageId << "of" << from->persistencePath();
+        return {};
+    }
+
     // copy dependencies, don't overwrite
     for (const auto relativeFile : dependencies)
     {
         QString source = from->persistencePath() + "/" + relativeFile;
         QString target = to->persistencePath() + "/" + relativeFile;
-        UBFileSystemUtils::copy(source, target, false);
+
+        // a media file already missing in the source must not prevent the copy of the page
+        if (QFileInfo::exists(source) && !UBFileSystemUtils::copy(source, target, false))
+        {
+            qWarning() << "Cannot copy" << source << "to" << target;
+            return {};
+        }
     }
 
     // update metadata
@@ -959,7 +971,12 @@ QUuid UBPersistenceManager::copyPage(std::shared_ptr<UBDocumentProxy> source, co
     const QString targetPath = target->persistencePath() + sceneFilenameForId(targetIndex);
 
     const QUuid uuid{QUuid::createUuid()};
-    UBSvgSubsetAdaptor::replicateScene(sourcePath, targetPath, uuid);
+
+    if (!UBSvgSubsetAdaptor::replicateScene(sourcePath, targetPath, uuid))
+    {
+        return {};
+    }
+
     return uuid;
 }
 
