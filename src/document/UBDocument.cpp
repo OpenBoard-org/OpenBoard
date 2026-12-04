@@ -516,14 +516,8 @@ void UBDocument::scanAssets()
             UBApplication::showMessage(UBDocumentController::tr("Scan terminated"));
         });
 
-        mSceneAssetLoader->load(paths, -1, [this](int pageId, QString path){
-            // check that the scene file actually exists to avoid a race condition
-            // with saving scene files during import
-            while (!QFile::exists(path))
-            {
-                QThread::msleep(10);
-            }
-        });
+        // the scene files saved in the background were written by waitForAllSaved() above
+        mSceneAssetLoader->load(paths);
     }
 }
 
