@@ -567,6 +567,7 @@ void UBDocument::scan(bool tocPresent)
 
     // scan through the pages starting from the smallest number and counting up.
     QStringList pages = UBPersistenceManager::persistenceManager()->pageFiles(mProxy->persistencePath());
+    mProxy->setPagesNotFound(pages.isEmpty());
 
     if (pages.isEmpty())
     {
@@ -721,7 +722,7 @@ bool UBDocument::copyPage(int fromIndex, UBDocument* to, int toIndex)
 
 void UBDocument::deleteUnreferencedAssets()
 {
-    if (pageCount() == 0)
+    if (pageCount() == 0 || mProxy->pagesNotFound())
     {
         // the pages were not found, so the referenced media assets are not known
         return;

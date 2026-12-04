@@ -53,6 +53,7 @@ class UBDocumentGroupTreeItem;
 class UBDocumentProxyTreeItem;
 class UBMainWindow;
 class UBDocumentToolsPalette;
+class UBNotification;
 
 
 class UBDocumentReplaceDialog : public QDialog
@@ -422,6 +423,8 @@ class UBDocumentController : public UBDocumentContainer
         int getSelectedItemIndex();
         void setActiveThumbnail(int sceneIndex);
 
+        // show the icon and tell the user when the pages of the document were not found
+        void updatePagesNotFound(std::shared_ptr<UBDocumentProxy> proxy);
 
         bool pageCanBeMovedUp(int page);
         bool pageCanBeMovedDown(int page);
@@ -529,6 +532,7 @@ class UBDocumentController : public UBDocumentContainer
         UBMainWindow* mMainWindow;
         QWidget *mDocumentWidget;
         QPointer<UBMessageWindow> mMessageWindow;
+        UBNotification* mPagesNotFound{nullptr};
         QAction* mAddFolderOfImagesAction;
         QAction* mAddFileToDocumentAction;
         QAction* mAddImagesAction;
