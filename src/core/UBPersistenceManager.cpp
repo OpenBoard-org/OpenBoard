@@ -314,10 +314,6 @@ QDialog::DialogCode UBPersistenceManager::processInteractiveReplacementDialog(st
                             deleteDocument(replacedProxy);
                         }
 
-                        if (replacedIndex.isValid()) {
-                            mDocumentTreeStructureModel->removeRow(i, parentIndex);
-                        }
-
                         if (docName != resultName)
                         {
                             pProxy->setMetaData(UBSettings::documentName, resultName);
@@ -378,11 +374,6 @@ QDialog::DialogCode UBPersistenceManager::processInteractiveReplacementDialog(st
                         if (replacedProxy)
                         {
                             deleteDocument(replacedProxy);
-                        }
-
-                        if (replacedIndex.isValid())
-                        {
-                            mDocumentTreeStructureModel->removeRow(i, parentIndex);
                         }
 
                         // create new index before trying to select it (if avtive index)
@@ -719,6 +710,14 @@ void UBPersistenceManager::deleteDocument(std::shared_ptr<UBDocumentProxy> pDocu
         UBFileSystemUtils::deleteDir(pDocumentProxy->persistencePath());
 
     mSceneCache.removeAllScenes(pDocumentProxy);
+
+    // the document leaves the tree here, as it was added to it when it was created
+    const auto treeIndex = mDocumentTreeStructureModel->indexForProxy(pDocumentProxy);
+
+    if (treeIndex.isValid())
+    {
+        mDocumentTreeStructureModel->removeRow(treeIndex.row(), treeIndex.parent());
+    }
 }
 
 std::shared_ptr<UBDocumentProxy> UBPersistenceManager::duplicateDocument(std::shared_ptr<UBDocumentProxy> pDocumentProxy)

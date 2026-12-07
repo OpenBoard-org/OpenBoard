@@ -95,6 +95,7 @@ class UBPersistenceManager : public QObject
 
         virtual std::shared_ptr<UBDocumentProxy> duplicateDocument(std::shared_ptr<UBDocumentProxy> pDocumentProxy);
 
+        // delete the files of a document and remove it from the document tree
         virtual void deleteDocument(std::shared_ptr<UBDocumentProxy> pDocumentProxy);
 
         virtual void deleteDocumentScenes(std::shared_ptr<UBDocumentProxy> pDocumentProxy, const QList<int>& pageIds);

@@ -2838,7 +2838,8 @@ void UBDocumentController::deleteDocumentsInFolderOlderThan(const QModelIndex &i
 {
     UBDocumentTreeModel *docModel = UBPersistenceManager::persistenceManager()->mDocumentTreeStructureModel;
 
-    QModelIndexList list;
+    // persistent, because deleting a document removes its row
+    QList<QPersistentModelIndex> list;
     for (int i = 0; i < docModel->rowCount(index); i++)
     {
         list << docModel->index(i, 0, index);
@@ -2869,7 +2870,8 @@ void UBDocumentController::deleteEmptyFolders(const QModelIndex &index)
 {
     UBDocumentTreeModel *docModel = UBPersistenceManager::persistenceManager()->mDocumentTreeStructureModel;
 
-    QModelIndexList list;
+    // persistent, because deleting a folder removes its row
+    QList<QPersistentModelIndex> list;
     for (int i = 0; i < docModel->rowCount(index); i++)
     {
         list << docModel->index(i, 0, index);
@@ -2951,16 +2953,8 @@ void UBDocumentController::deleteIndexAndAssociatedData(const QModelIndex &pInde
         }
     }
 
-    if (proxyData)
-    {
-        // need to recall indexForProxy as rows could have changed when performing a multiple deletion
-        QModelIndex indexForProxy = docModel->indexForProxy(proxyData);
-        if (!docModel->removeRow(indexForProxy.row(), indexForProxy.parent()))
-        {
-            qDebug() << "could not remove row (r:" << indexForProxy.row() << "p:" << indexForProxy.parent() << ")";
-        }
-    }
-    else
+    // the row of a document was removed with its files
+    if (!proxyData)
     {
         if (docModel->isCatalog(pIndex))
         {
