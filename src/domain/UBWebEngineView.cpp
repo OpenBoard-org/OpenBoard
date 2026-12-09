@@ -37,10 +37,78 @@
 #include "core/UBApplicationController.h"
 #include "core/UBDisplayManager.h"
 
+#include "web/simplebrowser/webpage.h"
+
 UBWebEngineView::UBWebEngineView(QWidget *parent) : QWebEngineView(parent)
   , mInspectorWindow(nullptr)
 {
 
+}
+
+UBWebEngineView::~UBWebEngineView()
+{
+    closeInspector();
+}
+
+bool UBWebEngineView::showWebPage(const QUrl& url, const QRect& area)
+{
+    const QRect clampedArea = area.intersected(rect());
+
+    if (clampedArea.isEmpty())
+    {
+        return false;
+    }
+
+    if (!mWebPageView)
+    {
+        // The web page is the main frame of its own view, so it is displayed
+        // even if it refuses to be embedded in a frame of this view.
+        mWebPageView = new UBWebEngineView(this);
+        mWebPageView->setAcceptDrops(acceptDrops());
+        mWebPageView->setPage(new WebPage(page()->profile(), mWebPageView));
+    }
+
+    setWebPageArea(clampedArea);
+    mWebPageView->load(url);
+    mWebPageView->show();
+    mWebPageView->raise();
+    return true;
+}
+
+bool UBWebEngineView::setWebPageArea(const QRect& area)
+{
+    if (!mWebPageView)
+    {
+        return false;
+    }
+
+    const QRect clampedArea = area.intersected(rect());
+
+    if (clampedArea.isEmpty())
+    {
+        return false;
+    }
+
+    // Keep the distances to the borders of this view when it is resized.
+    mWebPageMargins = QMargins(clampedArea.left(), clampedArea.top(),
+                               rect().right() - clampedArea.right(),
+                               rect().bottom() - clampedArea.bottom());
+
+    mWebPageView->setGeometry(clampedArea);
+    return true;
+}
+
+void UBWebEngineView::hideWebPage()
+{
+    if (mWebPageView)
+    {
+        // Delete the view rather than hiding it, so that its page stops running.
+        // Hide immediately so a subsequent showWebPage() does not overlap it.
+        mWebPageView->closeInspector();
+        mWebPageView->hide();
+        mWebPageView->deleteLater();
+        mWebPageView = nullptr;
+    }
 }
 
 void UBWebEngineView::inspectPage()
@@ -74,9 +142,17 @@ void UBWebEngineView::inspectPage()
 
 void UBWebEngineView::closeInspector()
 {
+    if (mWebPageView)
+    {
+        mWebPageView->closeInspector();
+    }
+
     if (mInspectorWindow)
     {
         page()->setDevToolsPage(nullptr);
+        // the window is deleted later: its handler of destroyed() must not
+        // reset an inspector opened in the meantime
+        mInspectorWindow->disconnect(this);
         mInspectorWindow->close();
         mInspectorWindow->deleteLater();
         mInspectorWindow = nullptr;
@@ -131,10 +207,31 @@ QWebEngineView *UBWebEngineView::createWindow(QWebEnginePage::WebWindowType type
 
     case QWebEnginePage::WebBrowserTab: {
         // create a throwaway view to get the URL
+        // its page must use the profile of this page to adopt the new window
         QWebEngineView* view = new QWebEngineView();
+        view->setPage(new QWebEnginePage(page()->profile(), view));
+
+        // delete the throwaway view also when no address comes: this view is
+        // destroyed, or the new window closes or fails to load
+        connect(this, &QObject::destroyed, view, &QObject::deleteLater);
+        connect(view->page(), &QWebEnginePage::windowCloseRequested, view, &QObject::deleteLater);
+        connect(view, &QWebEngineView::loadFinished, view, [view](bool ok) {
+            if (!ok)
+            {
+                view->deleteLater();
+            }
+        });
 
         connect(view, &QWebEngineView::urlChanged, this, [this,view](const QUrl& url){
+            // a window opened blank must not empty this view before its address is known
+            if (url.isEmpty() || url.scheme() == QLatin1String("about"))
+            {
+                return;
+            }
+
             // load URL in current view and delete temporary view
+            view->disconnect(this);
+            view->stop();
             load(url);
             view->deleteLater();
         });
@@ -148,4 +245,23 @@ QWebEngineView *UBWebEngineView::createWindow(QWebEnginePage::WebWindowType type
     }
 
     return nullptr;
+}
+
+void UBWebEngineView::resizeEvent(QResizeEvent* event)
+{
+    QWebEngineView::resizeEvent(event);
+
+    if (mWebPageView)
+    {
+        const QRect area = rect().marginsRemoved(mWebPageMargins);
+
+        if (area.isValid())
+        {
+            mWebPageView->setGeometry(area);
+        }
+        else
+        {
+            mWebPageView->setGeometry(QRect(area.topLeft(), QSize(0, 0)));
+        }
+    }
 }
