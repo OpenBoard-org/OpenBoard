@@ -626,10 +626,12 @@ void UBApplicationController::showGlassPane(bool show)
     {
         uninotesController()->drawingView()->setVisible(show);
 
+#ifdef Q_OS_LINUX
         if (show)
         {
             UBPlatformUtils::keepOnTop();
         }
+#endif
     }
 }
 
