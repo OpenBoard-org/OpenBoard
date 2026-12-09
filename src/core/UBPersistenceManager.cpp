@@ -615,6 +615,10 @@ std::shared_ptr<UBDocumentProxy> UBPersistenceManager::createDocument(const QStr
         toc.setUuid(0, scene->uuid());
     }
 
+    // Write the TOC before the document is shown, even without pages: a document without TOC
+    // is taken for one written by an older version, and its folder is scanned for page files.
+    toc.save();
+
     bool documentAdded = false;
     if (!promptDialogIfExists)
     {
@@ -629,7 +633,6 @@ std::shared_ptr<UBDocumentProxy> UBPersistenceManager::createDocument(const QStr
     if (documentAdded)
     {
         persistDocumentMetadata(doc);
-        toc.save();
     }
     else
     {

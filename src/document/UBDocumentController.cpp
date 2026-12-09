@@ -53,6 +53,7 @@
 #include "gui/UBMessageWindow.h"
 #include "gui/UBMainWindow.h"
 #include "gui/UBDocumentToolsPalette.h"
+#include "gui/UBNotification.h"
 #include "gui/UBThumbnail.h"
 
 #include "domain/UBGraphicsScene.h"
@@ -525,6 +526,12 @@ QVariant UBDocumentTreeModel::data(const QModelIndex &index, int role) const
     if (index.column() == 0) {
         switch (role) {
         case (Qt::DecorationRole) :
+            if (dataNode->nodeType() == UBDocumentTreeNode::Document && dataNode->proxyData()
+                    && dataNode->proxyData()->pagesNotFound())
+            {
+                return QIcon(":images/toolbar/warning.png");
+            }
+
             if (mCurrentNode && mCurrentNode == dataNode) {
                 return QIcon(":images/currentDocument.png");
             } else {
@@ -1547,6 +1554,15 @@ void UBDocumentTreeView::dropEvent(QDropEvent *event)
         std::shared_ptr<UBDocumentProxy> targetDocProxy = docModel->proxyData(targetIndex);
         auto targetDocument = UBDocument::getDocument(targetDocProxy);
 
+        if (targetDocProxy && targetDocProxy->pagesNotFound())
+        {
+            // A TOC listing only the copied pages would be written, and the pages of the
+            // document would not be found any more when they are back.
+            docModel->setHighLighted(QModelIndex());
+            UBApplication::documentController->updatePagesNotFound(targetDocProxy);
+            return;
+        }
+
         const UBMimeData *ubMime = qobject_cast <const UBMimeData*>(event->mimeData());
         if (!targetDocument || !ubMime || !ubMime->items().count()) {
             qDebug() << "an error ocured while parsing " << UBApplication::mimeTypeUniboardPage;
@@ -1924,6 +1940,8 @@ void UBDocumentController::TreeViewSelectionChanged(const QModelIndex &current, 
     }
     //N/C - NNE  - 20140414 : END
 
+    updatePagesNotFound(currentDocumentProxy);
+
 
     if (mCurrentIndexMoved) {
         if (docModel->isDocument(current_index)) {
@@ -2191,6 +2209,8 @@ void UBDocumentController::setupViews()
 
         mMessageWindow->setCustomPosition(true);
         mMessageWindow->hide();
+
+        mPagesNotFound = new UBNotification(mDocumentWidget, mDocumentUI->thumbnailWidget);
     }
 }
 
@@ -2343,6 +2363,7 @@ void UBDocumentController::openSelectedItem()
     QApplication::setOverrideCursor(QCursor(Qt::WaitCursor));
 
     QList<QGraphicsItem*> selectedItems = mDocumentUI->thumbnailWidget->selectedItems();
+    bool opened = false;
 
     if (selectedItems.count() > 0)
     {
@@ -2357,6 +2378,7 @@ void UBDocumentController::openSelectedItem()
                 UBApplication::showMessage(tr("Opening document in Board. Please wait..."), true);
                 UBApplication::applicationController->showBoard();
                 mBoardController->setActiveDocumentScene(proxy, thumb->sceneIndex());
+                opened = true;
             }
         }
     }
@@ -2369,10 +2391,14 @@ void UBDocumentController::openSelectedItem()
             UBApplication::showMessage(tr("Opening document in Board. Please wait..."), true);
             mBoardController->setActiveDocumentScene(proxy);
             UBApplication::applicationController->showBoard();
+            opened = true;
         }
     }
 
-    UBApplication::showMessage(tr("Document opened successfully"), false);
+    if (opened)
+    {
+        UBApplication::showMessage(tr("Document opened successfully"), false);
+    }
 
     QApplication::restoreOverrideCursor();
 }
@@ -3223,10 +3249,10 @@ void UBDocumentController::thumbnailPageDoubleClicked(QGraphicsItem* item, int i
             UBApplication::showMessage(tr("Opening document in Board. Please wait..."), true);
             mBoardController->setActiveDocumentScene(proxy, index);
             UBApplication::applicationController->showBoard();
+            UBApplication::showMessage(tr("Document opened successfully"), false);
         }
     }
 
-    UBApplication::showMessage(tr("Document opened successfully"), false);
     QApplication::restoreOverrideCursor();
 }
 
@@ -3317,6 +3343,13 @@ bool UBDocumentController::isOKToOpenDocument(std::shared_ptr<UBDocumentProxy> p
 {
     static UBWidgetUpgradeAdaptor widgetUpgradeAdaptor;
 
+    if (proxy->pagesNotFound())
+    {
+        // there is no page to show on the board
+        updatePagesNotFound(proxy);
+        return false;
+    }
+
     //check version
     QString docVersion = proxy->metaData(UBSettings::documentVersion).toString();
 
@@ -3340,6 +3373,30 @@ bool UBDocumentController::isOKToOpenDocument(std::shared_ptr<UBDocumentProxy> p
             return false;
         }
     }
+}
+
+void UBDocumentController::updatePagesNotFound(std::shared_ptr<UBDocumentProxy> proxy)
+{
+    if (proxy)
+    {
+        // the pages are searched for when the document is loaded, after its row was drawn
+        UBDocumentTreeModel* docModel = UBPersistenceManager::persistenceManager()->mDocumentTreeStructureModel;
+        const QModelIndex index = docModel->indexForProxy(proxy);
+        emit docModel->dataChanged(index, index, {Qt::DecorationRole});
+    }
+
+    if (!proxy || !proxy->pagesNotFound())
+    {
+        mPagesNotFound->hide();
+        return;
+    }
+
+    const QString supportEmail = UBSettings::settings()->supportEmail->get().toString();
+    const QString details = supportEmail.isEmpty()
+            ? tr("OpenBoard cannot find any page in this document. If the problem persists, contact your administrator.")
+            : tr("OpenBoard cannot find any page in this document. If the problem persists, contact your administrator (%1).").arg(supportEmail);
+
+    mPagesNotFound->showInformation(tr("Pages not found"), details);
 }
 
 
