@@ -854,3 +854,62 @@ QString UBFileSystemUtils::readTextFile(QString path)
 
     return "";
 }
+
+#if defined(Q_OS_WIN)
+static const Qt::CaseSensitivity pathCaseSensitivity = Qt::CaseInsensitive;
+#else
+static const Qt::CaseSensitivity pathCaseSensitivity = Qt::CaseSensitive;
+#endif
+
+// A path as written and as resolved by the system: a drive created with subst, a mapped
+// network drive or a symbolic link may resolve to another path than the one configured.
+static QStringList pathForms(const QString& path)
+{
+    const QFileInfo info(path);
+    QStringList forms{QDir::cleanPath(info.absoluteFilePath())};
+    const QString canonical = info.canonicalFilePath();
+
+    if (!canonical.isEmpty())
+    {
+        forms << QDir::cleanPath(canonical);
+    }
+
+    return forms;
+}
+
+bool UBFileSystemUtils::isSamePath(const QString& path, const QString& other)
+{
+    for (const QString& form : pathForms(path))
+    {
+        for (const QString& otherForm : pathForms(other))
+        {
+            if (form.compare(otherForm, pathCaseSensitivity) == 0)
+            {
+                return true;
+            }
+        }
+    }
+
+    return false;
+}
+
+bool UBFileSystemUtils::isInside(const QString& path, const QString& directory)
+{
+    for (const QString& form : pathForms(path))
+    {
+        for (QString directoryForm : pathForms(directory))
+        {
+            if (!directoryForm.endsWith('/'))
+            {
+                directoryForm += '/';
+            }
+
+            if (form.startsWith(directoryForm, pathCaseSensitivity))
+            {
+                return true;
+            }
+        }
+    }
+
+    return false;
+}
