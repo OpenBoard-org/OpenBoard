@@ -314,10 +314,6 @@ QDialog::DialogCode UBPersistenceManager::processInteractiveReplacementDialog(st
                             deleteDocument(replacedProxy);
                         }
 
-                        if (replacedIndex.isValid()) {
-                            mDocumentTreeStructureModel->removeRow(i, parentIndex);
-                        }
-
                         if (docName != resultName)
                         {
                             pProxy->setMetaData(UBSettings::documentName, resultName);
@@ -378,11 +374,6 @@ QDialog::DialogCode UBPersistenceManager::processInteractiveReplacementDialog(st
                         if (replacedProxy)
                         {
                             deleteDocument(replacedProxy);
-                        }
-
-                        if (replacedIndex.isValid())
-                        {
-                            mDocumentTreeStructureModel->removeRow(i, parentIndex);
                         }
 
                         // create new index before trying to select it (if avtive index)
@@ -722,6 +713,14 @@ void UBPersistenceManager::deleteDocument(std::shared_ptr<UBDocumentProxy> pDocu
         UBFileSystemUtils::deleteDir(pDocumentProxy->persistencePath());
 
     mSceneCache.removeAllScenes(pDocumentProxy);
+
+    // the document leaves the tree here, as it was added to it when it was created
+    const auto treeIndex = mDocumentTreeStructureModel->indexForProxy(pDocumentProxy);
+
+    if (treeIndex.isValid())
+    {
+        mDocumentTreeStructureModel->removeRow(treeIndex.row(), treeIndex.parent());
+    }
 }
 
 std::shared_ptr<UBDocumentProxy> UBPersistenceManager::duplicateDocument(std::shared_ptr<UBDocumentProxy> pDocumentProxy)
@@ -798,12 +797,24 @@ QUuid UBPersistenceManager::copyDocumentScene(std::shared_ptr<UBDocumentProxy> f
     // copy SVG and thumbnail
     const QUuid uuid = copyPage(from, fromPageId, to, toPageId);
 
+    if (uuid.isNull())
+    {
+        qWarning() << "Cannot copy page" << fromPageId << "of" << from->persistencePath();
+        return {};
+    }
+
     // copy dependencies, don't overwrite
     for (const auto relativeFile : dependencies)
     {
         QString source = from->persistencePath() + "/" + relativeFile;
         QString target = to->persistencePath() + "/" + relativeFile;
-        UBFileSystemUtils::copy(source, target, false);
+
+        // a media file already missing in the source must not prevent the copy of the page
+        if (QFileInfo::exists(source) && !UBFileSystemUtils::copy(source, target, false))
+        {
+            qWarning() << "Cannot copy" << source << "to" << target;
+            return {};
+        }
     }
 
     // update metadata
@@ -963,7 +974,12 @@ QUuid UBPersistenceManager::copyPage(std::shared_ptr<UBDocumentProxy> source, co
     const QString targetPath = target->persistencePath() + sceneFilenameForId(targetIndex);
 
     const QUuid uuid{QUuid::createUuid()};
-    UBSvgSubsetAdaptor::replicateScene(sourcePath, targetPath, uuid);
+
+    if (!UBSvgSubsetAdaptor::replicateScene(sourcePath, targetPath, uuid))
+    {
+        return {};
+    }
+
     return uuid;
 }
 

@@ -136,7 +136,16 @@ bool UBDocument::deletePages(QList<int> indexes, bool approve)
 
     for (auto index : indexes)
     {
-        copyPage(index, trashDocument, trashIndex++);
+        // a page is only deleted when it can be restored from the trash
+        if (!copyPage(index, trashDocument, trashIndex++))
+        {
+            qWarning() << "UBDocument::deletePages: pages not deleted, page" << index << "could not be copied to the trash";
+
+            // the trash document only holds copies of pages which stay in this document
+            UBPersistenceManager::persistenceManager()->deleteDocument(trashDocProxy);
+            return false;
+        }
+
         pageIds << mToc->pageId(index);
     }
 
@@ -706,6 +715,12 @@ bool UBDocument::copyPage(int fromIndex, UBDocument* to, int toIndex)
         to->assureHeaderLoaderFinished();
         const auto pageId = to->mToc->insert(toIndex);
         const auto uuid = UBPersistenceManager::persistenceManager()->copyDocumentScene(mProxy, mToc->pageId(fromIndex), to->proxy(), pageId, dependencies);
+
+        if (uuid.isNull())
+        {
+            to->mToc->remove(toIndex);
+            return false;
+        }
 
         // update target TOC
         to->mToc->setUuid(toIndex, uuid);

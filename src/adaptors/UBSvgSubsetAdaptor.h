@@ -95,7 +95,7 @@ class UBSvgSubsetAdaptor
         static QUuid sceneUuid(const QString& xmlContent);
         static QVersionNumber sceneVersion(const QString& xmlContent);
         static void setSceneUuid(std::shared_ptr<UBDocumentProxy> proxy, const int pageId, QUuid pUuid);
-        static void replicateScene(const QString& sourcePath, const QString& targetPath, QUuid uuid);
+        static bool replicateScene(const QString& sourcePath, const QString& targetPath, QUuid uuid);
 
         static const QString nsSvg;
         static const QString nsXLink;
