@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.1" language="en_US">
+<TS version="2.1" language="ru">
 <context>
     <name>BlackoutWidget</name>
     <message>
         <location filename="../forms/blackoutWidget.ui" line="156"/>
         <source>Click to Return to Application</source>
-        <translation>Нажать, чтобы вернуться в приложение</translation>
+        <translation>Нажмите, чтобы вернуться в приложение</translation>
     </message>
 </context>
 <context>
@@ -14,12 +14,12 @@
     <message>
         <location filename="../../src/web/simplebrowser/browserwindow.cpp" line="151"/>
         <source>Navigation</source>
-        <translation type="unfinished"></translation>
+        <translation>Навигация</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/browserwindow.cpp" line="179"/>
         <source>Show downloads</source>
-        <translation type="unfinished"></translation>
+        <translation>Показать загрузки</translation>
     </message>
 </context>
 <context>
@@ -27,24 +27,26 @@
     <message>
         <location filename="../../src/web/simplebrowser/certificateerrordialog.ui" line="14"/>
         <source>Dialog</source>
-        <translation type="unfinished">Диалог</translation>
+        <translation>Диалог</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/certificateerrordialog.ui" line="26"/>
         <source>Icon</source>
-        <translation type="unfinished"></translation>
+        <translation>Значок</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/certificateerrordialog.ui" line="42"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>Ошибка</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/certificateerrordialog.ui" line="61"/>
         <source>If you wish so, you may continue with an unverified certificate. Accepting an unverified certificate mean you may not be connected with the host you tried to connect to.
 
 Do you wish to override the security check and continue ?   </source>
-        <translation type="unfinished"></translation>
+        <translation>Можно продолжить работу с непроверенным сертификатом. Если принять такой сертификат, может быть установлено соединение не с тем хостом, попытка подключиться к которому выполнялась.
+
+Отменить проверку безопасности и продолжить?   </translation>
     </message>
 </context>
 <context>
@@ -52,17 +54,17 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../../src/web/simplebrowser/downloadmanagerwidget.ui" line="14"/>
         <source>Downloads</source>
-        <translation type="unfinished">Загрузки</translation>
+        <translation>Загрузки</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadmanagerwidget.ui" line="89"/>
         <source>No downloads</source>
-        <translation type="unfinished"></translation>
+        <translation>Загрузок нет</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadmanagerwidget.cpp" line="82"/>
         <source>Save as</source>
-        <translation type="unfinished"></translation>
+        <translation>Сохранить как</translation>
     </message>
 </context>
 <context>
@@ -71,68 +73,68 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../../src/web/simplebrowser/downloadwidget.ui" line="31"/>
         <location filename="../../src/web/simplebrowser/downloadwidget.ui" line="71"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>Надпись</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="87"/>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="127"/>
         <source>Open file</source>
-        <translation type="unfinished"></translation>
+        <translation>Открыть файл</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="137"/>
         <source>%L1 B</source>
-        <translation type="unfinished"></translation>
+        <translation>%L1 Б</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="139"/>
         <source>%L1 KiB</source>
-        <translation type="unfinished"></translation>
+        <translation>%L1 КиБ</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="141"/>
         <source>%L1 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>%L1 МиБ</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="143"/>
         <source>%L1 GiB</source>
-        <translation type="unfinished"></translation>
+        <translation>%L1 ГиБ</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="168"/>
         <source>%p% - %1 of %2 downloaded - %3/s</source>
-        <translation type="unfinished"></translation>
+        <translation>%p% — %1 из %2 загружено — %3/с</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="176"/>
         <source>unknown size - %1 downloaded - %2/s</source>
-        <translation type="unfinished"></translation>
+        <translation>размер неизвестен — %1 загружено — %2/с</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="185"/>
         <source>completed - %1 downloaded - %2/s</source>
-        <translation type="unfinished"></translation>
+        <translation>завершено — %1 загружено — %2/с</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="194"/>
         <source>cancelled - %1 downloaded - %2/s</source>
-        <translation type="unfinished"></translation>
+        <translation>отменено — %1 загружено — %2/с</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="202"/>
         <source>interrupted: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>прервано: %1</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="210"/>
         <source>Stop downloading</source>
-        <translation type="unfinished"></translation>
+        <translation>Остановить загрузку</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="214"/>
         <source>Remove from list</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалить из списка</translation>
     </message>
 </context>
 <context>
@@ -144,7 +146,7 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/intranetPodcastPublishingDialog.ui" line="17"/>
         <source>Publish to Intranet</source>
-        <translation type="unfinished">Опубликовать в интранете</translation>
+        <translation>Опубликовать в интранете</translation>
     </message>
     <message>
         <location filename="../forms/intranetPodcastPublishingDialog.ui" line="28"/>
@@ -174,7 +176,7 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="97"/>
         <location filename="../forms/mainWindow.ui" line="340"/>
         <source>Web</source>
-        <translation>Интернет</translation>
+        <translation>Веб</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="147"/>
@@ -226,7 +228,7 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="277"/>
         <source>Previous</source>
-        <translation>Назад</translation>
+        <translation>Предыдущая</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="280"/>
@@ -242,7 +244,7 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="297"/>
         <source>Next</source>
-        <translation>Вперед</translation>
+        <translation>Следующая</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="300"/>
@@ -332,7 +334,7 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="584"/>
         <source>Forward</source>
-        <translation>Вперед</translation>
+        <translation>Вперёд</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="595"/>
@@ -416,7 +418,7 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="715"/>
         <source>Show Library</source>
-        <translation>Отобразить библиотеку</translation>
+        <translation>Показать библиотеку</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="718"/>
@@ -594,7 +596,7 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="1030"/>
         <source>Multi Screen</source>
-        <translation>Многоэкранный</translation>
+        <translation>Многоэкранный режим</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1042"/>
@@ -698,7 +700,7 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="1275"/>
         <location filename="../forms/mainWindow.ui" line="1281"/>
         <source>Plain Dark Background</source>
-        <translation>Однотонный темный фон</translation>
+        <translation>Однотонный тёмный фон</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1278"/>
@@ -706,13 +708,13 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="1316"/>
         <location filename="../forms/mainWindow.ui" line="1335"/>
         <source>Dark</source>
-        <translation>Темный</translation>
+        <translation>Тёмный</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1294"/>
         <location filename="../forms/mainWindow.ui" line="1300"/>
         <source>Grid Dark Background</source>
-        <translation>Темный фон с сеткой</translation>
+        <translation>Тёмный фон с сеткой</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1350"/>
@@ -778,17 +780,17 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="1972"/>
         <source>Snap to grid</source>
-        <translation type="unfinished"></translation>
+        <translation>Привязка к сетке</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1975"/>
         <source>Snap to grid and angle</source>
-        <translation type="unfinished"></translation>
+        <translation>Привязка к сетке и углу</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1978"/>
         <source>Ctrl+S</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+S</translation>
     </message>
     <message>
         <source>Ctrl+I</source>
@@ -797,7 +799,7 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="1452"/>
         <source>Erase Annotation</source>
-        <translation>Удалить примечание</translation>
+        <translation>Стереть примечание</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1455"/>
@@ -899,7 +901,7 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="1617"/>
         <location filename="../forms/mainWindow.ui" line="1620"/>
         <source>Add To Current Page</source>
-        <translation>Добавить к текущей странице</translation>
+        <translation>Добавить на текущую страницу</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1623"/>
@@ -979,7 +981,7 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="1733"/>
         <source>Configure Podcast Recording</source>
-        <translation>Конфигурировать запись подкаста</translation>
+        <translation>Настроить запись подкаста</translation>
     </message>
     <message>
         <source>Flash Trap</source>
@@ -1020,7 +1022,7 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="1800"/>
         <source>Capture Embeddable Web Content</source>
-        <translation>Захватить веб-содержимого с возможностью вставки</translation>
+        <translation>Захватить веб-содержимое с возможностью вставки</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1813"/>
@@ -1035,7 +1037,7 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="1834"/>
         <source>Erase all Annotations</source>
-        <translation>Удалить все примечания</translation>
+        <translation>Стереть все примечания</translation>
     </message>
     <message>
         <source>eduMedia</source>
@@ -1090,7 +1092,7 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="1883"/>
         <source>Erase Background</source>
-        <translation>Очистить доску</translation>
+        <translation>Стереть фон</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1886"/>
@@ -1101,13 +1103,13 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="1237"/>
         <location filename="../forms/mainWindow.ui" line="1243"/>
         <source>Ruled Light Background</source>
-        <translation>Управляемый светлый фон</translation>
+        <translation>Светлый фон в линейку</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1313"/>
         <location filename="../forms/mainWindow.ui" line="1319"/>
         <source>Ruled Dark Background</source>
-        <translation>Управляемый тёмный фон</translation>
+        <translation>Тёмный фон в линейку</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1895"/>
@@ -1128,43 +1130,43 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="432"/>
         <source>Small Eraser</source>
-        <translation type="unfinished"></translation>
+        <translation>Маленький ластик</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="477"/>
         <location filename="../forms/mainWindow.ui" line="480"/>
         <source>Color 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Цвет 1</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="495"/>
         <location filename="../forms/mainWindow.ui" line="498"/>
         <source>Color 2</source>
-        <translation type="unfinished"></translation>
+        <translation>Цвет 2</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="513"/>
         <location filename="../forms/mainWindow.ui" line="516"/>
         <source>Color 3</source>
-        <translation type="unfinished"></translation>
+        <translation>Цвет 3</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="531"/>
         <location filename="../forms/mainWindow.ui" line="534"/>
         <source>Color 4</source>
-        <translation type="unfinished"></translation>
+        <translation>Цвет 4</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="549"/>
         <location filename="../forms/mainWindow.ui" line="552"/>
         <source>Color 5</source>
-        <translation type="unfinished"></translation>
+        <translation>Цвет 5</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1923"/>
         <location filename="../forms/mainWindow.ui" line="1926"/>
         <source>Draw intermediate grid lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Нарисовать промежуточные линии сетки</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1742"/>
@@ -1172,84 +1174,84 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="1758"/>
         <location filename="../forms/mainWindow.ui" line="1761"/>
         <source>Capture Web Content</source>
-        <translation type="unfinished"></translation>
+        <translation>Захватить веб-содержимое</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="323"/>
         <source>Documents Mode</source>
-        <translation type="unfinished">Режим документов</translation>
+        <translation>Режим документов</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="343"/>
         <source>Web Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Веб-режим</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="483"/>
         <source>1</source>
-        <translation type="unfinished"></translation>
+        <translation>1</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="501"/>
         <source>2</source>
-        <translation type="unfinished"></translation>
+        <translation>2</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="519"/>
         <source>3</source>
-        <translation type="unfinished"></translation>
+        <translation>3</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="537"/>
         <source>4</source>
-        <translation type="unfinished"></translation>
+        <translation>4</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="555"/>
         <source>5</source>
-        <translation type="unfinished"></translation>
+        <translation>5</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="660"/>
         <source>Board Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Режим доски</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="753"/>
         <source>Desktop</source>
-        <translation type="unfinished">Десктоп</translation>
+        <translation>Рабочий стол</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="756"/>
         <source>Desktop Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Режим рабочего стола</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="938"/>
         <source>Add to document</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавить в документ</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1256"/>
         <location filename="../forms/mainWindow.ui" line="1262"/>
         <source>Seyes ruled Light Background</source>
-        <translation type="unfinished"></translation>
+        <translation>Светлый фон с французской разлиновкой Сейеса</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1332"/>
         <location filename="../forms/mainWindow.ui" line="1338"/>
         <source>Seyes ruled Dark Background</source>
-        <translation type="unfinished"></translation>
+        <translation>Тёмный фон с французской разлиновкой Сейеса</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1436"/>
         <source>Ctrl+P</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+P</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1703"/>
         <source>Import one or more pages (supported formats : jpg, png, svg, ubz, pdf)</source>
-        <translation type="unfinished"></translation>
+        <translation>Импортировать одну или несколько страниц (поддерживаемые форматы : jpg, png, svg, ubz, pdf)</translation>
     </message>
     <message>
         <source>Add to favorites</source>
@@ -1258,22 +1260,22 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="1942"/>
         <source>Add Document to favorites</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавить документ в избранное</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1956"/>
         <source>Hints and tips</source>
-        <translation type="unfinished"></translation>
+        <translation>Подсказки и советы</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1959"/>
         <source>Open Hints and tips</source>
-        <translation type="unfinished"></translation>
+        <translation>Открыть подсказки и советы</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1939"/>
         <source>Favorite</source>
-        <translation type="unfinished"></translation>
+        <translation>Избранное</translation>
     </message>
 </context>
 <context>
@@ -1296,12 +1298,12 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../../src/web/simplebrowser/passworddialog.ui" line="20"/>
         <source>Icon</source>
-        <translation type="unfinished"></translation>
+        <translation>Значок</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/passworddialog.ui" line="36"/>
         <source>Info</source>
-        <translation type="unfinished"></translation>
+        <translation>Информация</translation>
     </message>
 </context>
 <context>
@@ -1309,12 +1311,12 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../../plugins/cffadaptor/src/UBCFFAdaptor.cpp" line="1181"/>
         <source>Element ID = </source>
-        <translation>ID элемента =</translation>
+        <translation>ID элемента = </translation>
     </message>
     <message>
         <location filename="../../plugins/cffadaptor/src/UBCFFAdaptor.cpp" line="1183"/>
         <source>Content is not supported in destination format.</source>
-        <translation>Не поддерживается в текущем формате.</translation>
+        <translation>Содержимое не поддерживается в выбранном формате.</translation>
     </message>
     <message>
         <source>Remove Page</source>
@@ -1327,17 +1329,17 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../../src/adaptors/UBSvgSubsetAdaptor.cpp" line="330"/>
         <source>Loading scene (%1/%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Загрузка сцены (%1/%2)</translation>
     </message>
     <message>
         <location filename="../../src/core/UBSceneCache.cpp" line="243"/>
         <source>Moving cached scenes (%1/%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Перемещение кэшированных сцен (%1/%2)</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="46"/>
         <source>Common</source>
-        <translation type="unfinished"></translation>
+        <translation>Общие</translation>
     </message>
 </context>
 <context>
@@ -1383,12 +1385,12 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="491"/>
         <source>Changes recovered</source>
-        <translation type="unfinished"></translation>
+        <translation>Изменения восстановлены</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="543"/>
         <source>Data directory not available</source>
-        <translation type="unfinished"></translation>
+        <translation>Каталог данных недоступен</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="544"/>
@@ -1396,27 +1398,30 @@ Do you wish to override the security check and continue ?   </source>
 %1
 
 OpenBoard will start automatically as soon as this location becomes available.</source>
-        <translation type="unfinished"></translation>
+        <translation>Каталог данных OpenBoard недоступен:
+%1
+
+Как только это расположение станет доступно, запуск OpenBoard будет выполнен автоматически.</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="547"/>
         <source>You can also start OpenBoard locally for this session only, without access to your documents stored in this directory. Documents created in this session are stored on this computer only. The data directory is used again at the next start.</source>
-        <translation type="unfinished"></translation>
+        <translation>Также можно запустить OpenBoard локально только для этого сеанса, без доступа к хранящимся в этом каталоге документам. Созданные во время сеанса документы будут сохранены только на этом компьютере. При следующем запуске снова будет использоваться каталог данных.</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="551"/>
         <source>Retry</source>
-        <translation type="unfinished"></translation>
+        <translation>Повторить попытку</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="552"/>
         <source>Start locally</source>
-        <translation type="unfinished"></translation>
+        <translation>Запустить локально</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="612"/>
         <source>Local session</source>
-        <translation type="unfinished"></translation>
+        <translation>Локальный сеанс</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="613"/>
@@ -1427,12 +1432,18 @@ Documents created in this session are stored on this computer in:
 %2
 
 The configured data directory is used again at the next start.</source>
-        <translation type="unfinished"></translation>
+        <translation>Программа OpenBoard запущена локально для этого сеанса, без доступа к настроенному каталогу данных:
+%1
+
+Созданные во время сеанса документы хранятся на этом компьютере:
+%2
+
+При следующем запуске снова будет использоваться настроенный каталог данных.</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="767"/>
         <source>Page Size</source>
-        <translation>Размеры страницы</translation>
+        <translation>Размер страницы</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="788"/>
@@ -1444,7 +1455,7 @@ The configured data directory is used again at the next start.</source>
         <location filename="../../src/core/UBApplication.cpp" line="423"/>
         <location filename="../../src/core/UBApplication.cpp" line="843"/>
         <source>Cannot open your UBX file directly. Please import it in Documents mode instead</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось открыть указанный файл UBX напрямую. Выполните импорт этого файла в режиме документов</translation>
     </message>
 </context>
 <context>
@@ -1452,7 +1463,7 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/core/UBApplicationController.cpp" line="354"/>
         <source>Web</source>
-        <translation>Интернет</translation>
+        <translation>Веб</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplicationController.cpp" line="600"/>
@@ -1472,7 +1483,7 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/core/UBApplicationController.cpp" line="606"/>
         <source>Update</source>
-        <translation>Обновить</translation>
+        <translation>Обновление</translation>
     </message>
 </context>
 <context>
@@ -1485,7 +1496,7 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/gui/UBBackgroundPalette.cpp" line="50"/>
         <source>Draw intermediate grid lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Нарисовать промежуточные линии сетки</translation>
     </message>
 </context>
 <context>
@@ -1493,7 +1504,7 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="1318"/>
         <source>Downloading content %1 failed</source>
-        <translation>Ошибка загрузки содержимого из %1</translation>
+        <translation>Ошибка загрузки содержимого по адресу %1</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="1327"/>
@@ -1513,7 +1524,7 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="1810"/>
         <source>This page cannot be opened while the document location is unavailable.</source>
-        <translation type="unfinished"></translation>
+        <translation>Эту страницу нельзя открыть, пока недоступно расположение документа.</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="2873"/>
@@ -1536,7 +1547,7 @@ The configured data directory is used again at the next start.</source>
         <location filename="../../src/board/UBBoardController.cpp" line="2465"/>
         <location filename="../../src/board/UBBoardController.cpp" line="2501"/>
         <source>Add file operation failed: file copying error</source>
-        <translation>Операции добавления файла завершена неудачей: ошибка копирования</translation>
+        <translation>Операция добавления файла завершилась неудачно: ошибка копирования</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="110"/>
@@ -1561,7 +1572,7 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="658"/>
         <source>The document location is not available: the new page is added at the end of the document.</source>
-        <translation type="unfinished"></translation>
+        <translation>Расположение документа недоступно: новая страница добавлена в конец документа.</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="933"/>
@@ -1571,17 +1582,17 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="363"/>
         <source>Color</source>
-        <translation type="unfinished">Цвет</translation>
+        <translation>Цвет</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="1667"/>
         <source>Untitled</source>
-        <translation type="unfinished"></translation>
+        <translation>Без названия</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="1694"/>
         <source>Could not find document.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось найти документ.</translation>
     </message>
 </context>
 <context>
@@ -1594,7 +1605,7 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/board/UBBoardPaletteManager.cpp" line="929"/>
         <source>CapturedImage</source>
-        <translation>Захватить изображение</translation>
+        <translation>Захваченное изображение</translation>
     </message>
 </context>
 <context>
@@ -1609,12 +1620,12 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/board/UBBoardView.cpp" line="1815"/>
         <source>Is it for Board or Widget ?</source>
-        <translation type="unfinished"></translation>
+        <translation>Перемещение на доску или в виджет?</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardView.cpp" line="1816"/>
         <source>Are you trying to drop the object(s) inside the widget ?</source>
-        <translation type="unfinished"></translation>
+        <translation>Объект(ы) следует переместить в виджет?</translation>
     </message>
 </context>
 <context>
@@ -1622,7 +1633,7 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="81"/>
         <source>Cache Properties</source>
-        <translation>Свойства кэша</translation>
+        <translation>Свойства прожектора</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBCachePropertiesWidget.cpp" line="95"/>
@@ -1709,13 +1720,13 @@ The configured data directory is used again at the next start.</source>
         <location filename="../../src/document/UBDocumentController.cpp" line="2582"/>
         <location filename="../../src/document/UBDocumentController.cpp" line="3449"/>
         <source>Opening document in Board. Please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Выполняется открытие документа на доске. Подождите...</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2596"/>
         <location filename="../../src/document/UBDocumentController.cpp" line="3463"/>
         <source>Document opened successfully</source>
-        <translation type="unfinished"></translation>
+        <translation>Документ успешно открыт</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2656"/>
@@ -1736,28 +1747,28 @@ The configured data directory is used again at the next start.</source>
         <location filename="../../src/document/UBDocumentController.cpp" line="3275"/>
         <location filename="../../src/document/UBDocumentController.cpp" line="3362"/>
         <source>Importing file %1...</source>
-        <translation>Импортирование файла %1...</translation>
+        <translation>Импорт файла %1...</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2091"/>
         <source>OpenBoard could not recover this file. Please delete it or contact your administrator for help</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard не удалось восстановить этот файл. Удалите его или обратитесь за помощью к системному администратору</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2099"/>
         <source>Broken document</source>
-        <translation type="unfinished"></translation>
+        <translation>Повреждённый документ</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2102"/>
         <source>Don&apos;t show this again</source>
-        <translation type="unfinished"></translation>
+        <translation>Больше не показывать это сообщение</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="3284"/>
         <location filename="../../src/document/UBDocumentController.cpp" line="3379"/>
         <source>Failed to import file ... </source>
-        <translation>Ошибка импорта файла ...</translation>
+        <translation>Ошибка импорта файла... </translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="3304"/>
@@ -1778,7 +1789,7 @@ The configured data directory is used again at the next start.</source>
         <location filename="../../src/document/UBDocumentController.cpp" line="3885"/>
         <location filename="../../src/document/UBDocumentController.cpp" line="3886"/>
         <source>Empty</source>
-        <translation>Пусто</translation>
+        <translation>Очистить</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="1953"/>
@@ -1789,7 +1800,7 @@ The configured data directory is used again at the next start.</source>
         <location filename="../../src/document/UBDocumentController.cpp" line="3890"/>
         <location filename="../../src/document/UBDocumentController.cpp" line="3891"/>
         <source>Trash</source>
-        <translation>Корзина</translation>
+        <translation>В корзину</translation>
     </message>
     <message>
         <source>Open Document</source>
@@ -1813,20 +1824,21 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="3325"/>
         <source>Folder does not contain any image files</source>
-        <translation>Каталог не содержит файлов изображений</translation>
+        <translation>Папка не содержит файлов изображений</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="1954"/>
         <source>Untitled Documents</source>
-        <translation>Документы без Названия</translation>
+        <translation>Документы без названия</translation>
     </message>
     <message numerus="yes">
         <location filename="../../src/document/UBDocumentController.cpp" line="2646"/>
         <source>duplicated %1 page</source>
         <comment>duplicated %1 pages</comment>
         <translation>
-            <numerusform>продублировано %1 страницы</numerusform>
-            <numerusform>продублировано %1 страниц</numerusform>
+            <numerusform>продублировано страниц: %1</numerusform>
+            <numerusform>продублировано страниц: %1</numerusform>
+            <numerusform>продублировано страниц: %1</numerusform>
         </translation>
     </message>
     <message>
@@ -1848,107 +1860,107 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2703"/>
         <source>Complete deletion of %1 documents/folders</source>
-        <translation type="unfinished"></translation>
+        <translation>Полное удаление документов/папок (%1)</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2704"/>
         <source>You are about to permanantly delete %1 documents and/or folders. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>Документы и/или папки (%1) будут удалены без возможности восстановления. Продолжить?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2788"/>
         <source>Complete deletion of folder &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Полное удаление папки «%1»</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2789"/>
         <source>You are about to permanantly delete folder &quot;%1&quot;. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>Папка «%1» будет удалена без возможности восстановления. Продолжить?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2794"/>
         <source>Complete deletion of document &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Полное удаление документа «%1»</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2795"/>
         <source>You are about to permanantly delete document &quot;%1&quot;. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>Документ «%1» будет удалён без возможности восстановления. Продолжить?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2812"/>
         <source>Emptying My Documents</source>
-        <translation type="unfinished"></translation>
+        <translation>Очистка папки «Мои документы»</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2813"/>
         <source>You are about to entirely empty the folder &quot;My Documents&quot;. All your documents will be moved to trash. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>Папка «Мои документы» будет полностью очищена. Все документы будут перемещены в корзину. Продолжить?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2849"/>
         <source>Emptying Trash</source>
-        <translation type="unfinished"></translation>
+        <translation>Очистка корзины</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2850"/>
         <source>You are about to entirely empty the trash. All documents and folders in it will be permanently deleted. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>Корзина будет полностью очищена. Все находящиеся в ней документы и папки будут удалены без возможности восстановления. Продолжить?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2866"/>
         <source>Moving %1 elements to trash</source>
-        <translation type="unfinished"></translation>
+        <translation>Перемещение элементов (%1) в корзину</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2867"/>
         <source>You are about to move %1 documents and/or folders to trash. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>Документы и/или папки (%1) будут перемещены в корзину. Продолжить?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2875"/>
         <source>Move folder &quot;%1&quot;to trash</source>
-        <translation type="unfinished"></translation>
+        <translation>Перемещение папки «%1» в корзину</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2876"/>
         <source>You are about to move folder &quot;%1&quot; to trash. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>Папка «%1» будет перемещена в корзину. Продолжить?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2882"/>
         <source>Move document &quot;%1&quot;to trash</source>
-        <translation type="unfinished"></translation>
+        <translation>Перемещение документа «%1» в корзину</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2883"/>
         <source>You are about to move document &quot;%1&quot; to trash. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>Документ «%1» будет перемещён в корзину. Продолжить?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="3235"/>
         <source>Open Supported File(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Открыть файлы поддерживаемого формата</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="66"/>
         <source>Moving %1 pages of the document &quot;%2&quot; to trash</source>
-        <translation type="unfinished"></translation>
+        <translation>Перемещение страниц (%1) документа «%2» в корзину</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="68"/>
         <source>You are about to move %1 pages of the document &quot;%2&quot; to trash. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>Страницы (%1) документа «%2» будут перемещены в корзину. Продолжить?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="75"/>
         <source>Remove page %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Удаление страницы %1</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="76"/>
         <source>You are about to remove page %1 of the document &quot;%2&quot;. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>Страница %1 документа «%2» будет удалена. Продолжить?</translation>
     </message>
 </context>
 <context>
@@ -1981,12 +1993,12 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/core/UBDocumentManager.cpp" line="219"/>
         <source>Creating %1 pages. Please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Создание страниц (%1). Подождите...</translation>
     </message>
     <message>
         <location filename="../../src/core/UBDocumentManager.cpp" line="350"/>
         <source>File %1 saved</source>
-        <translation>Файл %1 сохранен</translation>
+        <translation>Файл %1 сохранён</translation>
     </message>
     <message>
         <location filename="../../src/core/UBDocumentManager.cpp" line="297"/>
@@ -1996,12 +2008,12 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/core/UBDocumentManager.cpp" line="234"/>
         <source>Import successful.</source>
-        <translation>Импорт успешно завершен.</translation>
+        <translation>Импорт успешно завершён.</translation>
     </message>
     <message>
         <location filename="../../src/core/UBDocumentManager.cpp" line="305"/>
         <source>Import of file %1 successful.</source>
-        <translation>Импорт файла %1 успешно завершен.</translation>
+        <translation>Импорт файла %1 успешно завершён.</translation>
     </message>
     <message>
         <location filename="../../src/core/UBDocumentManager.cpp" line="255"/>
@@ -2044,22 +2056,22 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="107"/>
         <source>Rename</source>
-        <translation type="unfinished">Переименовать</translation>
+        <translation>Переименовать</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="136"/>
         <source>Replace all</source>
-        <translation type="unfinished"></translation>
+        <translation>Заменить все</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="137"/>
         <source>Skip</source>
-        <translation type="unfinished"></translation>
+        <translation>Пропустить</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="138"/>
         <source>Skip all</source>
-        <translation type="unfinished"></translation>
+        <translation>Пропустить все</translation>
     </message>
 </context>
 <context>
@@ -2073,8 +2085,9 @@ Providing a new name will create a new document.</source>
         <location filename="../../src/document/UBDocumentController.cpp" line="786"/>
         <source>%1 pages copied</source>
         <translation>
-            <numerusform>%1 страницы скопировано</numerusform>
-            <numerusform>%1 страниц скопировано</numerusform>
+            <numerusform>скопировано страниц: %1</numerusform>
+            <numerusform>скопировано страниц: %1</numerusform>
+            <numerusform>скопировано страниц: %1</numerusform>
         </translation>
     </message>
     <message>
@@ -2089,8 +2102,9 @@ Providing a new name will create a new document.</source>
         <location filename="../../src/document/UBDocumentController.cpp" line="1734"/>
         <source>%1 pages copied</source>
         <translation>
-            <numerusform>%1 страницы скопировано</numerusform>
-            <numerusform>%1 страниц скопировано</numerusform>
+            <numerusform>скопировано страниц: %1</numerusform>
+            <numerusform>скопировано страниц: %1</numerusform>
+            <numerusform>скопировано страниц: %1</numerusform>
         </translation>
     </message>
     <message>
@@ -2112,7 +2126,7 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/document/UBDocumentVersionConverter.cpp" line="69"/>
         <source>This document was created using OpenBoard 1.8</source>
-        <translation type="unfinished"></translation>
+        <translation>Этот документ создан с помощью OpenBoard 1.8</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentVersionConverter.cpp" line="70"/>
@@ -2121,7 +2135,11 @@ Providing a new name will create a new document.</source>
 If you wish to continue, the document will be converted to be compatible with version 1.7.7. This may take a few minutes. You will still be able to open it in OpenBoard 1.8, but it will then be converted again to the 1.8 format.
 
 Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Этот документ создан с помощью OpenBoard 1.8, и его содержимое было реорганизовано. Настоятельно рекомендуется обновить программу OpenBoard до версии 1.8.
+
+Если продолжить, документ будет преобразован для обеспечения совместимости с версией 1.7.7. На это может потребоваться несколько минут. Документ по-прежнему будет можно открыть в OpenBoard 1.8, но тогда он снова будет преобразован в формат 1.8.
+
+Продолжить?</translation>
     </message>
 </context>
 <context>
@@ -2129,7 +2147,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/gui/UBDownloadWidget.cpp" line="55"/>
         <source>Downloading files</source>
-        <translation>Загрузить файлы</translation>
+        <translation>Загрузка файлов</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBDownloadWidget.cpp" line="74"/>
@@ -2174,7 +2192,8 @@ Do you want to continue?</source>
         <location filename="../../src/web/UBEmbedController.cpp" line="165"/>
         <source>Application name can`t contain any of the following characters:<byte value="xd"/>
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Название приложения не должно содержать какие-либо из следующих символов:
+</translation>
     </message>
 </context>
 <context>
@@ -2220,7 +2239,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/adaptors/UBExportCFF.cpp" line="68"/>
         <source>Export as IWB File</source>
-        <translation>Экспортировать как IWB файл</translation>
+        <translation>Экспортировать как файл IWB</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBExportCFF.cpp" line="75"/>
@@ -2230,7 +2249,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/adaptors/UBExportCFF.cpp" line="81"/>
         <source>Export successful.</source>
-        <translation>Экспорт успешно завершен.</translation>
+        <translation>Экспорт успешно завершён.</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBExportCFF.cpp" line="85"/>
@@ -2258,7 +2277,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/adaptors/UBExportDocument.cpp" line="116"/>
         <source>Export to OpenBoard Format</source>
-        <translation>Экспортировать в формат OpenBoard</translation>
+        <translation>Экспорт в формат OpenBoard</translation>
     </message>
 </context>
 <context>
@@ -2293,7 +2312,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="153"/>
         <source>Export to OpenBoard UBX Format</source>
-        <translation>Экспортировать в формат OpenBoard UBX</translation>
+        <translation>Экспорт в формат OpenBoard UBX</translation>
     </message>
 </context>
 <context>
@@ -2312,7 +2331,7 @@ Do you want to continue?</source>
         <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="313"/>
         <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="327"/>
         <source>The original PDF imported in OpenBoard seems not valid and could not be merged with your annotations. Please repair it and then reimport it in OpenBoard. The current export will be done with detailed (heavy) images of the pages of the original PDF instead, to avoid complete export failure.</source>
-        <translation type="unfinished"></translation>
+        <translation>Исходный файл PDF, импортированный в OpenBoard, повреждён или имеет неверный формат, поэтому его не удалось объединить с вашими примечаниями. Восстановите файл и повторно импортируйте его в OpenBoard. Для текущего экспорта будут использованы детализированные (тяжёлые) изображения страниц исходного файла PDF, чтобы он не прервался с ошибкой.</translation>
     </message>
 </context>
 <context>
@@ -2353,7 +2372,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/adaptors/UBExportWeb.cpp" line="79"/>
         <source>Export successful.</source>
-        <translation>Экспорт успешно завершен.</translation>
+        <translation>Экспорт успешно завершён.</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBExportWeb.cpp" line="85"/>
@@ -2394,7 +2413,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="73"/>
         <source>Share</source>
-        <translation>Совместный доступ</translation>
+        <translation>Поделиться</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="74"/>
@@ -2424,7 +2443,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="75"/>
         <source>Rescan file system</source>
-        <translation>Пересканировать библиотеку</translation>
+        <translation>Пересканировать файловую систему</translation>
     </message>
 </context>
 <context>
@@ -2433,7 +2452,7 @@ Do you want to continue?</source>
         <location filename="../../src/board/UBFeaturesController.cpp" line="962"/>
         <location filename="../../src/board/UBFeaturesController.cpp" line="1091"/>
         <source>ImportedImage</source>
-        <translation>Импортированные изображения</translation>
+        <translation>Импортированное изображение</translation>
     </message>
     <message>
         <location filename="../../src/board/UBFeaturesController.cpp" line="378"/>
@@ -2473,7 +2492,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/board/UBFeaturesController.cpp" line="386"/>
         <source>Web search</source>
-        <translation>Веб поиск</translation>
+        <translation>Веб-поиск</translation>
     </message>
     <message>
         <location filename="../../src/board/UBFeaturesController.cpp" line="388"/>
@@ -2486,7 +2505,7 @@ Do you want to continue?</source>
         <location filename="../../src/board/UBFeaturesController.cpp" line="788"/>
         <location filename="../../src/board/UBFeaturesController.cpp" line="794"/>
         <source>Web</source>
-        <translation type="unfinished"></translation>
+        <translation>Веб</translation>
     </message>
 </context>
 <context>
@@ -2512,7 +2531,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/gui/UBFeaturesWidget.cpp" line="762"/>
         <source>Loading </source>
-        <translation>Загрузка</translation>
+        <translation>Загрузка </translation>
     </message>
 </context>
 <context>
@@ -2520,17 +2539,17 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/domain/UBGraphicsGroupContainerItemDelegate.cpp" line="57"/>
         <source>Locked</source>
-        <translation>Заблокированный</translation>
+        <translation>Заблокировано</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsGroupContainerItemDelegate.cpp" line="64"/>
         <source>Visible on Extended Screen</source>
-        <translation>Видимый на втором экране</translation>
+        <translation>Показывать на втором экране</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsGroupContainerItemDelegate.cpp" line="72"/>
         <source>Hide on Extended Screen when selected</source>
-        <translation type="unfinished"></translation>
+        <translation>Скрывать на втором экране при выборе</translation>
     </message>
 </context>
 <context>
@@ -2538,12 +2557,12 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="788"/>
         <source>Locked</source>
-        <translation>Заблокированный</translation>
+        <translation>Заблокировано</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="795"/>
         <source>Visible on Extended Screen</source>
-        <translation>Видимый на втором экране</translation>
+        <translation>Показывать на втором экране</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="811"/>
@@ -2553,12 +2572,12 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="821"/>
         <source>Web Inspector</source>
-        <translation type="unfinished"></translation>
+        <translation>Веб-инспектор</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="803"/>
         <source>Hide on Extended Screen when selected</source>
-        <translation type="unfinished"></translation>
+        <translation>Скрывать на втором экране при выборе</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="204"/>
@@ -2581,7 +2600,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="496"/>
         <source>Media resource couldn&apos;t be resolved</source>
-        <translation>Не удалось разрешить медиа-ресурс</translation>
+        <translation>Не удалось распознать медиаресурс</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="499"/>
@@ -2605,7 +2624,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/tools/UBGraphicsProtractor.cpp" line="535"/>
         <source>use arrow keys for precise moves</source>
-        <translation type="unfinished"></translation>
+        <translation>используйте клавиши со стрелками для точного перемещения</translation>
     </message>
 </context>
 <context>
@@ -2614,7 +2633,7 @@ Do you want to continue?</source>
         <location filename="../../src/tools/UBGraphicsRuler.cpp" line="167"/>
         <location filename="../../src/tools/UBGraphicsRuler.cpp" line="171"/>
         <source>use arrow keys for precise moves</source>
-        <translation type="unfinished"></translation>
+        <translation>используйте клавиши со стрелками для точного перемещения</translation>
     </message>
 </context>
 <context>
@@ -2644,7 +2663,7 @@ Do you want to continue?</source>
         <location filename="../../src/tools/UBGraphicsTriangle.cpp" line="449"/>
         <location filename="../../src/tools/UBGraphicsTriangle.cpp" line="453"/>
         <source>use arrow keys for precise moves</source>
-        <translation type="unfinished"></translation>
+        <translation>используйте клавиши со стрелками для точного перемещения</translation>
     </message>
 </context>
 <context>
@@ -2668,7 +2687,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/domain/UBGraphicsWidgetItemDelegate.cpp" line="89"/>
         <source>Frozen</source>
-        <translation>Замороженный</translation>
+        <translation>Заморожено</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsWidgetItemDelegate.cpp" line="101"/>
@@ -2699,7 +2718,7 @@ Do you want to continue?</source>
         <location filename="../../src/adaptors/UBImportCFF.cpp" line="133"/>
         <location filename="../../src/adaptors/UBImportCFF.cpp" line="290"/>
         <source>Import successful.</source>
-        <translation>Импорт успешно завершен.</translation>
+        <translation>Импорт успешно завершён.</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBImportCFF.cpp" line="139"/>
@@ -2720,7 +2739,7 @@ Do you want to continue?</source>
         <location filename="../../src/adaptors/UBImportDocument.cpp" line="194"/>
         <location filename="../../src/adaptors/UBImportDocument.cpp" line="221"/>
         <source>Import successful.</source>
-        <translation>Импорт успешно завершен.</translation>
+        <translation>Импорт успешно завершён.</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBImportDocument.cpp" line="188"/>
@@ -2756,7 +2775,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/adaptors/UBImportPDF.cpp" line="63"/>
         <source>Portable Document Format (*.pdf)</source>
-        <translation>Portable Document Format (*.pdf)</translation>
+        <translation>Переносимый формат документа (*.pdf)</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBImportPDF.cpp" line="82"/>
@@ -2766,7 +2785,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/adaptors/UBImportPDF.cpp" line="88"/>
         <source>Importing %1 PDF pages. Please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Импорт PDF-страниц (%1). Подождите...</translation>
     </message>
     <message>
         <source>Importing page %1 of %2</source>
@@ -2783,7 +2802,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/podcast/intranet/UBIntranetPodcastPublisher.cpp" line="196"/>
         <source>Publishing to Intranet in progress %1 %</source>
-        <translation>Ход размещения в интранете %1 %</translation>
+        <translation>Выполняется размещение в интранете %1%</translation>
     </message>
 </context>
 <context>
@@ -2818,7 +2837,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/gui/UBMainWindow.cpp" line="231"/>
         <source>Ok</source>
-        <translation>Ok</translation>
+        <translation>ОК</translation>
     </message>
 </context>
 <context>
@@ -2834,7 +2853,7 @@ Do you want to continue?</source>
     <message>
         <location filename="../../src/network/UBNetworkAccessManager.cpp" line="108"/>
         <source>&lt;qt&gt;Enter username and password for &quot;%1&quot; at %2&lt;/qt&gt;</source>
-        <translation>&lt;qt&gt;Введите имя пользователя и пароль для &quot;%1&quot; в %2&lt;/qt&gt;</translation>
+        <translation>&lt;qt&gt;Введите имя пользователя и пароль для «%1» по адресу %2&lt;/qt&gt;</translation>
     </message>
     <message>
         <location filename="../../src/network/UBNetworkAccessManager.cpp" line="140"/>
@@ -2856,7 +2875,7 @@ Do you want to ignore these errors for this host?</source>
 
 %2
 
-Хотите игнорировать эти ошибки для данного хоста?</translation>
+Игнорировать эти ошибки для данного хоста?</translation>
     </message>
     <message>
         <location filename="../../src/network/UBNetworkAccessManager.cpp" line="170"/>
@@ -2901,29 +2920,31 @@ Do you want to ignore these errors for this host?</source>
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="370"/>
         <source>Retrieved - %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Извлечено — %1</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="384"/>
         <source>Broken - %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Повреждено — %1</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="569"/>
         <source>Changes kept on this computer</source>
-        <translation type="unfinished"></translation>
+        <translation>Изменения сохранены на этом компьютере</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="570"/>
         <source>The document location is not available.
 
 Your latest changes are kept on this computer. They will be copied automatically the next time OpenBoard is started on this computer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Расположение документа недоступно.
+
+Последние изменения сохранены на этом компьютере. Они будут автоматически скопированы при следующем запуске OpenBoard на этом компьютере.</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="749"/>
         <source>The document location is not available: this action will be possible again once the location is available. Your work is kept on this computer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Расположение документа недоступно: это действие снова станет возможным, как только расположение будет доступно. Ваша работа сохранена на этом компьютере.</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="1123"/>
@@ -2933,17 +2954,17 @@ Your latest changes are kept on this computer. They will be copied automatically
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="1965"/>
         <source>The latest changes of the following documents were kept on this computer at the last session and are now saved:</source>
-        <translation type="unfinished"></translation>
+        <translation>Последние изменения следующих документов находились на этом компьютере с прошлого сеанса и теперь сохранены:</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="1971"/>
         <source>The following documents were changed elsewhere meanwhile. Nothing was overwritten: the changes kept on this computer are restored in new documents:</source>
-        <translation type="unfinished"></translation>
+        <translation>За это время следующие документы были изменены где-то ещё. Данные не перезаписаны — изменения, хранившиеся на этом компьютере, восстановлены в новых документах:</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="2055"/>
         <source>%1 - copy recovered on %2 at %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 — копия восстановлена %2 в %3</translation>
     </message>
     <message>
         <source>Document Repository Loss</source>
@@ -2956,12 +2977,12 @@ Your latest changes are kept on this computer. They will be copied automatically
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="1587"/>
         <source>Renaming pages (%1/%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Переименование страниц (%1/%2)</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="331"/>
         <source>Retrieving all your documents (found : %1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Получение всех документов (найдено: %1)</translation>
     </message>
 </context>
 <context>
@@ -3067,7 +3088,7 @@ Your latest changes are kept on this computer. They will be copied automatically
     <message>
         <location filename="../../src/podcast/UBPodcastController.cpp" line="946"/>
         <source>Publish to Youtube</source>
-        <translation>Опубликовать на Youtube</translation>
+        <translation>Опубликовать на YouTube</translation>
     </message>
     <message>
         <location filename="../../src/podcast/UBPodcastController.cpp" line="371"/>
@@ -3090,7 +3111,7 @@ Your latest changes are kept on this computer. They will be copied automatically
     <message>
         <location filename="../../src/core/UBPreferencesController.cpp" line="122"/>
         <source>Use all available displays</source>
-        <translation type="unfinished"></translation>
+        <translation>Использовать все доступные экраны</translation>
     </message>
 </context>
 <context>
@@ -3106,170 +3127,170 @@ Your latest changes are kept on this computer. They will be copied automatically
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="120"/>
         <source>Common</source>
-        <translation type="unfinished"></translation>
+        <translation>Общие</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="136"/>
         <source>Board</source>
-        <translation type="unfinished">Доска</translation>
+        <translation>Доска</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="151"/>
         <location filename="../../src/core/UBShortcutManager.cpp" line="170"/>
         <location filename="../../src/core/UBShortcutManager.cpp" line="173"/>
         <source>Stylus Palette</source>
-        <translation type="unfinished">Инструменты</translation>
+        <translation>Инструменты</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="175"/>
         <source>Lines and colours</source>
-        <translation type="unfinished"></translation>
+        <translation>Линии и цвета</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="189"/>
         <source>Background</source>
-        <translation type="unfinished"></translation>
+        <translation>Фон</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="201"/>
         <source>Podcast</source>
-        <translation type="unfinished">Подкаст</translation>
+        <translation>Подкаст</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="224"/>
         <source>First scene</source>
-        <translation type="unfinished"></translation>
+        <translation>Первая сцена</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="225"/>
         <source>Show first scene</source>
-        <translation type="unfinished"></translation>
+        <translation>Показать первую сцену</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="231"/>
         <source>Last scene</source>
-        <translation type="unfinished"></translation>
+        <translation>Последняя сцена</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="232"/>
         <source>Show last scene</source>
-        <translation type="unfinished"></translation>
+        <translation>Показать последнюю сцену</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="259"/>
         <source>Zoom reset</source>
-        <translation type="unfinished"></translation>
+        <translation>Сброс масштаба</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="260"/>
         <source>Reset zoom factor</source>
-        <translation type="unfinished"></translation>
+        <translation>Сбросить коэффициент масштабирования</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="266"/>
         <source>Scroll left</source>
-        <translation type="unfinished"></translation>
+        <translation>Прокрутка влево</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="267"/>
         <source>Scroll page left</source>
-        <translation type="unfinished"></translation>
+        <translation>Прокрутить страницу влево</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="273"/>
         <source>Scroll right</source>
-        <translation type="unfinished"></translation>
+        <translation>Прокрутка вправо</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="274"/>
         <source>Scroll page right</source>
-        <translation type="unfinished"></translation>
+        <translation>Прокрутить страницу вправо</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="280"/>
         <source>Scroll up</source>
-        <translation type="unfinished"></translation>
+        <translation>Прокрутка вверх</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="281"/>
         <source>Scroll page up</source>
-        <translation type="unfinished"></translation>
+        <translation>Прокрутить страницу вверх</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="287"/>
         <source>Scroll down</source>
-        <translation type="unfinished"></translation>
+        <translation>Прокрутка вниз</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="288"/>
         <source>Scroll page down</source>
-        <translation type="unfinished"></translation>
+        <translation>Прокрутить страницу вниз</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="293"/>
         <source>Built-in (not editable)</source>
-        <translation type="unfinished"></translation>
+        <translation>Встроенные (недоступны для изменения)</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="466"/>
         <source>Command</source>
-        <translation type="unfinished"></translation>
+        <translation>Команда</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="469"/>
         <source>Description</source>
-        <translation type="unfinished">Описание</translation>
+        <translation>Описание</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="472"/>
         <source>Key Sequence</source>
-        <translation type="unfinished"></translation>
+        <translation>Последовательность клавиш</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="475"/>
         <source>Mouse Button</source>
-        <translation type="unfinished"></translation>
+        <translation>Кнопка мыши</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="478"/>
         <source>Tablet Button</source>
-        <translation type="unfinished"></translation>
+        <translation>Кнопка планшета</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="629"/>
         <source>Left</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished">Влево</translation>
+        <translation>Левая кнопка</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="630"/>
         <source>Right</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished">Вправо</translation>
+        <translation>Правая кнопка</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="631"/>
         <source>Middle</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished"></translation>
+        <translation>Средняя кнопка</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="632"/>
         <source>Back</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished">Назад</translation>
+        <translation>Кнопка «Назад»</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="633"/>
         <source>Forward</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished">Вперед</translation>
+        <translation>Кнопка «Вперёд»</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="634"/>
         <source>Task</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished"></translation>
+        <translation>Кнопка переключения задач</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="635"/>
@@ -3295,7 +3316,7 @@ Your latest changes are kept on this computer. They will be copied automatically
         <location filename="../../src/core/UBShortcutManager.cpp" line="655"/>
         <source>Extra</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished"></translation>
+        <translation>Дополнительная кнопка</translation>
     </message>
 </context>
 <context>
@@ -3303,7 +3324,7 @@ Your latest changes are kept on this computer. They will be copied automatically
     <message>
         <location filename="../../src/gui/UBStartupHintsPalette.cpp" line="67"/>
         <source>Visible next time</source>
-        <translation type="unfinished"></translation>
+        <translation>Показывать в следующий раз</translation>
     </message>
 </context>
 <context>
@@ -3311,29 +3332,31 @@ Your latest changes are kept on this computer. They will be copied automatically
     <message>
         <location filename="../../src/gui/UBStorageIndicator.cpp" line="41"/>
         <source>Document location unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>Расположение документа недоступно</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBStorageIndicator.cpp" line="42"/>
         <source>OpenBoard tries again automatically. Your changes are saved on this computer.</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard автоматически повторит попытку. Изменения будут сохранены на этом компьютере.</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBStorageIndicator.cpp" line="43"/>
         <source>They are copied to the document location as soon as it is available again. You can continue working normally.
 
 Click to close this message.</source>
-        <translation type="unfinished"></translation>
+        <translation>Они будут скопированы в расположение документа, как только оно снова станет доступно. Работу можно продолжать в обычном режиме.
+
+Нажмите, чтобы закрыть это сообщение.</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBStorageIndicator.cpp" line="50"/>
         <source>Document location available again</source>
-        <translation type="unfinished"></translation>
+        <translation>Расположение документа снова доступно</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBStorageIndicator.cpp" line="50"/>
         <source>All your changes are saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Все изменения сохранены.</translation>
     </message>
 </context>
 <context>
@@ -3341,17 +3364,17 @@ Click to close this message.</source>
     <message>
         <location filename="../../src/adaptors/UBThumbnailAdaptor.cpp" line="120"/>
         <source>Generating preview thumbnails ...</source>
-        <translation>Создание просмотра эскизов...</translation>
+        <translation>Создание эскизов предпросмотра...</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBThumbnailAdaptor.cpp" line="126"/>
         <source>%1 thumbnails generated ...</source>
-        <translation>сгенерированы эскизы %1...</translation>
+        <translation>Создано эскизов: %1...</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBThumbnailAdaptor.cpp" line="190"/>
         <source>Loading thumbnails (%1 pages)</source>
-        <translation type="unfinished"></translation>
+        <translation>Загрузка эскизов (страниц: %1)</translation>
     </message>
 </context>
 <context>
@@ -3397,12 +3420,12 @@ Click to close this message.</source>
     <message>
         <location filename="../../src/tools/UBToolsManager.cpp" line="113"/>
         <source>Cache</source>
-        <translation>Кэш</translation>
+        <translation>Прожектор</translation>
     </message>
     <message>
         <location filename="../../src/tools/UBToolsManager.cpp" line="73"/>
         <source>Axes</source>
-        <translation type="unfinished"></translation>
+        <translation>Оси</translation>
     </message>
 </context>
 <context>
@@ -3415,12 +3438,12 @@ Click to close this message.</source>
     <message>
         <location filename="../../src/gui/UBUpdateDlg.cpp" line="69"/>
         <source> files require an update.</source>
-        <translation>файлы требуют обновления.</translation>
+        <translation> — количество файлов, требующих обновления.</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBUpdateDlg.cpp" line="76"/>
         <source>Backup path: </source>
-        <translation>Путь к резервной копии:</translation>
+        <translation>Путь к резервной копии: </translation>
     </message>
     <message>
         <location filename="../../src/gui/UBUpdateDlg.cpp" line="82"/>
@@ -3435,14 +3458,14 @@ Click to close this message.</source>
     <message>
         <location filename="../../src/gui/UBUpdateDlg.cpp" line="180"/>
         <source>Select a backup folder</source>
-        <translation>Выбрать папку для резервной копии</translation>
+        <translation>Выбор папки для резервных копий</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBUpdateDlg.cpp" line="201"/>
         <source>Files update successful!
 Please reboot the application to access the updated documents.</source>
         <translation>Обновление файлов завершено успешно!
-Перезагрузите приложение, чтобы получить доступ к обновленным документам.</translation>
+Перезапустите приложение, чтобы получить доступ к обновлённым документам.</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBUpdateDlg.cpp" line="204"/>
@@ -3462,7 +3485,7 @@ Please reboot the application to access the updated documents.</source>
     <message>
         <location filename="../../src/gui/UBUpdateDlg.cpp" line="187"/>
         <source>Please wait the import process will start soon...</source>
-        <translation>Пожалуйста, подождите, процесс импорта скоро начнется...</translation>
+        <translation>Подождите, процесс импорта скоро начнётся...</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBUpdateDlg.cpp" line="95"/>
@@ -3475,7 +3498,7 @@ Please reboot the application to access the updated documents.</source>
     <message>
         <location filename="../../src/domain/UBWebEngineView.cpp" line="109"/>
         <source>Open Web Inspector</source>
-        <translation type="unfinished"></translation>
+        <translation>Открыть веб-инспектор</translation>
     </message>
 </context>
 <context>
@@ -3493,7 +3516,7 @@ Please reboot the application to access the updated documents.</source>
     <message>
         <location filename="../../src/podcast/youtube/UBYouTubePublisher.cpp" line="317"/>
         <source>Upload to YouTube in progress %1 %</source>
-        <translation>Выполняется загрузка на YouTube %1 %</translation>
+        <translation>Выполняется отправка на YouTube %1%</translation>
     </message>
 </context>
 <context>
@@ -3501,12 +3524,12 @@ Please reboot the application to access the updated documents.</source>
     <message>
         <location filename="../../src/podcast/youtube/UBYouTubePublisher.cpp" line="354"/>
         <source>Upload</source>
-        <translation>Размещение</translation>
+        <translation>Отправить</translation>
     </message>
     <message>
         <location filename="../../src/podcast/youtube/UBYouTubePublisher.cpp" line="400"/>
         <source>Autos &amp; Vehicles</source>
-        <translation>Авто и транспорт</translation>
+        <translation>Транспорт</translation>
     </message>
     <message>
         <location filename="../../src/podcast/youtube/UBYouTubePublisher.cpp" line="401"/>
@@ -3526,12 +3549,12 @@ Please reboot the application to access the updated documents.</source>
     <message>
         <location filename="../../src/podcast/youtube/UBYouTubePublisher.cpp" line="404"/>
         <source>Travel &amp; Events</source>
-        <translation>Путешествия и события</translation>
+        <translation>Путешествия</translation>
     </message>
     <message>
         <location filename="../../src/podcast/youtube/UBYouTubePublisher.cpp" line="405"/>
         <source>Gaming</source>
-        <translation>Компьютерные игры</translation>
+        <translation>Видеоигры</translation>
     </message>
     <message>
         <location filename="../../src/podcast/youtube/UBYouTubePublisher.cpp" line="406"/>
@@ -3561,12 +3584,12 @@ Please reboot the application to access the updated documents.</source>
     <message>
         <location filename="../../src/podcast/youtube/UBYouTubePublisher.cpp" line="411"/>
         <source>Howto &amp; Style</source>
-        <translation>Обучение и стиль</translation>
+        <translation>Хобби и стиль</translation>
     </message>
     <message>
         <location filename="../../src/podcast/youtube/UBYouTubePublisher.cpp" line="412"/>
         <source>Nonprofits &amp; Activism</source>
-        <translation>Общественные акции</translation>
+        <translation>Общественная деятельность</translation>
     </message>
     <message>
         <location filename="../../src/podcast/youtube/UBYouTubePublisher.cpp" line="413"/>
@@ -3579,7 +3602,7 @@ Please reboot the application to access the updated documents.</source>
     <message>
         <location filename="../../src/domain/UBGraphicsScene.cpp" line="205"/>
         <source>Bottom layer limit reached</source>
-        <translation type="unfinished"></translation>
+        <translation>Достигнут нижний предел слоёв</translation>
     </message>
 </context>
 <context>
@@ -3613,7 +3636,7 @@ Please reboot the application to access the updated documents.</source>
     <message>
         <location filename="../../src/web/simplebrowser/WBHistory.cpp" line="1051"/>
         <source>%1 items</source>
-        <translation>%1 элементов</translation>
+        <translation>%1 элем.</translation>
     </message>
 </context>
 <context>
@@ -3624,63 +3647,63 @@ Please reboot the application to access the updated documents.</source>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="136"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="140"/>
         <source>Certificate Error</source>
-        <translation type="unfinished"></translation>
+        <translation>Ошибка сертификата</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="159"/>
         <source>Enter username and password for &quot;%1&quot; at %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Введите имя пользователя и пароль для «%1» по адресу %2</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="177"/>
         <source>Allow %1 to access your location information?</source>
-        <translation type="unfinished"></translation>
+        <translation>Разрешить %1 доступ к информации о расположении?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="179"/>
         <source>Allow %1 to access your microphone?</source>
-        <translation type="unfinished"></translation>
+        <translation>Разрешить %1 доступ к микрофону?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="181"/>
         <source>Allow %1 to access your webcam?</source>
-        <translation type="unfinished"></translation>
+        <translation>Разрешить %1 доступ к веб-камере?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="183"/>
         <source>Allow %1 to access your microphone and webcam?</source>
-        <translation type="unfinished"></translation>
+        <translation>Разрешить %1 доступ к микрофону и веб-камере?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="185"/>
         <source>Allow %1 to lock your mouse cursor?</source>
-        <translation type="unfinished"></translation>
+        <translation>Разрешить %1 блокировку указателя мыши?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="187"/>
         <source>Allow %1 to capture video of your desktop?</source>
-        <translation type="unfinished"></translation>
+        <translation>Разрешить %1 захват видео рабочего стола?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="189"/>
         <source>Allow %1 to capture audio and video of your desktop?</source>
-        <translation type="unfinished"></translation>
+        <translation>Разрешить %1 захват видео и аудио рабочего стола?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="202"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="249"/>
         <source>Permission Request</source>
-        <translation type="unfinished"></translation>
+        <translation>Запрос разрешения</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="230"/>
         <source>Connect to proxy &quot;%1&quot; using:</source>
-        <translation type="unfinished"></translation>
+        <translation>Подключиться к прокси-серверу «%1»:</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="250"/>
         <source>Allow %1 to open all %2 links?</source>
-        <translation type="unfinished"></translation>
+        <translation>Разрешить %1 открывать все ссылки %2?</translation>
     </message>
 </context>
 <context>
@@ -3688,43 +3711,44 @@ Please reboot the application to access the updated documents.</source>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="107"/>
         <source>Render process normal exit</source>
-        <translation type="unfinished"></translation>
+        <translation>Корректное завершение процесса отрисовки</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="110"/>
         <source>Render process abnormal exit</source>
-        <translation type="unfinished"></translation>
+        <translation>Некорректное завершение процесса отрисовки</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="113"/>
         <source>Render process crashed</source>
-        <translation type="unfinished"></translation>
+        <translation>Сбой процесса отрисовки</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="116"/>
         <source>Render process killed</source>
-        <translation type="unfinished"></translation>
+        <translation>Принудительное завершение процесса отрисовки</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="120"/>
         <source>Render process exited with code: %1
 Do you want to reload the page ?</source>
-        <translation type="unfinished"></translation>
+        <translation>Процесс отрисовки завершился с кодом: %1
+Перезагрузить страницу?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="241"/>
         <source>Open Web Inspector in new window</source>
-        <translation type="unfinished"></translation>
+        <translation>Открыть веб-инспектор в новом окне</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="247"/>
         <source>Inspect element</source>
-        <translation type="unfinished"></translation>
+        <translation>Исследовать элемент</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="295"/>
         <source>Add to board</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавить на доску</translation>
     </message>
 </context>
 <context>
@@ -3732,12 +3756,12 @@ Do you want to reload the page ?</source>
     <message>
         <location filename="../../src/pdf/XPDFRenderer.cpp" line="364"/>
         <source>Processing...</source>
-        <translation type="unfinished"></translation>
+        <translation>Обработка...</translation>
     </message>
     <message>
         <location filename="../../src/pdf/XPDFRenderer.cpp" line="99"/>
         <source>an error occured while trying to open the PDF file</source>
-        <translation type="unfinished"></translation>
+        <translation>при попытке открыть файл PDF произошла ошибка</translation>
     </message>
 </context>
 <context>
@@ -3745,7 +3769,7 @@ Do you want to reload the page ?</source>
     <message>
         <location filename="../forms/youTubePublishingDialog.ui" line="17"/>
         <source>Publish Podcast to YouTube</source>
-        <translation>Опубликовать подкаст на YouTube</translation>
+        <translation>Публикация подкаста на YouTube</translation>
     </message>
     <message>
         <location filename="../forms/youTubePublishingDialog.ui" line="28"/>
@@ -3788,7 +3812,7 @@ p, li { white-space: pre-wrap; }
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:10pt;&quot;&gt;Нажав &quot;Загрузить&quot;, вы подтверждаете, что обладаете всеми правами на данное содержимое, или что вы были уполномочены владельцем на публикацию данного содержимого на YouTube, или что иным образом удовлетворяете требованиям Условий предоставления услуг YouTube, размещенных по адресу &lt;/span&gt;&lt;a href=&quot;http://www.youtube.com/t/terms&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:10pt; text-decoration: underline; color:#0000ff;&quot;&gt;http://www.youtube.com/t/terms&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:10pt;&quot;&gt;Нажав «Отправить», вы подтверждаете, что обладаете всеми правами на данное содержимое или были уполномочены владельцем на публикацию данного содержимого в открытом доступе на YouTube, а также что оно в остальном удовлетворяет требованиям Условий предоставления услуг YouTube, размещённых по адресу &lt;/span&gt;&lt;a href=&quot;http://www.youtube.com/t/terms&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:10pt; text-decoration: underline; color:#0000ff;&quot;&gt;http://www.youtube.com/t/terms&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../forms/youTubePublishingDialog.ui" line="72"/>
@@ -3798,7 +3822,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/youTubePublishingDialog.ui" line="156"/>
         <source>Restore credentials on reboot</source>
-        <translation>Восстановить учётные данные при перезагрузке</translation>
+        <translation>Восстанавливать учётные данные при перезапуске</translation>
     </message>
 </context>
 <context>
@@ -3811,7 +3835,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/brushProperties.ui" line="228"/>
         <source>On Dark Background</source>
-        <translation>На темном фоне</translation>
+        <translation>На тёмном фоне</translation>
     </message>
     <message>
         <location filename="../forms/brushProperties.ui" line="98"/>
@@ -3846,7 +3870,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/brushProperties.ui" line="504"/>
         <source>Show preview circle from</source>
-        <translation>Показывать круг предпросмотра из</translation>
+        <translation>Показывать круг предпросмотра начиная с</translation>
     </message>
     <message>
         <location filename="../forms/brushProperties.ui" line="514"/>
@@ -3935,7 +3959,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/preferences.ui" line="89"/>
         <source>Display</source>
-        <translation>Показать</translation>
+        <translation>Отображение</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="984"/>
@@ -3970,7 +3994,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/preferences.ui" line="382"/>
         <source>Positioned at the Bottom (recommended for white boards)</source>
-        <translation>Расположение внизу (рекомендуется для белых досок)</translation>
+        <translation>Расположение внизу (рекомендуется для интерактивных досок)</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="373"/>
@@ -4030,12 +4054,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/preferences.ui" line="647"/>
         <source>Show internal web page content on secondary screen or projector</source>
-        <translation>Показать содежимое веб страницы на втором мониторе</translation>
+        <translation>Показать содержимое веб-страницы на втором мониторе</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="611"/>
         <source>Multi display</source>
-        <translation>Несколько монитров</translation>
+        <translation>Несколько мониторов</translation>
     </message>
     <message>
         <source>Swap control display and view display</source>
@@ -4049,7 +4073,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/preferences.ui" line="545"/>
         <source>Mode to start in:</source>
-        <translation>Режим при загрузке:</translation>
+        <translation>Режим при запуске:</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="553"/>
@@ -4059,12 +4083,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/preferences.ui" line="558"/>
         <source>Desktop</source>
-        <translation>Десктоп</translation>
+        <translation>Рабочий стол</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="1020"/>
         <source>Proxy User:</source>
-        <translation>Прокси пользователь:</translation>
+        <translation>Пользователь прокси-сервера:</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="1048"/>
@@ -4074,7 +4098,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/preferences.ui" line="3104"/>
         <source>Credits</source>
-        <translation>Содержание</translation>
+        <translation>Участники</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="815"/>
@@ -4099,7 +4123,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/preferences.ui" line="207"/>
         <source>Built-in virtual keyboard button size:</source>
-        <translation>Размер кнопок встроенной виртуальной клавиатуры</translation>
+        <translation>Размер кнопок встроенной виртуальной клавиатуры:</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="214"/>
@@ -4127,42 +4151,42 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/preferences.ui" line="281"/>
         <source>Display date column on alphabetical sort</source>
-        <translation>Сортировать столбец с датой в алфавитном порядке</translation>
+        <translation>Отображать столбец даты при алфавитной сортировке</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="288"/>
         <source>Empty trash for documents older than</source>
-        <translation>Очищать корзину от документов старше, чем</translation>
+        <translation>Очищать корзину от документов старше</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="298"/>
         <source>days</source>
-        <translation>дней</translation>
+        <translation>дн.</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="128"/>
         <source>PDF</source>
-        <translation type="unfinished"></translation>
+        <translation>PDF</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="136"/>
         <source>Export background grid</source>
-        <translation type="unfinished"></translation>
+        <translation>Экспорт фоновой сетки</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="143"/>
         <source>Export background color</source>
-        <translation type="unfinished"></translation>
+        <translation>Экспорт цвета фона</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="563"/>
         <source>Documents</source>
-        <translation type="unfinished">Документы</translation>
+        <translation>Документы</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="624"/>
         <source>List of screens used for Control, Display and Previous pages</source>
-        <translation type="unfinished"></translation>
+        <translation>Список экранов для управления, демонстрации и предыдущих страниц</translation>
     </message>
 </context>
 <context>
@@ -4193,12 +4217,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/trapFlash.ui" line="22"/>
         <source>Select a content to capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбор содержимого для захвата</translation>
     </message>
     <message>
         <location filename="../forms/trapFlash.ui" line="14"/>
         <source>Capture Web Content</source>
-        <translation type="unfinished"></translation>
+        <translation>Захват веб-содержимого</translation>
     </message>
 </context>
 </TS>
