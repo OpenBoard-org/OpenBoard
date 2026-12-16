@@ -231,6 +231,20 @@ install(FILES     ${CMAKE_BINARY_DIR}/${OPENBOARD_METAINFO_FILE}    DESTINATION 
 
 
 # ==========================================================================
+# Unit tests
+#
+# Enable with -DOPENBOARD_BUILD_TESTS=ON, run with ctest
+# ==========================================================================
+
+option(OPENBOARD_BUILD_TESTS "Build the unit tests" OFF)
+
+if(OPENBOARD_BUILD_TESTS)
+    enable_testing()
+    add_subdirectory(tests)
+endif()
+
+
+# ==========================================================================
 # Packaging
 # ==========================================================================
 
