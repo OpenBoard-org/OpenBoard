@@ -14,12 +14,12 @@
     <message>
         <location filename="../../src/web/simplebrowser/browserwindow.cpp" line="158"/>
         <source>Navigation</source>
-        <translation type="unfinished"></translation>
+        <translation>탐색</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/browserwindow.cpp" line="186"/>
         <source>Show downloads</source>
-        <translation type="unfinished"></translation>
+        <translation>다운로드 보기</translation>
     </message>
 </context>
 <context>
@@ -27,24 +27,26 @@
     <message>
         <location filename="../../src/web/simplebrowser/certificateerrordialog.ui" line="14"/>
         <source>Dialog</source>
-        <translation type="unfinished">대화</translation>
+        <translation>대화 상자</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/certificateerrordialog.ui" line="26"/>
         <source>Icon</source>
-        <translation type="unfinished"></translation>
+        <translation>아이콘</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/certificateerrordialog.ui" line="42"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>오류</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/certificateerrordialog.ui" line="61"/>
         <source>If you wish so, you may continue with an unverified certificate. Accepting an unverified certificate mean you may not be connected with the host you tried to connect to.
 
 Do you wish to override the security check and continue ?   </source>
-        <translation type="unfinished"></translation>
+        <translation>원하시면 확인되지 않은 인증서로 계속할 수 있습니다. 확인되지 않은 인증서를 받아들이면 연결하려던 호스트가 아닌 곳에 연결될 수 있습니다.
+
+보안 검사를 무시하고 계속하시겠습니까?</translation>
     </message>
 </context>
 <context>
@@ -52,17 +54,17 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../../src/web/simplebrowser/downloadmanagerwidget.ui" line="14"/>
         <source>Downloads</source>
-        <translation type="unfinished">다운로드</translation>
+        <translation>다운로드</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadmanagerwidget.ui" line="89"/>
         <source>No downloads</source>
-        <translation type="unfinished"></translation>
+        <translation>다운로드 없음</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadmanagerwidget.cpp" line="82"/>
         <source>Save as</source>
-        <translation type="unfinished"></translation>
+        <translation>다른 이름으로 저장</translation>
     </message>
 </context>
 <context>
@@ -71,68 +73,68 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../../src/web/simplebrowser/downloadwidget.ui" line="31"/>
         <location filename="../../src/web/simplebrowser/downloadwidget.ui" line="71"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>TextLabel</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="87"/>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="127"/>
         <source>Open file</source>
-        <translation type="unfinished"></translation>
+        <translation>파일 열기</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="137"/>
         <source>%L1 B</source>
-        <translation type="unfinished"></translation>
+        <translation>%L1 B</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="139"/>
         <source>%L1 KiB</source>
-        <translation type="unfinished"></translation>
+        <translation>%L1 KiB</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="141"/>
         <source>%L1 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>%L1 MiB</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="143"/>
         <source>%L1 GiB</source>
-        <translation type="unfinished"></translation>
+        <translation>%L1 GiB</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="168"/>
         <source>%p% - %1 of %2 downloaded - %3/s</source>
-        <translation type="unfinished"></translation>
+        <translation>%p% - %2 중 %1 다운로드됨 - %3/s</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="176"/>
         <source>unknown size - %1 downloaded - %2/s</source>
-        <translation type="unfinished"></translation>
+        <translation>크기 알 수 없음 - %1 다운로드됨 - %2/s</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="185"/>
         <source>completed - %1 downloaded - %2/s</source>
-        <translation type="unfinished"></translation>
+        <translation>완료됨 - %1 다운로드됨 - %2/s</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="194"/>
         <source>cancelled - %1 downloaded - %2/s</source>
-        <translation type="unfinished"></translation>
+        <translation>취소됨 - %1 다운로드됨 - %2/s</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="202"/>
         <source>interrupted: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>중단됨: %1</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="210"/>
         <source>Stop downloading</source>
-        <translation type="unfinished"></translation>
+        <translation>다운로드 중지</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="214"/>
         <source>Remove from list</source>
-        <translation type="unfinished"></translation>
+        <translation>목록에서 제거</translation>
     </message>
 </context>
 <context>
@@ -144,7 +146,7 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/intranetPodcastPublishingDialog.ui" line="17"/>
         <source>Publish to Intranet</source>
-        <translation type="unfinished">인트라넷에 게시</translation>
+        <translation>인트라넷에 게시</translation>
     </message>
     <message>
         <location filename="../forms/intranetPodcastPublishingDialog.ui" line="28"/>
@@ -323,66 +325,66 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="567"/>
         <location filename="../forms/mainWindow.ui" line="570"/>
         <source>Color 6</source>
-        <translation type="unfinished"></translation>
+        <translation>색 6</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="573"/>
         <source>6</source>
-        <translation type="unfinished"></translation>
+        <translation>6</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="585"/>
         <location filename="../forms/mainWindow.ui" line="588"/>
         <source>Color 7</source>
-        <translation type="unfinished"></translation>
+        <translation>색 7</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="591"/>
         <source>7</source>
-        <translation type="unfinished"></translation>
+        <translation>7</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="603"/>
         <location filename="../forms/mainWindow.ui" line="606"/>
         <source>Color 8</source>
-        <translation type="unfinished"></translation>
+        <translation>색 8</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="609"/>
         <source>8</source>
-        <translation type="unfinished"></translation>
+        <translation>8</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="621"/>
         <location filename="../forms/mainWindow.ui" line="624"/>
         <source>Color 9</source>
-        <translation type="unfinished"></translation>
+        <translation>색 9</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="627"/>
         <source>9</source>
-        <translation type="unfinished"></translation>
+        <translation>9</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="639"/>
         <location filename="../forms/mainWindow.ui" line="642"/>
         <source>Color 10</source>
-        <translation type="unfinished"></translation>
+        <translation>색 10</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="645"/>
         <source>0</source>
-        <translation type="unfinished"></translation>
+        <translation>0</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="654"/>
         <source>Color Preferences</source>
-        <translation type="unfinished"></translation>
+        <translation>색 설정</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="657"/>
         <source>Open color preferences</source>
-        <translation type="unfinished"></translation>
+        <translation>색 설정 열기</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="666"/>
@@ -828,22 +830,22 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="1873"/>
         <location filename="../forms/mainWindow.ui" line="1876"/>
         <source>Switch between light and dark background</source>
-        <translation type="unfinished"></translation>
+        <translation>밝은 배경과 어두운 배경 전환</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1922"/>
         <source>Snap to grid</source>
-        <translation type="unfinished"></translation>
+        <translation>격자에 맞추기</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1925"/>
         <source>Snap to grid and angle</source>
-        <translation type="unfinished"></translation>
+        <translation>격자와 각도에 맞추기</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1928"/>
         <source>Ctrl+S</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+S</translation>
     </message>
     <message>
         <source>Ctrl+I</source>
@@ -1115,93 +1117,93 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="829"/>
         <location filename="../forms/mainWindow.ui" line="832"/>
         <source>OpenBoard</source>
-        <translation type="unfinished">OpenBoard</translation>
+        <translation>OpenBoard</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="411"/>
         <source>Quit OpenBoard</source>
-        <translation type="unfinished">OpenBoard 종료</translation>
+        <translation>OpenBoard 종료</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1802"/>
         <source>Hide OpenBoard</source>
-        <translation type="unfinished">OpenBoard 숨기기</translation>
+        <translation>OpenBoard 숨기기</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1805"/>
         <source>Hide OpenBoard Application</source>
-        <translation type="unfinished">OpenBoard 응용 프로그램 숨기기</translation>
+        <translation>OpenBoard 응용 프로그램 숨기기</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1821"/>
         <source>Play</source>
-        <translation type="unfinished">재생</translation>
+        <translation>재생</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1824"/>
         <source>Interact with items</source>
-        <translation type="unfinished">항목과 상호 작용</translation>
+        <translation>항목과 상호 작용</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1833"/>
         <source>Erase Background</source>
-        <translation type="unfinished">배경 지우기</translation>
+        <translation>배경 지우기</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1836"/>
         <source>Remove the backgound</source>
-        <translation type="unfinished">배경 제거</translation>
+        <translation>배경 제거</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1845"/>
         <source>Open Tutorial</source>
-        <translation type="unfinished"></translation>
+        <translation>사용 안내 열기</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1848"/>
         <source>Open the tutorial web page</source>
-        <translation type="unfinished"></translation>
+        <translation>사용 안내 웹 페이지 열기</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1857"/>
         <location filename="../forms/mainWindow.ui" line="1860"/>
         <source>Reset grid size</source>
-        <translation type="unfinished"></translation>
+        <translation>격자 크기 초기화</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="432"/>
         <source>Small Eraser</source>
-        <translation type="unfinished"></translation>
+        <translation>작은 지우개</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="477"/>
         <location filename="../forms/mainWindow.ui" line="480"/>
         <source>Color 1</source>
-        <translation type="unfinished"></translation>
+        <translation>색 1</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="495"/>
         <location filename="../forms/mainWindow.ui" line="498"/>
         <source>Color 2</source>
-        <translation type="unfinished"></translation>
+        <translation>색 2</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="513"/>
         <location filename="../forms/mainWindow.ui" line="516"/>
         <source>Color 3</source>
-        <translation type="unfinished"></translation>
+        <translation>색 3</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="531"/>
         <location filename="../forms/mainWindow.ui" line="534"/>
         <source>Color 4</source>
-        <translation type="unfinished"></translation>
+        <translation>색 4</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="549"/>
         <location filename="../forms/mainWindow.ui" line="552"/>
         <source>Color 5</source>
-        <translation type="unfinished"></translation>
+        <translation>색 5</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1692"/>
@@ -1209,72 +1211,72 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="1708"/>
         <location filename="../forms/mainWindow.ui" line="1711"/>
         <source>Capture Web Content</source>
-        <translation type="unfinished"></translation>
+        <translation>웹 콘텐츠 캡처</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="323"/>
         <source>Documents Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>문서 모드</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="343"/>
         <source>Web Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>웹 모드</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="483"/>
         <source>1</source>
-        <translation type="unfinished"></translation>
+        <translation>1</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="501"/>
         <source>2</source>
-        <translation type="unfinished"></translation>
+        <translation>2</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="519"/>
         <source>3</source>
-        <translation type="unfinished"></translation>
+        <translation>3</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="537"/>
         <source>4</source>
-        <translation type="unfinished"></translation>
+        <translation>4</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="555"/>
         <source>5</source>
-        <translation type="unfinished"></translation>
+        <translation>5</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="762"/>
         <source>Board Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>보드 모드</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="855"/>
         <source>Desktop</source>
-        <translation type="unfinished">바탕 화면</translation>
+        <translation>바탕 화면</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="858"/>
         <source>Desktop Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>바탕 화면 모드</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1040"/>
         <source>Add to document</source>
-        <translation type="unfinished"></translation>
+        <translation>문서에 추가</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1386"/>
         <source>Ctrl+P</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+P</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1653"/>
         <source>Import one or more pages (supported formats : jpg, png, svg, ubz, pdf)</source>
-        <translation type="unfinished"></translation>
+        <translation>하나 이상의 페이지 가져오기(지원 형식: jpg, png, svg, ubz, pdf)</translation>
     </message>
     <message>
         <source>Add to favorites</source>
@@ -1283,22 +1285,22 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../forms/mainWindow.ui" line="1892"/>
         <source>Add Document to favorites</source>
-        <translation type="unfinished"></translation>
+        <translation>문서를 즐겨찾기에 추가</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1906"/>
         <source>Hints and tips</source>
-        <translation type="unfinished"></translation>
+        <translation>도움말과 요령</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1909"/>
         <source>Open Hints and tips</source>
-        <translation type="unfinished"></translation>
+        <translation>도움말과 요령 열기</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1889"/>
         <source>Favorite</source>
-        <translation type="unfinished"></translation>
+        <translation>즐겨찾기</translation>
     </message>
 </context>
 <context>
@@ -1321,12 +1323,12 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../../src/web/simplebrowser/passworddialog.ui" line="20"/>
         <source>Icon</source>
-        <translation type="unfinished"></translation>
+        <translation>아이콘</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/passworddialog.ui" line="36"/>
         <source>Info</source>
-        <translation type="unfinished"></translation>
+        <translation>정보</translation>
     </message>
 </context>
 <context>
@@ -1392,7 +1394,7 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="503"/>
         <source>Data directory not available</source>
-        <translation type="unfinished"></translation>
+        <translation>데이터 폴더를 사용할 수 없음</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="504"/>
@@ -1400,27 +1402,30 @@ Do you wish to override the security check and continue ?   </source>
 %1
 
 OpenBoard will start automatically as soon as this location becomes available.</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard 데이터 폴더를 사용할 수 없습니다:
+%1
+
+이 위치를 다시 사용할 수 있게 되면 OpenBoard가 자동으로 시작됩니다.</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="507"/>
         <source>You can also start OpenBoard locally for this session only, without access to your documents stored in this directory. Documents created in this session are stored on this computer only. The data directory is used again at the next start.</source>
-        <translation type="unfinished"></translation>
+        <translation>이번 세션에서만 OpenBoard를 이 컴퓨터에서 시작할 수도 있습니다. 이때는 이 폴더에 저장된 문서를 열 수 없습니다. 이번 세션에서 만든 문서는 이 컴퓨터에만 저장되며, 다음에 시작할 때는 데이터 폴더를 다시 사용합니다.</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="511"/>
         <source>Retry</source>
-        <translation type="unfinished"></translation>
+        <translation>다시 시도</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="512"/>
         <source>Start locally</source>
-        <translation type="unfinished"></translation>
+        <translation>이 컴퓨터에서 시작</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="572"/>
         <source>Local session</source>
-        <translation type="unfinished"></translation>
+        <translation>로컬 세션</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="573"/>
@@ -1431,7 +1436,13 @@ Documents created in this session are stored on this computer in:
 %2
 
 The configured data directory is used again at the next start.</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard가 이번 세션에서 설정된 데이터 폴더 없이 이 컴퓨터에서 실행 중입니다:
+%1
+
+이번 세션에서 만든 문서는 이 컴퓨터의 다음 위치에 저장됩니다:
+%2
+
+다음에 시작할 때는 설정된 데이터 폴더를 다시 사용합니다.</translation>
     </message>
     <message>
         <location filename="../../src/core/UBApplication.cpp" line="727"/>
@@ -1448,7 +1459,7 @@ The configured data directory is used again at the next start.</source>
         <location filename="../../src/core/UBApplication.cpp" line="423"/>
         <location filename="../../src/core/UBApplication.cpp" line="804"/>
         <source>Cannot open your UBX file directly. Please import it in Documents mode instead</source>
-        <translation type="unfinished"></translation>
+        <translation>UBX 파일은 바로 열 수 없습니다. 문서 모드에서 가져오기로 여세요</translation>
     </message>
 </context>
 <context>
@@ -1484,12 +1495,12 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/gui/UBBackgroundPalette.cpp" line="59"/>
         <source>Grid size</source>
-        <translation type="unfinished"></translation>
+        <translation>격자 크기</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBBackgroundPalette.cpp" line="61"/>
         <source>Switch background color</source>
-        <translation type="unfinished"></translation>
+        <translation>배경색 전환</translation>
     </message>
 </context>
 <context>
@@ -1532,42 +1543,42 @@ The configured data directory is used again at the next start.</source>
         <location filename="../../src/board/UBBoardController.cpp" line="1330"/>
         <location filename="../../src/board/UBBoardController.cpp" line="1369"/>
         <source>Add file operation failed: file copying error</source>
-        <translation type="unfinished">파일 추가 작업 실패: 파일을 복사하는 도중 오류 발생</translation>
+        <translation>파일 추가 작업 실패: 파일을 복사하는 도중 오류 발생</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="111"/>
         <source>Group</source>
-        <translation type="unfinished">그룹화</translation>
+        <translation>그룹화</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="112"/>
         <source>Ungroup</source>
-        <translation type="unfinished">그룹 해제</translation>
+        <translation>그룹 해제</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="558"/>
         <source>Saving document...</source>
-        <translation type="unfinished"></translation>
+        <translation>문서 저장 중...</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="564"/>
         <source>Document has just been saved...</source>
-        <translation type="unfinished"></translation>
+        <translation>문서를 저장했습니다...</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="368"/>
         <source>Color</source>
-        <translation type="unfinished">색상</translation>
+        <translation>색상</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="1489"/>
         <source>Untitled</source>
-        <translation type="unfinished"></translation>
+        <translation>제목 없음</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardController.cpp" line="1516"/>
         <source>Could not find document.</source>
-        <translation type="unfinished"></translation>
+        <translation>문서를 찾을 수 없습니다.</translation>
     </message>
 </context>
 <context>
@@ -1580,7 +1591,7 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/board/UBBoardPaletteManager.cpp" line="881"/>
         <source>CapturedImage</source>
-        <translation type="unfinished">캡처한 이미지</translation>
+        <translation>캡처한 이미지</translation>
     </message>
 </context>
 <context>
@@ -1588,12 +1599,12 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/board/UBBoardView.cpp" line="1806"/>
         <source>Is it for Board or Widget ?</source>
-        <translation type="unfinished"></translation>
+        <translation>보드에 놓을까요, 위젯에 놓을까요?</translation>
     </message>
     <message>
         <location filename="../../src/board/UBBoardView.cpp" line="1807"/>
         <source>Are you trying to drop the object(s) inside the widget ?</source>
-        <translation type="unfinished"></translation>
+        <translation>개체를 위젯 안에 놓으려는 것인가요?</translation>
     </message>
 </context>
 <context>
@@ -1629,84 +1640,84 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="73"/>
         <source>Color Preferences</source>
-        <translation type="unfinished"></translation>
+        <translation>색 설정</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="88"/>
         <source>This setting applies to the pen and marker palettes.</source>
-        <translation type="unfinished"></translation>
+        <translation>이 설정은 펜과 마커 팔레트에 적용됩니다.</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="96"/>
         <source>Palette size</source>
-        <translation type="unfinished"></translation>
+        <translation>팔레트 크기</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="122"/>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="141"/>
         <source>Light background</source>
-        <translation type="unfinished"></translation>
+        <translation>밝은 배경</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="123"/>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="142"/>
         <source>Dark background</source>
-        <translation type="unfinished"></translation>
+        <translation>어두운 배경</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="136"/>
         <source>Reset pen</source>
-        <translation type="unfinished"></translation>
+        <translation>펜 초기화</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="139"/>
         <source>Pen</source>
-        <translation type="unfinished">펜</translation>
+        <translation>펜</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="155"/>
         <source>Reset marker</source>
-        <translation type="unfinished"></translation>
+        <translation>마커 초기화</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="163"/>
         <source>Marker opacity</source>
-        <translation type="unfinished"></translation>
+        <translation>마커 불투명도</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="179"/>
         <source>Marker</source>
-        <translation type="unfinished">마커</translation>
+        <translation>마커</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="196"/>
         <source>When you switch between light and dark background in OpenBoard, each color is replaced by its counterpart so your annotations stay readable.</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard에서 밝은 배경과 어두운 배경을 전환하면 각 색이 짝이 되는 색으로 바뀌어 필기가 계속 잘 보입니다.</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="207"/>
         <source>Default settings</source>
-        <translation type="unfinished"></translation>
+        <translation>기본 설정값</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="311"/>
         <source>Select Pen Color</source>
-        <translation type="unfinished"></translation>
+        <translation>펜 색 선택</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="336"/>
         <source>Select Marker Color</source>
-        <translation type="unfinished"></translation>
+        <translation>마커 색 선택</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="708"/>
         <source>Color %1</source>
-        <translation type="unfinished"></translation>
+        <translation>색 %1</translation>
     </message>
     <message>
         <location filename="../../src/board/UBColorPreferencesDialog.cpp" line="710"/>
         <source>Shortcut: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>단축키: %1</translation>
     </message>
 </context>
 <context>
@@ -1739,7 +1750,7 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/desktop/UBDesktopPalette.cpp" line="55"/>
         <source>Show OpenBoard</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard 보이기</translation>
     </message>
 </context>
 <context>
@@ -1773,13 +1784,13 @@ The configured data directory is used again at the next start.</source>
         <location filename="../../src/document/UBDocumentController.cpp" line="2369"/>
         <location filename="../../src/document/UBDocumentController.cpp" line="3223"/>
         <source>Opening document in Board. Please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>보드에서 문서를 여는 중입니다. 잠시 기다려 주세요...</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2375"/>
         <location filename="../../src/document/UBDocumentController.cpp" line="3229"/>
         <source>Document opened successfully</source>
-        <translation type="unfinished"></translation>
+        <translation>문서를 열었습니다</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2429"/>
@@ -1863,157 +1874,157 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="3100"/>
         <source>Folder does not contain any image files</source>
-        <translation type="unfinished">폴더에 이미지 파일이 없습니다</translation>
+        <translation>폴더에 이미지 파일이 없습니다</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="1781"/>
         <source>Untitled Documents</source>
-        <translation type="unfinished">무제 문서</translation>
+        <translation>제목 없는 문서</translation>
     </message>
     <message numerus="yes">
         <location filename="../../src/document/UBDocumentController.cpp" line="2419"/>
         <source>duplicated %1 page</source>
         <comment>duplicated %1 pages</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>페이지 %1개 복제됨</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="3334"/>
         <source>The document &apos;%1&apos; has been generated with a newer version of OpenBoard (%2). By opening it, you may lose some information. Do you want to proceed?</source>
-        <translation type="unfinished"></translation>
+        <translation>&apos;%1&apos; 문서는 더 새로운 버전의 OpenBoard(%2)에서 만들어졌습니다. 이 문서를 열면 일부 정보가 사라질 수 있습니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2476"/>
         <source>Complete deletion of %1 documents/folders</source>
-        <translation type="unfinished"></translation>
+        <translation>문서·폴더 %1개 완전 삭제</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2477"/>
         <source>You are about to permanantly delete %1 documents and/or folders. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>문서와 폴더 %1개를 영구 삭제하려고 합니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2561"/>
         <source>Complete deletion of folder &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; 폴더 완전 삭제</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2562"/>
         <source>You are about to permanantly delete folder &quot;%1&quot;. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; 폴더를 영구 삭제하려고 합니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2567"/>
         <source>Complete deletion of document &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; 문서 완전 삭제</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2568"/>
         <source>You are about to permanantly delete document &quot;%1&quot;. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; 문서를 영구 삭제하려고 합니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2585"/>
         <source>Emptying My Documents</source>
-        <translation type="unfinished"></translation>
+        <translation>내 문서 비우기</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2586"/>
         <source>You are about to entirely empty the folder &quot;My Documents&quot;. All your documents will be moved to trash. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;내 문서&quot; 폴더를 모두 비우려고 합니다. 모든 문서가 휴지통으로 이동합니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2622"/>
         <source>Emptying Trash</source>
-        <translation type="unfinished"></translation>
+        <translation>휴지통 비우기</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2623"/>
         <source>You are about to entirely empty the trash. All documents and folders in it will be permanently deleted. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>휴지통을 모두 비우려고 합니다. 안에 있는 문서와 폴더가 모두 영구 삭제됩니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2639"/>
         <source>Moving %1 elements to trash</source>
-        <translation type="unfinished"></translation>
+        <translation>항목 %1개를 휴지통으로 이동</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2640"/>
         <source>You are about to move %1 documents and/or folders to trash. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>문서와 폴더 %1개를 휴지통으로 옮기려고 합니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2648"/>
         <source>Move folder &quot;%1&quot;to trash</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; 폴더를 휴지통으로 이동</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2649"/>
         <source>You are about to move folder &quot;%1&quot; to trash. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; 폴더를 휴지통으로 옮기려고 합니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2655"/>
         <source>Move document &quot;%1&quot;to trash</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; 문서를 휴지통으로 이동</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="2656"/>
         <source>You are about to move document &quot;%1&quot; to trash. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%1&quot; 문서를 휴지통으로 옮기려고 합니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="3010"/>
         <source>Open Supported File(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>지원하는 파일 열기</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="90"/>
         <source>Moving %1 pages of the document &quot;%2&quot; to trash</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%2&quot; 문서의 페이지 %1개를 휴지통으로 이동</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="92"/>
         <source>You are about to move %1 pages of the document &quot;%2&quot; to trash. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%2&quot; 문서의 페이지 %1개를 휴지통으로 옮기려고 합니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="99"/>
         <source>Remove page %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 페이지 제거</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="100"/>
         <source>You are about to remove page %1 of the document &quot;%2&quot;. Are you sure ?</source>
-        <translation type="unfinished"></translation>
+        <translation>&quot;%2&quot; 문서의 %1 페이지를 제거하려고 합니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="482"/>
         <location filename="../../src/document/UBDocument.cpp" line="606"/>
         <source>Scanning page %1 of %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%2페이지 중 %1페이지 검사 중</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="516"/>
         <source>Scan terminated</source>
-        <translation type="unfinished"></translation>
+        <translation>검사 중단됨</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="649"/>
         <location filename="../../src/document/UBDocument.cpp" line="689"/>
         <source>Scan completed</source>
-        <translation type="unfinished"></translation>
+        <translation>검사 완료</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="751"/>
         <source>Wait for the document scan to finish</source>
-        <translation type="unfinished"></translation>
+        <translation>문서 검사가 끝날 때까지 기다려 주세요</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="761"/>
         <source>Document scan finished</source>
-        <translation type="unfinished"></translation>
+        <translation>문서 검사가 끝났습니다</translation>
     </message>
 </context>
 <context>
@@ -2046,7 +2057,7 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/core/UBDocumentManager.cpp" line="337"/>
         <source>Creating %1 pages. Please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>페이지 %1개를 만드는 중입니다. 잠시 기다려 주세요...</translation>
     </message>
     <message>
         <location filename="../../src/core/UBDocumentManager.cpp" line="299"/>
@@ -2060,17 +2071,17 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/core/UBDocumentManager.cpp" line="206"/>
         <source>Import successful.</source>
-        <translation type="unfinished">가져오기 완료.</translation>
+        <translation>가져오기 완료.</translation>
     </message>
     <message>
         <location filename="../../src/core/UBDocumentManager.cpp" line="254"/>
         <source>Import of file %1 successful.</source>
-        <translation type="unfinished">%1 파일 가져오기 완료.</translation>
+        <translation>%1 파일 가져오기 완료.</translation>
     </message>
     <message>
         <location filename="../../src/core/UBDocumentManager.cpp" line="226"/>
         <source>Importing file %1</source>
-        <translation type="unfinished">%1 파일 가져오는 중</translation>
+        <translation>%1 파일 가져오는 중</translation>
     </message>
 </context>
 <context>
@@ -2089,39 +2100,41 @@ The configured data directory is used again at the next start.</source>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="106"/>
         <source>Cancel</source>
-        <translation type="unfinished">취소</translation>
+        <translation>취소</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="105"/>
         <source>Replace</source>
-        <translation type="unfinished"></translation>
+        <translation>바꾸기</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="183"/>
         <source>The name %1 is allready used.
 Keeping this name will replace the document.
 Providing a new name will create a new document.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 이름은 이미 사용 중입니다.
+이 이름을 그대로 쓰면 기존 문서를 바꿉니다.
+새 이름을 입력하면 새 문서를 만듭니다.</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="104"/>
         <source>Rename</source>
-        <translation type="unfinished">이름 바꾸기</translation>
+        <translation>이름 바꾸기</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="131"/>
         <source>Replace all</source>
-        <translation type="unfinished"></translation>
+        <translation>모두 바꾸기</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="132"/>
         <source>Skip</source>
-        <translation type="unfinished"></translation>
+        <translation>건너뛰기</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="133"/>
         <source>Skip all</source>
-        <translation type="unfinished"></translation>
+        <translation>모두 건너뛰기</translation>
     </message>
 </context>
 <context>
@@ -2129,7 +2142,7 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="388"/>
         <source>Trash</source>
-        <translation type="unfinished">휴지통</translation>
+        <translation>휴지통</translation>
     </message>
     <message numerus="yes">
         <source>%1 pages copied</source>
@@ -2143,7 +2156,7 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="384"/>
         <source>My documents</source>
-        <translation type="unfinished"></translation>
+        <translation>내 문서</translation>
     </message>
 </context>
 <context>
@@ -2151,17 +2164,14 @@ Providing a new name will create a new document.</source>
     <message numerus="yes">
         <location filename="../../src/document/UBDocumentController.cpp" line="1576"/>
         <source>%1 pages copied</source>
-        <translation type="unfinished">
-            <numerusform variants="yes">
-                <lengthvariant>%1 페이지 복사됨</lengthvariant>
-                <lengthvariant></lengthvariant>
-            </numerusform>
+        <translation>
+            <numerusform>페이지 %1개 복사됨</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocumentController.cpp" line="1567"/>
         <source>Copying page %1/%2</source>
-        <translation type="unfinished">%1/%2 페이지 복사 중</translation>
+        <translation>%1/%2 페이지 복사 중</translation>
     </message>
 </context>
 <context>
@@ -2169,12 +2179,12 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/gui/UBDownloadWidget.cpp" line="56"/>
         <source>Downloading files</source>
-        <translation type="unfinished">파일 다운로드 중</translation>
+        <translation>파일 다운로드 중</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBDownloadWidget.cpp" line="75"/>
         <source>Cancel</source>
-        <translation type="unfinished">취소</translation>
+        <translation>취소</translation>
     </message>
 </context>
 <context>
@@ -2214,7 +2224,7 @@ Providing a new name will create a new document.</source>
         <location filename="../../src/web/UBEmbedController.cpp" line="165"/>
         <source>Application name can`t contain any of the following characters:<byte value="xd"/>
 </source>
-        <translation type="unfinished"></translation>
+        <translation>응용 프로그램 이름에는 다음 문자를 쓸 수 없습니다:</translation>
     </message>
 </context>
 <context>
@@ -2222,32 +2232,32 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/adaptors/UBExportAdaptor.cpp" line="171"/>
         <source>Warnings during export was appeared</source>
-        <translation type="unfinished">내보내는 도중 경고가 나타났습니다</translation>
+        <translation>내보내는 도중 경고가 나타났습니다</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBExportAdaptor.cpp" line="128"/>
         <source>Exporting document...</source>
-        <translation type="unfinished">문서를 내보내는 중...</translation>
+        <translation>문서를 내보내는 중...</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBExportAdaptor.cpp" line="152"/>
         <source>Export successful.</source>
-        <translation type="unfinished">내보내기 완료.</translation>
+        <translation>내보내기 완료.</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBExportAdaptor.cpp" line="136"/>
         <source>Export failed</source>
-        <translation type="unfinished"></translation>
+        <translation>내보내기 실패</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBExportAdaptor.cpp" line="137"/>
         <source>Unable to export to the selected location. You do not have the permissions necessary to save the file.</source>
-        <translation type="unfinished"></translation>
+        <translation>선택한 위치로 내보낼 수 없습니다. 파일을 저장할 권한이 없습니다.</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBExportAdaptor.cpp" line="142"/>
         <source>Export failed: location not writable</source>
-        <translation type="unfinished"></translation>
+        <translation>내보내기 실패: 쓸 수 없는 위치</translation>
     </message>
 </context>
 <context>
@@ -2293,7 +2303,7 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/adaptors/UBExportDocument.cpp" line="128"/>
         <source>Export to OpenBoard Format</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard 형식으로 내보내기</translation>
     </message>
 </context>
 <context>
@@ -2301,34 +2311,34 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="100"/>
         <source>Exporting document...</source>
-        <translation type="unfinished">문서를 내보내는 중...</translation>
+        <translation>문서를 내보내는 중...</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="104"/>
         <source>Export successful.</source>
-        <translation type="unfinished">내보내기 완료.</translation>
+        <translation>내보내기 완료.</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="108"/>
         <source>Export failed.</source>
-        <translation type="unfinished">내보내기 실패.</translation>
+        <translation>내보내기 실패.</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="76"/>
         <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="85"/>
         <source>Failed to export...</source>
-        <translation type="unfinished"></translation>
+        <translation>내보내지 못했습니다...</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="79"/>
         <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="92"/>
         <source>Export as UBX File</source>
-        <translation type="unfinished"></translation>
+        <translation>UBX 파일로 내보내기</translation>
     </message>
     <message>
         <location filename="../../src/adaptors/UBExportDocumentSetAdaptor.cpp" line="154"/>
         <source>Export to OpenBoard UBX Format</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard UBX 형식으로 내보내기</translation>
     </message>
 </context>
 <context>
@@ -2347,7 +2357,7 @@ Providing a new name will create a new document.</source>
         <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="326"/>
         <location filename="../../src/adaptors/UBExportFullPDF.cpp" line="340"/>
         <source>The original PDF imported in OpenBoard seems not valid and could not be merged with your annotations. Please repair it and then reimport it in OpenBoard. The current export will be done with detailed (heavy) images of the pages of the original PDF instead, to avoid complete export failure.</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard로 가져온 원본 PDF가 올바르지 않아 필기와 합칠 수 없습니다. PDF를 고친 뒤 OpenBoard로 다시 가져오세요. 내보내기가 아예 실패하지 않도록, 이번에는 원본 PDF 페이지를 고해상도(큰 용량) 이미지로 바꿔 내보냅니다.</translation>
     </message>
 </context>
 <context>
@@ -2406,17 +2416,17 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/gui/UBFeaturesWidget.cpp" line="902"/>
         <source>Add to page</source>
-        <translation type="unfinished">페이지에 추가</translation>
+        <translation>페이지에 추가</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBFeaturesWidget.cpp" line="906"/>
         <source>Add to library</source>
-        <translation type="unfinished">라이브러리에 추가</translation>
+        <translation>라이브러리에 추가</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBFeaturesWidget.cpp" line="911"/>
         <source>Object informations</source>
-        <translation type="unfinished">객체 정보</translation>
+        <translation>개체 정보</translation>
     </message>
 </context>
 <context>
@@ -2424,42 +2434,42 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="70"/>
         <source>Add to favorites</source>
-        <translation type="unfinished">즐겨찾기에 추가</translation>
+        <translation>즐겨찾기에 추가</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="72"/>
         <source>Share</source>
-        <translation type="unfinished">공유</translation>
+        <translation>공유</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="73"/>
         <source>Search</source>
-        <translation type="unfinished">검색</translation>
+        <translation>검색</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="75"/>
         <source>Delete</source>
-        <translation type="unfinished">삭제</translation>
+        <translation>삭제</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="76"/>
         <source>Back to folder</source>
-        <translation type="unfinished">폴더로 돌아가기</translation>
+        <translation>폴더로 돌아가기</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="71"/>
         <source>Remove from favorites</source>
-        <translation type="unfinished">즐겨찾기에서 제거</translation>
+        <translation>즐겨찾기에서 제거</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="77"/>
         <source>Create new folder</source>
-        <translation type="unfinished">새 폴더 만들기</translation>
+        <translation>새 폴더 만들기</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBFeaturesActionBar.cpp" line="74"/>
         <source>Rescan file system</source>
-        <translation type="unfinished">파일 시스템 다시 스캔</translation>
+        <translation>파일 시스템 다시 스캔</translation>
     </message>
 </context>
 <context>
@@ -2468,52 +2478,52 @@ Providing a new name will create a new document.</source>
         <location filename="../../src/board/UBFeaturesController.cpp" line="949"/>
         <location filename="../../src/board/UBFeaturesController.cpp" line="1075"/>
         <source>ImportedImage</source>
-        <translation type="unfinished">가져온 이미지</translation>
+        <translation>가져온 이미지</translation>
     </message>
     <message>
         <location filename="../../src/board/UBFeaturesController.cpp" line="376"/>
         <source>Audios</source>
-        <translation type="unfinished">오디오</translation>
+        <translation>오디오</translation>
     </message>
     <message>
         <location filename="../../src/board/UBFeaturesController.cpp" line="377"/>
         <source>Movies</source>
-        <translation type="unfinished">동영상</translation>
+        <translation>동영상</translation>
     </message>
     <message>
         <location filename="../../src/board/UBFeaturesController.cpp" line="378"/>
         <source>Pictures</source>
-        <translation type="unfinished">사진</translation>
+        <translation>사진</translation>
     </message>
     <message>
         <location filename="../../src/board/UBFeaturesController.cpp" line="379"/>
         <source>Interactivities</source>
-        <translation type="unfinished">대화형 작업</translation>
+        <translation>대화형 작업</translation>
     </message>
     <message>
         <location filename="../../src/board/UBFeaturesController.cpp" line="380"/>
         <source>Applications</source>
-        <translation type="unfinished">응용 프로그램</translation>
+        <translation>응용 프로그램</translation>
     </message>
     <message>
         <location filename="../../src/board/UBFeaturesController.cpp" line="381"/>
         <source>Shapes</source>
-        <translation type="unfinished">도형</translation>
+        <translation>도형</translation>
     </message>
     <message>
         <location filename="../../src/board/UBFeaturesController.cpp" line="382"/>
         <source>Favorites</source>
-        <translation type="unfinished">즐겨찾기</translation>
+        <translation>즐겨찾기</translation>
     </message>
     <message>
         <location filename="../../src/board/UBFeaturesController.cpp" line="383"/>
         <source>Web search</source>
-        <translation type="unfinished">웹 검색</translation>
+        <translation>웹 검색</translation>
     </message>
     <message>
         <location filename="../../src/board/UBFeaturesController.cpp" line="385"/>
         <source>Trash</source>
-        <translation type="unfinished">휴지통</translation>
+        <translation>휴지통</translation>
     </message>
     <message>
         <location filename="../../src/board/UBFeaturesController.cpp" line="781"/>
@@ -2521,7 +2531,7 @@ Providing a new name will create a new document.</source>
         <location filename="../../src/board/UBFeaturesController.cpp" line="781"/>
         <location filename="../../src/board/UBFeaturesController.cpp" line="787"/>
         <source>Web</source>
-        <translation type="unfinished">웹</translation>
+        <translation>웹</translation>
     </message>
 </context>
 <context>
@@ -2529,17 +2539,17 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/gui/UBFeaturesWidget.cpp" line="653"/>
         <source>Accept</source>
-        <translation type="unfinished">적용</translation>
+        <translation>적용</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBFeaturesWidget.cpp" line="654"/>
         <source>Cancel</source>
-        <translation type="unfinished">취소</translation>
+        <translation>취소</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBFeaturesWidget.cpp" line="655"/>
         <source>Enter a new folder name</source>
-        <translation type="unfinished">새 폴더 이름 입력</translation>
+        <translation>새 폴더 이름 입력</translation>
     </message>
 </context>
 <context>
@@ -2547,7 +2557,7 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/gui/UBFeaturesWidget.cpp" line="762"/>
         <source>Loading </source>
-        <translation type="unfinished">불러오는 중</translation>
+        <translation>불러오는 중</translation>
     </message>
 </context>
 <context>
@@ -2555,7 +2565,7 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/gui/UBFloatingPalette.cpp" line="350"/>
         <source>Close</source>
-        <translation type="unfinished">닫기</translation>
+        <translation>닫기</translation>
     </message>
 </context>
 <context>
@@ -2563,17 +2573,17 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/domain/UBGraphicsGroupContainerItemDelegate.cpp" line="57"/>
         <source>Locked</source>
-        <translation type="unfinished">잠김</translation>
+        <translation>잠김</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsGroupContainerItemDelegate.cpp" line="64"/>
         <source>Visible on Extended Screen</source>
-        <translation type="unfinished">확장 화면에 보이기</translation>
+        <translation>확장 화면에 보이기</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsGroupContainerItemDelegate.cpp" line="72"/>
         <source>Hide on Extended Screen when selected</source>
-        <translation type="unfinished"></translation>
+        <translation>선택하면 확장 화면에서 숨기기</translation>
     </message>
 </context>
 <context>
@@ -2591,32 +2601,32 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="805"/>
         <source>Set as background</source>
-        <translation type="unfinished">배경으로 지정</translation>
+        <translation>배경으로 지정</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="815"/>
         <source>Web Inspector</source>
-        <translation type="unfinished"></translation>
+        <translation>웹 검사기</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="797"/>
         <source>Hide on Extended Screen when selected</source>
-        <translation type="unfinished"></translation>
+        <translation>선택하면 확장 화면에서 숨기기</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="204"/>
         <source>Duplicate</source>
-        <translation type="unfinished">복제</translation>
+        <translation>복제</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="218"/>
         <source>Layer up</source>
-        <translation type="unfinished"></translation>
+        <translation>한 층 위로</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsItemDelegate.cpp" line="227"/>
         <source>Layer down</source>
-        <translation type="unfinished"></translation>
+        <translation>한 층 아래로</translation>
     </message>
 </context>
 <context>
@@ -2624,23 +2634,23 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="484"/>
         <source>Media resource couldn&apos;t be resolved</source>
-        <translation type="unfinished"></translation>
+        <translation>미디어 리소스를 찾을 수 없습니다</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="487"/>
         <source>Unsupported media format</source>
-        <translation type="unfinished"></translation>
+        <translation>지원하지 않는 미디어 형식</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="491"/>
         <source>Media playback service not found</source>
-        <translation type="unfinished"></translation>
+        <translation>미디어 재생 서비스를 찾을 수 없습니다</translation>
     </message>
     <message>
         <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="494"/>
         <location filename="../../src/domain/UBGraphicsMediaItem.cpp" line="497"/>
         <source>Media error: </source>
-        <translation type="unfinished"></translation>
+        <translation>미디어 오류: </translation>
     </message>
 </context>
 <context>
@@ -2648,7 +2658,7 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/tools/UBGraphicsProtractor.cpp" line="535"/>
         <source>use arrow keys for precise moves</source>
-        <translation type="unfinished"></translation>
+        <translation>방향키로 세밀하게 이동</translation>
     </message>
 </context>
 <context>
@@ -2657,7 +2667,7 @@ Providing a new name will create a new document.</source>
         <location filename="../../src/tools/UBGraphicsRuler.cpp" line="166"/>
         <location filename="../../src/tools/UBGraphicsRuler.cpp" line="170"/>
         <source>use arrow keys for precise moves</source>
-        <translation type="unfinished"></translation>
+        <translation>방향키로 세밀하게 이동</translation>
     </message>
 </context>
 <context>
@@ -2678,7 +2688,7 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/domain/UBGraphicsTextItemDelegate.cpp" line="472"/>
         <source>Editable</source>
-        <translation type="unfinished">편집 가능</translation>
+        <translation>편집 가능</translation>
     </message>
 </context>
 <context>
@@ -2687,7 +2697,7 @@ Providing a new name will create a new document.</source>
         <location filename="../../src/tools/UBGraphicsTriangle.cpp" line="447"/>
         <location filename="../../src/tools/UBGraphicsTriangle.cpp" line="451"/>
         <source>use arrow keys for precise moves</source>
-        <translation type="unfinished"></translation>
+        <translation>방향키로 세밀하게 이동</translation>
     </message>
 </context>
 <context>
@@ -2702,7 +2712,7 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/domain/UBGraphicsWidgetItem.cpp" line="792"/>
         <source>Loading ...</source>
-        <translation type="unfinished">불러오는 중 ...</translation>
+        <translation>불러오는 중 ...</translation>
     </message>
 </context>
 <context>
@@ -2765,7 +2775,7 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/adaptors/UBImportDocument.cpp" line="73"/>
         <source>OpenBoard (*.ubz)</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard (*.ubz)</translation>
     </message>
 </context>
 <context>
@@ -2773,7 +2783,7 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/adaptors/UBImportDocumentSetAdaptor.cpp" line="71"/>
         <source>Openboard (set of documents) (*.ubx)</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard(문서 묶음) (*.ubx)</translation>
     </message>
 </context>
 <context>
@@ -2799,7 +2809,7 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/adaptors/UBImportPDF.cpp" line="81"/>
         <source>Importing %1 PDF pages. Please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>PDF 페이지 %1개를 가져오는 중입니다. 잠시 기다려 주세요...</translation>
     </message>
     <message>
         <source>Importing page %1 of %2</source>
@@ -2833,7 +2843,7 @@ Providing a new name will create a new document.</source>
         <location filename="../../src/gui/UBKeyboardPalette_linux.cpp" line="68"/>
         <location filename="../../src/gui/UBKeyboardPalette_win.cpp" line="87"/>
         <source>Enter</source>
-        <translation type="unfinished">입력</translation>
+        <translation>입력</translation>
     </message>
 </context>
 <context>
@@ -2859,7 +2869,7 @@ Providing a new name will create a new document.</source>
     <message>
         <location filename="../../src/gui/UBMessagesDialog.cpp" line="60"/>
         <source>Close</source>
-        <translation type="unfinished">닫기</translation>
+        <translation>닫기</translation>
     </message>
 </context>
 <context>
@@ -2914,12 +2924,12 @@ Do you want to ignore these errors for this host?</source>
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="264"/>
         <source>Retrieved - %1</source>
-        <translation type="unfinished"></translation>
+        <translation>복구됨 - %1</translation>
     </message>
     <message>
         <location filename="../../src/document/UBDocument.cpp" line="574"/>
         <source>Broken - %1</source>
-        <translation type="unfinished"></translation>
+        <translation>손상됨 - %1</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="740"/>
@@ -2934,12 +2944,12 @@ Do you want to ignore these errors for this host?</source>
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="1123"/>
         <source>OpenBoard has lost access to the document repository &apos;%1&apos;. Unfortunately the application must shut down to avoid data corruption. Latest changes may be lost as well.</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard가 문서 저장소 &apos;%1&apos;에 접근할 수 없게 되었습니다. 데이터 손상을 막기 위해 프로그램을 종료해야 합니다. 최근 변경 사항이 저장되지 않았을 수 있습니다.</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPersistenceManager.cpp" line="219"/>
         <source>Retrieving all your documents (found : %1)</source>
-        <translation type="unfinished"></translation>
+        <translation>모든 문서를 불러오는 중(찾은 문서: %1)</translation>
     </message>
 </context>
 <context>
@@ -2948,31 +2958,31 @@ Do you want to ignore these errors for this host?</source>
         <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="476"/>
         <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="446"/>
         <source>English</source>
-        <translation type="unfinished">영어</translation>
+        <translation>영어</translation>
     </message>
     <message>
         <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="477"/>
         <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="447"/>
         <source>Russian</source>
-        <translation type="unfinished">러시아어</translation>
+        <translation>러시아어</translation>
     </message>
     <message>
         <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="478"/>
         <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="450"/>
         <source>German</source>
-        <translation type="unfinished">독일어</translation>
+        <translation>독일어</translation>
     </message>
     <message>
         <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="479"/>
         <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="448"/>
         <source>French</source>
-        <translation type="unfinished">프랑스어</translation>
+        <translation>프랑스어</translation>
     </message>
     <message>
         <location filename="../../src/frameworks/UBPlatformUtils_linux.cpp" line="480"/>
         <location filename="../../src/frameworks/UBPlatformUtils_win.cpp" line="449"/>
         <source>Swiss French</source>
-        <translation type="unfinished">스위스 프랑스어</translation>
+        <translation>스위스 프랑스어</translation>
     </message>
 </context>
 <context>
@@ -2995,7 +3005,7 @@ Do you want to ignore these errors for this host?</source>
     <message>
         <location filename="../../src/podcast/UBPodcastController.cpp" line="751"/>
         <source>on your desktop ...</source>
-        <translation type="unfinished">바탕 화면에 ...</translation>
+        <translation>바탕 화면에 ...</translation>
     </message>
     <message>
         <location filename="../../src/podcast/UBPodcastController.cpp" line="755"/>
@@ -3050,7 +3060,7 @@ Do you want to ignore these errors for this host?</source>
     <message>
         <location filename="../../src/podcast/UBPodcastController.cpp" line="378"/>
         <source>OpenBoard Cast</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard 캐스트</translation>
     </message>
 </context>
 <context>
@@ -3058,17 +3068,17 @@ Do you want to ignore these errors for this host?</source>
     <message>
         <location filename="../../src/core/UBPreferencesController.cpp" line="139"/>
         <source>Mouse button already in use</source>
-        <translation type="unfinished"></translation>
+        <translation>이미 사용 중인 마우스 버튼입니다</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPreferencesController.cpp" line="164"/>
         <source>Stylus button already in use</source>
-        <translation type="unfinished"></translation>
+        <translation>이미 사용 중인 스타일러스 버튼입니다</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPreferencesController.cpp" line="286"/>
         <source>version: </source>
-        <translation type="unfinished">버전: </translation>
+        <translation>버전: </translation>
     </message>
     <message>
         <location filename="../../src/core/UBPreferencesController.cpp" line="404"/>
@@ -3078,12 +3088,12 @@ Do you want to ignore these errors for this host?</source>
     <message>
         <location filename="../../src/core/UBPreferencesController.cpp" line="443"/>
         <source>Key sequence already in use</source>
-        <translation type="unfinished"></translation>
+        <translation>이미 사용 중인 키 조합입니다</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPreferencesController.cpp" line="179"/>
         <source>Use all available displays</source>
-        <translation type="unfinished"></translation>
+        <translation>사용 가능한 모든 디스플레이 사용</translation>
     </message>
 </context>
 <context>
@@ -3091,12 +3101,12 @@ Do you want to ignore these errors for this host?</source>
     <message>
         <location filename="../../src/gui/UBPreferredBackgroundWidget.cpp" line="142"/>
         <source>Delete background</source>
-        <translation type="unfinished"></translation>
+        <translation>배경 삭제</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBPreferredBackgroundWidget.cpp" line="143"/>
         <source>Do you want to delete the background</source>
-        <translation type="unfinished"></translation>
+        <translation>이 배경을 삭제하시겠습니까?</translation>
     </message>
 </context>
 <context>
@@ -3104,12 +3114,12 @@ Do you want to ignore these errors for this host?</source>
     <message>
         <location filename="../../src/core/UBPreferencesController.cpp" line="1051"/>
         <source>No displays detected</source>
-        <translation type="unfinished"></translation>
+        <translation>감지된 디스플레이가 없습니다</translation>
     </message>
     <message>
         <location filename="../../src/core/UBPreferencesController.cpp" line="1066"/>
         <source>Invalid display layout</source>
-        <translation type="unfinished"></translation>
+        <translation>디스플레이 배치가 올바르지 않습니다</translation>
     </message>
 </context>
 <context>
@@ -3126,170 +3136,170 @@ Do you want to ignore these errors for this host?</source>
         <location filename="../../src/core/UBShortcutManager.cpp" line="61"/>
         <location filename="../../src/core/UBShortcutManager.cpp" line="135"/>
         <source>Common</source>
-        <translation type="unfinished"></translation>
+        <translation>공통</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="156"/>
         <source>Board</source>
-        <translation type="unfinished">보드</translation>
+        <translation>보드</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="171"/>
         <location filename="../../src/core/UBShortcutManager.cpp" line="190"/>
         <location filename="../../src/core/UBShortcutManager.cpp" line="193"/>
         <source>Stylus Palette</source>
-        <translation type="unfinished">스타일러스 팔레트</translation>
+        <translation>스타일러스 팔레트</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="195"/>
         <source>Lines and colours</source>
-        <translation type="unfinished"></translation>
+        <translation>선과 색</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="214"/>
         <source>Background</source>
-        <translation type="unfinished"></translation>
+        <translation>배경</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="220"/>
         <source>Podcast</source>
-        <translation type="unfinished">팟캐스트</translation>
+        <translation>팟캐스트</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="243"/>
         <source>First scene</source>
-        <translation type="unfinished"></translation>
+        <translation>첫 장면</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="244"/>
         <source>Show first scene</source>
-        <translation type="unfinished"></translation>
+        <translation>첫 장면 보기</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="250"/>
         <source>Last scene</source>
-        <translation type="unfinished"></translation>
+        <translation>마지막 장면</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="251"/>
         <source>Show last scene</source>
-        <translation type="unfinished"></translation>
+        <translation>마지막 장면 보기</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="278"/>
         <source>Zoom reset</source>
-        <translation type="unfinished"></translation>
+        <translation>확대/축소 초기화</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="279"/>
         <source>Reset zoom factor</source>
-        <translation type="unfinished"></translation>
+        <translation>확대/축소 비율 초기화</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="285"/>
         <source>Scroll left</source>
-        <translation type="unfinished"></translation>
+        <translation>왼쪽으로 스크롤</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="286"/>
         <source>Scroll page left</source>
-        <translation type="unfinished"></translation>
+        <translation>한 페이지 왼쪽으로 스크롤</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="292"/>
         <source>Scroll right</source>
-        <translation type="unfinished"></translation>
+        <translation>오른쪽으로 스크롤</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="293"/>
         <source>Scroll page right</source>
-        <translation type="unfinished"></translation>
+        <translation>한 페이지 오른쪽으로 스크롤</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="299"/>
         <source>Scroll up</source>
-        <translation type="unfinished"></translation>
+        <translation>위로 스크롤</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="300"/>
         <source>Scroll page up</source>
-        <translation type="unfinished"></translation>
+        <translation>한 페이지 위로 스크롤</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="306"/>
         <source>Scroll down</source>
-        <translation type="unfinished"></translation>
+        <translation>아래로 스크롤</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="307"/>
         <source>Scroll page down</source>
-        <translation type="unfinished"></translation>
+        <translation>한 페이지 아래로 스크롤</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="312"/>
         <source>Built-in (not editable)</source>
-        <translation type="unfinished"></translation>
+        <translation>기본 제공(편집 불가)</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="485"/>
         <source>Command</source>
-        <translation type="unfinished"></translation>
+        <translation>명령</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="488"/>
         <source>Description</source>
-        <translation type="unfinished">설명</translation>
+        <translation>설명</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="491"/>
         <source>Key Sequence</source>
-        <translation type="unfinished"></translation>
+        <translation>키 조합</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="494"/>
         <source>Mouse Button</source>
-        <translation type="unfinished"></translation>
+        <translation>마우스 버튼</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="497"/>
         <source>Tablet Button</source>
-        <translation type="unfinished"></translation>
+        <translation>태블릿 버튼</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="650"/>
         <source>Left</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished">왼쪽</translation>
+        <translation>왼쪽</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="651"/>
         <source>Right</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished">오른쪽</translation>
+        <translation>오른쪽</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="652"/>
         <source>Middle</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished"></translation>
+        <translation>가운데</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="653"/>
         <source>Back</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished">뒤로</translation>
+        <translation>뒤로</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="654"/>
         <source>Forward</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished">앞으로</translation>
+        <translation>앞으로</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="655"/>
         <source>Task</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished"></translation>
+        <translation>작업</translation>
     </message>
     <message>
         <location filename="../../src/core/UBShortcutManager.cpp" line="656"/>
@@ -3315,7 +3325,7 @@ Do you want to ignore these errors for this host?</source>
         <location filename="../../src/core/UBShortcutManager.cpp" line="676"/>
         <source>Extra</source>
         <comment>MouseButton</comment>
-        <translation type="unfinished"></translation>
+        <translation>추가</translation>
     </message>
 </context>
 <context>
@@ -3323,7 +3333,7 @@ Do you want to ignore these errors for this host?</source>
     <message>
         <location filename="../../src/gui/UBStartupHintsPalette.cpp" line="69"/>
         <source>Visible next time</source>
-        <translation type="unfinished"></translation>
+        <translation>다음에도 보기</translation>
     </message>
 </context>
 <context>
@@ -3342,7 +3352,7 @@ Do you want to ignore these errors for this host?</source>
     <message>
         <location filename="../../src/gui/UBThumbnailTextItem.cpp" line="74"/>
         <source>Page %0</source>
-        <translation type="unfinished">%0 페이지</translation>
+        <translation>%0 페이지</translation>
     </message>
 </context>
 <context>
@@ -3385,7 +3395,7 @@ Do you want to ignore these errors for this host?</source>
     <message>
         <location filename="../../src/tools/UBToolsManager.cpp" line="73"/>
         <source>Axes</source>
-        <translation type="unfinished"></translation>
+        <translation>좌표축</translation>
     </message>
 </context>
 <context>
@@ -3403,7 +3413,7 @@ Do you want to ignore these errors for this host?</source>
     <message>
         <location filename="../../src/gui/UBUpdateDlg.cpp" line="76"/>
         <source>Backup path: </source>
-        <translation type="unfinished">백업 경로: </translation>
+        <translation>백업 경로: </translation>
     </message>
     <message>
         <location filename="../../src/gui/UBUpdateDlg.cpp" line="82"/>
@@ -3450,7 +3460,7 @@ Please reboot the application to access the updated documents.</source>
     <message>
         <location filename="../../src/gui/UBUpdateDlg.cpp" line="95"/>
         <source>Remind me later</source>
-        <translation type="unfinished">나중에 알림</translation>
+        <translation>나중에 알림</translation>
     </message>
 </context>
 <context>
@@ -3458,7 +3468,7 @@ Please reboot the application to access the updated documents.</source>
     <message>
         <location filename="../../src/domain/UBWebEngineView.cpp" line="109"/>
         <source>Open Web Inspector</source>
-        <translation type="unfinished"></translation>
+        <translation>웹 검사기 열기</translation>
     </message>
 </context>
 <context>
@@ -3562,7 +3572,7 @@ Please reboot the application to access the updated documents.</source>
     <message>
         <location filename="../../src/domain/UBGraphicsScene.cpp" line="204"/>
         <source>Bottom layer limit reached</source>
-        <translation type="unfinished"></translation>
+        <translation>맨 아래 층입니다</translation>
     </message>
 </context>
 <context>
@@ -3607,71 +3617,71 @@ Please reboot the application to access the updated documents.</source>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="140"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="144"/>
         <source>Certificate Error</source>
-        <translation type="unfinished"></translation>
+        <translation>인증서 오류</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="163"/>
         <source>Enter username and password for &quot;%1&quot; at %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%2의 &quot;%1&quot;에 대한 사용자 이름과 비밀번호를 입력하세요</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="194"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="205"/>
         <source>Allow %1 to access your location information?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1에서 위치 정보에 접근하도록 허용할까요?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="182"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="207"/>
         <source>Allow %1 to access your microphone?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1에서 마이크에 접근하도록 허용할까요?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="184"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="209"/>
         <source>Allow %1 to access your webcam?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1에서 웹캠에 접근하도록 허용할까요?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="186"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="211"/>
         <source>Allow %1 to access your microphone and webcam?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1에서 마이크와 웹캠에 접근하도록 허용할까요?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="192"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="213"/>
         <source>Allow %1 to lock your mouse cursor?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1에서 마우스 커서를 잠그도록 허용할까요?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="188"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="215"/>
         <source>Allow %1 to capture video of your desktop?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1에서 바탕 화면 영상을 캡처하도록 허용할까요?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="190"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="217"/>
         <source>Allow %1 to capture audio and video of your desktop?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1에서 바탕 화면 소리와 영상을 캡처하도록 허용할까요?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="230"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="246"/>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="294"/>
         <source>Permission Request</source>
-        <translation type="unfinished"></translation>
+        <translation>권한 요청</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="275"/>
         <source>Connect to proxy &quot;%1&quot; using:</source>
-        <translation type="unfinished"></translation>
+        <translation>다음 정보로 프록시 &quot;%1&quot;에 연결:</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webpage.cpp" line="295"/>
         <source>Allow %1 to open all %2 links?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1에서 모든 %2 링크를 열도록 허용할까요?</translation>
     </message>
 </context>
 <context>
@@ -3679,43 +3689,44 @@ Please reboot the application to access the updated documents.</source>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="107"/>
         <source>Render process normal exit</source>
-        <translation type="unfinished"></translation>
+        <translation>렌더 프로세스가 정상 종료됨</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="110"/>
         <source>Render process abnormal exit</source>
-        <translation type="unfinished"></translation>
+        <translation>렌더 프로세스가 비정상 종료됨</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="113"/>
         <source>Render process crashed</source>
-        <translation type="unfinished"></translation>
+        <translation>렌더 프로세스가 충돌함</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="116"/>
         <source>Render process killed</source>
-        <translation type="unfinished"></translation>
+        <translation>렌더 프로세스가 강제 종료됨</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="120"/>
         <source>Render process exited with code: %1
 Do you want to reload the page ?</source>
-        <translation type="unfinished"></translation>
+        <translation>렌더 프로세스가 코드 %1로 종료되었습니다.
+페이지를 다시 불러오시겠습니까?</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="241"/>
         <source>Open Web Inspector in new window</source>
-        <translation type="unfinished"></translation>
+        <translation>새 창에서 웹 검사기 열기</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="247"/>
         <source>Inspect element</source>
-        <translation type="unfinished"></translation>
+        <translation>요소 검사</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/webview.cpp" line="295"/>
         <source>Add to board</source>
-        <translation type="unfinished"></translation>
+        <translation>보드에 추가</translation>
     </message>
 </context>
 <context>
@@ -3723,12 +3734,12 @@ Do you want to reload the page ?</source>
     <message>
         <location filename="../../src/pdf/XPDFRenderer.cpp" line="313"/>
         <source>Processing...</source>
-        <translation type="unfinished"></translation>
+        <translation>처리 중...</translation>
     </message>
     <message>
         <location filename="../../src/pdf/XPDFRenderer.cpp" line="81"/>
         <source>an error occured while trying to open the PDF file</source>
-        <translation type="unfinished"></translation>
+        <translation>PDF 파일을 여는 도중 오류가 발생했습니다</translation>
     </message>
 </context>
 <context>
@@ -3784,12 +3795,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/youTubePublishingDialog.ui" line="72"/>
         <source>OpenBoard</source>
-        <translation type="unfinished">OpenBoard</translation>
+        <translation>OpenBoard</translation>
     </message>
     <message>
         <location filename="../forms/youTubePublishingDialog.ui" line="156"/>
         <source>Restore credentials on reboot</source>
-        <translation type="unfinished"></translation>
+        <translation>다시 시작할 때 로그인 정보 복원</translation>
     </message>
 </context>
 <context>
@@ -3834,12 +3845,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/brushProperties.ui" line="297"/>
         <source>Show preview circle from</source>
-        <translation type="unfinished"></translation>
+        <translation>미리보기 원 표시 시작 크기</translation>
     </message>
     <message>
         <location filename="../forms/brushProperties.ui" line="307"/>
         <source>px</source>
-        <translation type="unfinished"></translation>
+        <translation>px</translation>
     </message>
 </context>
 <context>
@@ -3875,32 +3886,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/documents.ui" line="26"/>
         <source>OpenBoard Documents</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenBoard 문서</translation>
     </message>
     <message>
         <location filename="../forms/documents.ui" line="90"/>
         <source>Creation date</source>
-        <translation type="unfinished"></translation>
+        <translation>만든 날짜</translation>
     </message>
     <message>
         <location filename="../forms/documents.ui" line="95"/>
         <source>Update date</source>
-        <translation type="unfinished"></translation>
+        <translation>수정한 날짜</translation>
     </message>
     <message>
         <location filename="../forms/documents.ui" line="100"/>
         <source>Alphabetical order</source>
-        <translation type="unfinished"></translation>
+        <translation>가나다순</translation>
     </message>
     <message>
         <location filename="../forms/documents.ui" line="114"/>
         <source>Sort Order</source>
-        <translation type="unfinished"></translation>
+        <translation>정렬 순서</translation>
     </message>
     <message>
         <location filename="../forms/documents.ui" line="135"/>
         <source>filter the documents</source>
-        <translation type="unfinished"></translation>
+        <translation>문서 거르기</translation>
     </message>
 </context>
 <context>
@@ -3988,22 +3999,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/preferences.ui" line="532"/>
         <source>Theme:</source>
-        <translation type="unfinished"></translation>
+        <translation>테마:</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="540"/>
         <source>Auto</source>
-        <translation type="unfinished"></translation>
+        <translation>자동</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="545"/>
         <source>Light</source>
-        <translation type="unfinished">밝은 색</translation>
+        <translation>밝은 색</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="550"/>
         <source>Dark</source>
-        <translation type="unfinished">어두운 색</translation>
+        <translation>어두운 색</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="950"/>
@@ -4018,52 +4029,52 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/preferences.ui" line="1109"/>
         <source>Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>단축키</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="1115"/>
         <source>Filter</source>
-        <translation type="unfinished"></translation>
+        <translation>필터</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="1186"/>
         <source>Active keyboard shortcuts without pressing Ctrl key</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl 키를 누르지 않아도 키보드 단축키 사용</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="1198"/>
         <source>Shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>단축키</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="1209"/>
         <source>Key Sequence</source>
-        <translation type="unfinished"></translation>
+        <translation>키 조합</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="1226"/>
         <source>Mouse Button</source>
-        <translation type="unfinished"></translation>
+        <translation>마우스 버튼</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="1240"/>
         <source>Stylus Button</source>
-        <translation type="unfinished"></translation>
+        <translation>스타일러스 버튼</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="1281"/>
         <source>Reset</source>
-        <translation type="unfinished"></translation>
+        <translation>초기화</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="1288"/>
         <source>Abort</source>
-        <translation type="unfinished"></translation>
+        <translation>중단</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="1298"/>
         <source>Record</source>
-        <translation type="unfinished">레코딩</translation>
+        <translation>녹화</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="3426"/>
@@ -4093,12 +4104,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/preferences.ui" line="678"/>
         <source>Show internal web page content on secondary screen or projector</source>
-        <translation type="unfinished">보조 화면 또는 프로젝터에 내부 웹 페이지 콘텐츠 표시</translation>
+        <translation>보조 화면 또는 프로젝터에 내부 웹 페이지 콘텐츠 표시</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="604"/>
         <source>Multi display</source>
-        <translation type="unfinished">다중 디스플레이</translation>
+        <translation>다중 디스플레이</translation>
     </message>
     <message>
         <source>Swap control display and view display</source>
@@ -4107,113 +4118,113 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/preferences.ui" line="498"/>
         <source>Mode</source>
-        <translation type="unfinished">모드</translation>
+        <translation>모드</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="506"/>
         <source>Mode to start in:</source>
-        <translation type="unfinished">시작할 모드:</translation>
+        <translation>시작할 모드:</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="514"/>
         <source>Board</source>
-        <translation type="unfinished">보드</translation>
+        <translation>보드</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="519"/>
         <source>Desktop</source>
-        <translation type="unfinished">바탕 화면</translation>
+        <translation>바탕 화면</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="1035"/>
         <source>Proxy User:</source>
-        <translation type="unfinished">프록시 사용자:</translation>
+        <translation>프록시 사용자:</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="1063"/>
         <source>Pass:</source>
-        <translation type="unfinished">패스:</translation>
+        <translation>비밀번호:</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="3318"/>
         <source>Credits</source>
-        <translation type="unfinished">Credits</translation>
+        <translation>만든 사람들</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="845"/>
         <source>On Dark Background</source>
-        <translation type="unfinished">어두운 배경</translation>
+        <translation>어두운 배경에서</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="797"/>
         <location filename="../forms/preferences.ui" line="894"/>
         <source>Opacity</source>
-        <translation type="unfinished">불투명도</translation>
+        <translation>불투명도</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="748"/>
         <source>On Light Background</source>
-        <translation type="unfinished">밝은 배경</translation>
+        <translation>밝은 배경에서</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="195"/>
         <source>Built-in virtual keyboard button size:</source>
-        <translation type="unfinished"></translation>
+        <translation>내장 가상 키보드 버튼 크기:</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="202"/>
         <source>Use system keyboard (recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>시스템 키보드 사용(권장)</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="707"/>
         <source>Grid</source>
-        <translation type="unfinished"></translation>
+        <translation>격자</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="249"/>
         <source>Documents Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>문서 모드</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="263"/>
         <source>Display date column on alphabetical sort</source>
-        <translation type="unfinished"></translation>
+        <translation>가나다순 정렬 때 날짜 열 표시</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="270"/>
         <source>Empty trash for documents older than</source>
-        <translation type="unfinished"></translation>
+        <translation>휴지통 문서 보관 기간:</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="280"/>
         <source>days</source>
-        <translation type="unfinished"></translation>
+        <translation>일(지나면 비움)</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="122"/>
         <source>PDF</source>
-        <translation type="unfinished"></translation>
+        <translation>PDF</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="130"/>
         <source>Export background grid</source>
-        <translation type="unfinished"></translation>
+        <translation>배경 격자 내보내기</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="137"/>
         <source>Export background color</source>
-        <translation type="unfinished"></translation>
+        <translation>배경색 내보내기</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="524"/>
         <source>Documents</source>
-        <translation type="unfinished">문서</translation>
+        <translation>문서</translation>
     </message>
     <message>
         <location filename="../forms/preferences.ui" line="685"/>
         <source>List of screens used for Control, Display and Previous pages</source>
-        <translation type="unfinished"></translation>
+        <translation>제어, 표시, 이전 페이지에 쓸 화면 목록</translation>
     </message>
 </context>
 <context>
@@ -4244,12 +4255,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../forms/trapFlash.ui" line="22"/>
         <source>Select a content to capture</source>
-        <translation type="unfinished"></translation>
+        <translation>캡처할 콘텐츠 선택</translation>
     </message>
     <message>
         <location filename="../forms/trapFlash.ui" line="14"/>
         <source>Capture Web Content</source>
-        <translation type="unfinished"></translation>
+        <translation>웹 콘텐츠 캡처</translation>
     </message>
 </context>
 </TS>
