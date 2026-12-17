@@ -87,7 +87,11 @@ void XPDFRenderer::load(const QByteArray &fileData)
 
     // poppler reads the PDF from the data kept by the renderer, which must not change while the document exists
     setFileData(fileData);
-    mDocument = new PDFDoc(new MemStream(this->fileData().constData(), 0, fileData.size(), Object(objNull)));
+#if POPPLER_VERSION_MAJOR > 26 || (POPPLER_VERSION_MAJOR == 26 && POPPLER_VERSION_MINOR >= 2)
+    mDocument = new PDFDoc(std::make_unique<MemStream>(this->fileData().constData(), 0, fileData.size(), Object()));
+#else
+    mDocument = new PDFDoc(new MemStream(this->fileData().constData(), 0, fileData.size(), Object()));
+#endif
     sInstancesCount.ref();
 
     if (isValid())
