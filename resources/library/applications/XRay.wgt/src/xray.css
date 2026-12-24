@@ -1,0 +1,22 @@
+/* X-ray widget: base picture + movable window onto the x-ray layers. */
+html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;
+  background:transparent}
+.xr{position:relative;width:100%;height:100%;overflow:hidden;user-select:none}
+.xr-svg{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.xr-bar{position:absolute;left:6px;top:6px;display:flex;align-items:center;gap:6px;
+  max-width:calc(100% - 12px);flex-wrap:wrap;z-index:3}
+.xr-btn{font:12px/1 Arial,Helvetica,sans-serif;background:rgba(30,32,40,.62);
+  color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:4px;
+  padding:4px 8px;cursor:pointer}
+.xr-btn:hover{background:rgba(30,32,40,.85)}
+.xr-chips{display:flex;gap:5px;flex-wrap:wrap}
+.xr-chip{display:flex;align-items:center;gap:4px;font:11px/1 Arial,Helvetica,sans-serif;
+  background:rgba(30,32,40,.62);color:#fff;border-radius:4px;padding:3px 5px}
+.xr-chip.aktiv{background:#1F7AC0}
+.xr-chip span{max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xr-chip button{font:11px/1 Arial,Helvetica,sans-serif;background:transparent;
+  color:#fff;border:0;cursor:pointer;padding:0 1px}
+.xr-hint{position:absolute;left:0;right:0;top:44%;text-align:center;
+  font:13px/1.3 Arial,Helvetica,sans-serif;color:#5a5a5a;pointer-events:none;
+  padding:0 8px;z-index:2}
+.xr-hint[hidden]{display:none}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:ub="http://uniboard.mnemis.com/widgets"
+        id="http://openboard.org/widget/xray"
+        version="1.0"
+        width="640"
+        height="480"
+        minimum_width="200"
+        minimum_height="150"
+        ub:resizable="true"
+        ub:transparent="true">
+  <name>X-ray</name>
+  <author email="niwi-hh@users.noreply.github.com">niwi-hh</author>
+  <description>X-ray window over a picture: drop images onto the widget, the movable window reveals the x-ray layers</description>
+  <content src="index.html"/>
+</widget>
