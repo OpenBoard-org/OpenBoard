@@ -82,7 +82,7 @@ function pzPfad(x,y,tw,th,dirn){
 }
 
 /* ------------------------------------------------------------------- state */
-var g, svg, FG='#ffffff', LC='#2f2f2f';   // cover fill / outline
+var g, svg, FG='#5a5ad8', LC='#9c9cf0';   // cover fill / outline (converter: playing colours)
 
 function masse(){
   var w=g.clientWidth, h=g.clientHeight;
@@ -139,6 +139,7 @@ function setzen(kachel, off){
 }
 
 function bauen(){
+  beschriften();
   var m=masse();
   var level=+g.dataset.level, quad=(g.dataset.shape==='quadrat');
   var s=PZS[level]||46;
@@ -150,6 +151,8 @@ function bauen(){
   var bar=g.querySelector('#pzbar');
   if(g.dataset.bar==='1'){ bar.style.display=''; bar.style.height=m.barh+'px'; }
   else { bar.style.display='none'; }
+  var gear=g.querySelector('#pzgear');
+  if(gear) gear.style.bottom=(m.barh+4)+'px';
   var tw=m.w/spalten, th=m.area/zeilen;
   var weg=(g._pzweg||'');
   svg.innerHTML='';
@@ -174,6 +177,23 @@ function bauen(){
 function neuLevel(){
   g._pzweg='';                 // tile indices of the old grid are void
   bauen(); speichern();
+}
+
+function beschriften(){
+  var lt=document.getElementById('pzlevelt');
+  if(lt) lt.textContent='Level '+g.dataset.level;
+  var st=document.getElementById('pzshapet');
+  if(st) st.textContent=t(g.dataset.shape==='quadrat' ? 'pz_squares' : 'pz_pieces');
+}
+function zuklappen(){
+  ['pzlevell','pzshapel'].forEach(function(id){
+    var el=document.getElementById(id); if(el) el.hidden=true; });
+}
+function umschalten(id){
+  ['pzlevell','pzshapel'].forEach(function(k){
+    var el=document.getElementById(k); if(!el) return;
+    el.hidden = (k===id) ? !el.hidden : true;
+  });
 }
 
 /* ---------------------------------------------------------------- actions */
@@ -218,8 +238,7 @@ function start(){
   texte();
   laden(function(){
     bauen();
-    document.getElementById('pzlevel').value=g.dataset.level;
-    document.getElementById('pzshape').value=g.dataset.shape;
+    beschriften();
   });
   svg.addEventListener('click',function(evt){
     var el=treffer(evt); if(!el) return;
@@ -232,12 +251,21 @@ function start(){
     g._pzweg=w;
     speichern();
   });
-  document.getElementById('pzlevel').addEventListener('change',function(e){
-    g.dataset.level=e.target.value; neuLevel();
+  document.getElementById('pzlevelb').addEventListener('click',function(e){
+    e.stopPropagation(); umschalten('pzlevell');
   });
-  document.getElementById('pzshape').addEventListener('change',function(e){
-    g.dataset.shape=e.target.value; bauen(); speichern();
+  document.getElementById('pzshapeb').addEventListener('click',function(e){
+    e.stopPropagation(); umschalten('pzshapel');
   });
+  document.getElementById('pzlevell').addEventListener('click',function(e){
+    var b=e.target.closest('[data-level]'); if(!b) return;
+    g.dataset.level=b.dataset.level; zuklappen(); neuLevel();
+  });
+  document.getElementById('pzshapel').addEventListener('click',function(e){
+    var b=e.target.closest('[data-shape]'); if(!b) return;
+    g.dataset.shape=b.dataset.shape; zuklappen(); bauen(); speichern();
+  });
+  document.addEventListener('click',function(){ zuklappen(); });
   document.getElementById('pzhide').addEventListener('click',function(){ cmd('hide'); });
   document.getElementById('pzall').addEventListener('click',function(){ cmd('all'); });
   document.getElementById('pzplay').addEventListener('click',function(){ cmd('play'); });

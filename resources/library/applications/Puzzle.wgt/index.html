@@ -14,15 +14,21 @@
   <div id="pzbar" class="pz-bar">
     <div class="pz-label" data-i18n="pz_label">Choose the difficulty level and the shape:</div>
     <div class="pz-row">
-      <select id="pzlevel" data-i18n-title="pz_level" title="Difficulty">
-        <option value="1">Level 1</option>
-        <option value="2" selected>Level 2</option>
-        <option value="3">Level 3</option>
-      </select>
-      <select id="pzshape" data-i18n-title="pz_shape" title="Shape">
-        <option value="puzzle" selected data-i18n="pz_pieces">Puzzle pieces</option>
-        <option value="quadrat" data-i18n="pz_squares">Squares</option>
-      </select>
+      <div class="pz-dd">
+        <button class="pz-ddb" id="pzlevelb"><span id="pzlevelt">Level 2</span> <span class="pz-car">&#9662;</span></button>
+        <div class="pz-ddl" id="pzlevell" hidden>
+          <button data-level="1">Level 1</button>
+          <button data-level="2">Level 2</button>
+          <button data-level="3">Level 3</button>
+        </div>
+      </div>
+      <div class="pz-dd">
+        <button class="pz-ddb" id="pzshapeb"><span id="pzshapet" data-i18n="pz_pieces">Puzzle pieces</span> <span class="pz-car">&#9662;</span></button>
+        <div class="pz-ddl" id="pzshapel" hidden>
+          <button data-shape="puzzle" data-i18n="pz_pieces">Puzzle pieces</button>
+          <button data-shape="quadrat" data-i18n="pz_squares">Squares</button>
+        </div>
+      </div>
       <button id="pzhide" data-i18n="pz_hide">Cover</button>
       <button id="pzall" class="acc" data-i18n="pz_all">Show all</button>
       <button id="pzplay" class="acc" data-i18n-title="pz_play" title="Reveal the picture step by step">&#9654;</button>
