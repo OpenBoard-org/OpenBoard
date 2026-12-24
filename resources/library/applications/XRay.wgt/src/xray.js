@@ -85,7 +85,8 @@ var root, svg, wiz;
 /* state.layers[i] = {src, name, ox, oy, s, r}
    ox, oy: offset of the picture centre from the widget centre (fractions)
    s: scale, r: rotation in degrees */
-var state={screen:'wizard', step:0, layers:[], active:0, shape:'circle', wx:0.5, wy:0.5};
+var state={screen:'wizard', step:0, layers:[], active:0, shape:'circle',
+           wx:0.5, wy:0.5, g:0.55};
 
 function neuBild(src, name){
   return {src:src, name:name||'', ox:0, oy:0, s:1, r:0};
@@ -114,7 +115,7 @@ function bildGruppe(l, w, h){
                    +' rotate('+r.toFixed(2)+') scale('+s.toFixed(4)+')'
                    +' translate('+(-w/2)+','+(-h/2)+')'});
   g.appendChild(svgEl('image',{href:l.src, x:0, y:0, width:w, height:h,
-                               preserveAspectRatio:'xMidYMid meet'}));
+                               preserveAspectRatio:'xMidYMid slice'}));
   return g;
 }
 
@@ -252,14 +253,24 @@ function vorschauZeichnen(idx){
 }
 
 /* ---------------------------------------------------------- device (run) */
+var STROKE_W=13, HALO=9;
 function masse(){
-  var w=root.clientWidth || 1, h=root.clientHeight || 1;
-  var s=Math.min(w,h)*0.55;
-  var rand=s/2+STROKE+DISC;
+  var w=root.clientWidth||1, h=root.clientHeight||1;
+  var klein=Math.min(w,h);
+  var s=klein*(state.g||0.55);
+  var btn=Math.max(11, s*0.085);
+  var oben=s/2+STROKE_W+HALO+btn*0.5;
+  var unten=s/2+STROKE_W+HALO+btn*1.9;
   var cx=state.wx*w, cy=state.wy*h;
-  if(cx<rand) cx=rand; if(cx>w-rand) cx=w-rand;
-  if(cy<rand) cy=rand; if(cy>h-rand) cy=h-rand;
-  return {w:w, h:h, s:s, cx:cx, cy:cy, rand:rand};
+  if(cx<oben) cx=oben; if(cx>w-oben) cx=w-oben;
+  if(cy<oben) cy=oben; if(cy>h-unten) cy=h-unten;
+  return {w:w, h:h, s:s, cx:cx, cy:cy, btn:btn, oben:oben, unten:unten,
+          r:s/2+STROKE_W/2, halo:s/2+STROKE_W+HALO};
+}
+
+function iconPfad(d, breit){
+  return svgEl('path',{d:d, fill:'none', stroke:'#fff', 'stroke-width':(breit||2.6),
+                       'stroke-linecap':'round', 'stroke-linejoin':'round'});
 }
 
 function zeichnen(){
@@ -267,70 +278,112 @@ function zeichnen(){
   svg.setAttribute('viewBox','0 0 '+m.w+' '+m.h);
   while(svg.firstChild) svg.removeChild(svg.firstChild);
 
+  /* gradient for the round blue buttons */
   var defs=svgEl('defs',{});
+  var gr=svgEl('linearGradient',{id:'xrg', x1:'0', y1:'0', x2:'0', y2:'1'});
+  gr.appendChild(svgEl('stop',{offset:'0', 'stop-color':'#3d97e2'}));
+  gr.appendChild(svgEl('stop',{offset:'1', 'stop-color':'#1b62ac'}));
+  defs.appendChild(gr);
+
   var clip=svgEl('clipPath',{id:'xrclip', clipPathUnits:'userSpaceOnUse'});
   clip.appendChild(state.shape==='circle'
     ? svgEl('circle',{cx:m.cx.toFixed(2), cy:m.cy.toFixed(2), r:(m.s/2).toFixed(2)})
     : svgEl('rect',{x:(m.cx-m.s/2).toFixed(2), y:(m.cy-m.s/2).toFixed(2),
                     width:m.s.toFixed(2), height:m.s.toFixed(2)}));
-  defs.appendChild(clip); svg.appendChild(defs);
+  defs.appendChild(clip);
+  svg.appendChild(defs);
 
   var basis=state.layers[0];
   if(basis) svg.appendChild(bildGruppe(basis, m.w, m.h));
+
+  /* light plate behind the frame (as in the original device) */
+  if(state.shape==='circle')
+    svg.appendChild(svgEl('circle',{cx:m.cx.toFixed(2), cy:m.cy.toFixed(2),
+        r:m.halo.toFixed(2), fill:'#eef0f2', 'fill-opacity':'0.92'}));
+  else
+    svg.appendChild(svgEl('rect',{x:(m.cx-m.halo).toFixed(2), y:(m.cy-m.halo).toFixed(2),
+        width:(2*m.halo).toFixed(2), height:(2*m.halo).toFixed(2),
+        rx:(STROKE_W+HALO).toFixed(1), fill:'#eef0f2', 'fill-opacity':'0.92'}));
+
+  /* window content: top layer, then the active x-ray layer (clipped) */
+  if(basis){
+    var gb=svgEl('g',{'clip-path':'url(#xrclip)'});
+    gb.appendChild(bildGruppe(basis, m.w, m.h));
+    svg.appendChild(gb);
+  }
   var schicht=state.layers[1+state.active];
   if(schicht){
-    var g=svgEl('g',{'clip-path':'url(#xrclip)'});
-    g.appendChild(bildGruppe(schicht, m.w, m.h));
+    var gc=svgEl('g',{'clip-path':'url(#xrclip)'});
+    gc.appendChild(bildGruppe(schicht, m.w, m.h));
+    svg.appendChild(gc);
+  }
+
+  /* blue frame */
+  if(state.shape==='circle')
+    svg.appendChild(svgEl('circle',{cx:m.cx.toFixed(2), cy:m.cy.toFixed(2),
+        r:m.r.toFixed(2), fill:'none', stroke:'#2C8BE0', 'stroke-width':STROKE_W}));
+  else
+    svg.appendChild(svgEl('rect',{x:(m.cx-m.r).toFixed(2), y:(m.cy-m.r).toFixed(2),
+        width:(2*m.r).toFixed(2), height:(2*m.r).toFixed(2),
+        rx:(STROKE_W*1.4).toFixed(1), fill:'none', stroke:'#2C8BE0',
+        'stroke-width':STROKE_W}));
+
+  /* tab at the bottom edge, carrying the buttons */
+  var by=m.cy+m.r;
+  svg.appendChild(svgEl('ellipse',{cx:m.cx.toFixed(2), cy:by.toFixed(2),
+      rx:(m.btn*1.45).toFixed(2), ry:(m.btn*0.95).toFixed(2), fill:'#2C8BE0'}));
+
+  /* three buttons: layer up, layer down, shape */
+  var eb=state.layers.length-1;
+  var bx=m.cx, byy=by+m.btn*0.75, ab=m.btn*2.15;
+  function knopf(x, art, icon){
+    var g=svgEl('g',{});
+    g.setAttribute('class','xr-btn'); g.setAttribute('data-xrbtn',art);
+    g.appendChild(svgEl('circle',{cx:x.toFixed(2), cy:byy.toFixed(2), r:m.btn,
+        fill:'url(#xrg)', stroke:'#15508f', 'stroke-width':1.2}));
+    if(icon==='up')
+      g.appendChild(iconPfad('M'+(x-m.btn*0.42).toFixed(2)+','+(byy+m.btn*0.14).toFixed(2)
+        +' L'+x.toFixed(2)+','+(byy-m.btn*0.28).toFixed(2)
+        +' L'+(x+m.btn*0.42).toFixed(2)+','+(byy+m.btn*0.14).toFixed(2)));
+    else if(icon==='down')
+      g.appendChild(iconPfad('M'+(x-m.btn*0.42).toFixed(2)+','+(byy-m.btn*0.14).toFixed(2)
+        +' L'+x.toFixed(2)+','+(byy+m.btn*0.28).toFixed(2)
+        +' L'+(x+m.btn*0.42).toFixed(2)+','+(byy-m.btn*0.14).toFixed(2)));
+    else if(state.shape==='circle')
+      g.appendChild(svgEl('circle',{cx:x.toFixed(2), cy:byy.toFixed(2), r:(m.btn*0.45).toFixed(2),
+        fill:'none', stroke:'#fff', 'stroke-width':2.6}));
+    else{
+      var q=m.btn*0.42;
+      g.appendChild(svgEl('rect',{x:(x-q).toFixed(2), y:(byy-q).toFixed(2),
+        width:(2*q).toFixed(2), height:(2*q).toFixed(2), fill:'none',
+        stroke:'#fff', 'stroke-width':2.6}));
+    }
     svg.appendChild(g);
   }
-
-  var r=m.s/2+STROKE/2;
-  var ring;
-  if(state.shape==='circle')
-    ring=svgEl('circle',{cx:m.cx.toFixed(2), cy:m.cy.toFixed(2), r:r.toFixed(2),
-                         fill:'none', stroke:RING, 'stroke-width':STROKE});
-  else
-    ring=svgEl('rect',{x:(m.cx-r).toFixed(2), y:(m.cy-r).toFixed(2),
-                       width:(2*r).toFixed(2), height:(2*r).toFixed(2),
-                       fill:'none', stroke:RING, 'stroke-width':STROKE});
-  svg.appendChild(ring);
-
-  /* switches on the ring (bottom arc), rigid with the device */
-  var ebenen=state.layers.length-1;
-  if(ebenen>0 && state.shape==='circle'){
-    var grp=svgEl('g',{});
-    var stepA=26, a0=90-(ebenen-1)*stepA/2;
-    for(var k=0;k<ebenen;k++){
-      var a=(a0+k*stepA)*Math.PI/180;
-      var dx=m.cx+r*Math.cos(a), dy=m.cy+r*Math.sin(a);
-      var d=svgEl('circle',{cx:dx.toFixed(2), cy:dy.toFixed(2), r:DISC,
-                            fill:(k===state.active)?RING:'#dbe7f1',
-                            stroke:'#0f3d63', 'stroke-width':1.5});
-      d.setAttribute('class','xr-disc'); d.setAttribute('data-k',k);
-      grp.appendChild(d);
-    }
-    svg.appendChild(grp);
-  } else if(ebenen>0){
-    var gr2=svgEl('g',{});
-    var x0=m.cx-(ebenen-1)*DISC*2.6/2, yb=m.cy+r-STROKE/2;
-    for(var k2=0;k2<ebenen;k2++){
-      var d2=svgEl('circle',{cx:(x0+k2*DISC*2.6).toFixed(2), cy:yb.toFixed(2), r:DISC,
-                             fill:(k2===state.active)?RING:'#dbe7f1',
-                             stroke:'#0f3d63', 'stroke-width':1.5});
-      d2.setAttribute('class','xr-disc'); d2.setAttribute('data-k',k2);
-      gr2.appendChild(d2);
-    }
-    svg.appendChild(gr2);
+  if(eb>0){
+    knopf(bx-ab, 'up', 'up');
+    knopf(bx, 'down', 'down');
   }
+  knopf(bx+ab, 'shape', 'shape');
 
-  /* gear on the ring, top right (rigid with the device) */
-  var ga=-45*Math.PI/180;
-  var gx=m.cx+r*Math.cos(ga), gy=m.cy+r*Math.sin(ga), gr=13;
+  /* resize handle, top right corner of the frame */
+  var hx=m.cx+m.r*0.72, hy=m.cy-m.r*0.72, hr=m.btn*0.95;
+  var hg=svgEl('g',{});
+  hg.setAttribute('class','xr-btn'); hg.setAttribute('data-xrbtn','size');
+  hg.appendChild(svgEl('circle',{cx:hx.toFixed(2), cy:hy.toFixed(2), r:hr,
+      fill:'#70757a', stroke:'#4d5155', 'stroke-width':1.2}));
+  hg.appendChild(iconPfad('M'+(hx-hr*0.25).toFixed(2)+','+(hy+hr*0.30).toFixed(2)
+    +' L'+(hx-hr*0.25).toFixed(2)+','+(hy-hr*0.25).toFixed(2)
+    +' L'+(hx+hr*0.30).toFixed(2)+','+(hy-hr*0.25).toFixed(2), 2.4));
+  svg.appendChild(hg);
+
+  /* gear, top left corner: back to the setup */
+  var gx=m.cx-m.r*0.72, gy=m.cy-m.r*0.72, gr2=m.btn*0.85;
   var zahn=svgEl('g',{'class':'xr-gear'});
-  zahn.appendChild(svgEl('circle',{cx:gx.toFixed(1), cy:gy.toFixed(1), r:gr,
-                                  fill:'#26384a', stroke:'#dfeaf3', 'stroke-width':1.5}));
-  var zx=svgEl('svg',{x:(gx-8).toFixed(1), y:(gy-8).toFixed(1), width:16, height:16,
-                      viewBox:'0 0 24 24'});
+  zahn.appendChild(svgEl('circle',{cx:gx.toFixed(1), cy:gy.toFixed(1), r:gr2,
+      fill:'#26384a', stroke:'#dfeaf3', 'stroke-width':1.2}));
+  var zx=svgEl('svg',{x:(gx-gr2*0.68).toFixed(1), y:(gy-gr2*0.68).toFixed(1),
+      width:(gr2*1.36).toFixed(1), height:(gr2*1.36).toFixed(1), viewBox:'0 0 24 24'});
   var zp=document.createElementNS('http://www.w3.org/2000/svg','path');
   zp.setAttribute('fill','#dfeaf3'); zp.setAttribute('fill-rule','evenodd');
   zp.setAttribute('d','M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z');
@@ -379,11 +432,21 @@ function mausRunter(ev){
     return;
   }
   if(z && z.closest){
-    var disc=z.closest('.xr-disc');
-    if(disc){
+    var knopf=z.closest('.xr-btn');
+    if(knopf){
       ev.stopPropagation();
-      state.active=+disc.getAttribute('data-k');
-      zeichnen(); speichern();
+      var art=knopf.getAttribute('data-xrbtn');
+      var eb=state.layers.length-1;
+      if(art==='up' && eb>1){ state.active=(state.active-1+eb)%eb; zeichnen(); speichern(); }
+      else if(art==='down' && eb>1){ state.active=(state.active+1)%eb; zeichnen(); speichern(); }
+      else if(art==='shape'){ state.shape=(state.shape==='circle')?'rect':'circle';
+                              zeichnen(); speichern(); }
+      else if(art==='size'){
+        var mm=masse(), r0=svg.getBoundingClientRect();
+        zug={art:'groesse', cx:mm.cx, cy:mm.cy, rect:r0, w:mm.w, h:mm.h,
+             klein:Math.min(mm.w,mm.h)};
+        ev.preventDefault();
+      }
       return;
     }
     if(z.closest('.xr-gear')){
@@ -396,8 +459,7 @@ function mausRunter(ev){
   }
   var m=masse(), r=svg.getBoundingClientRect();
   var x=ev.clientX-r.left, y=ev.clientY-r.top;
-  var s=m.s/2+STROKE;
-  if(Math.abs(x-m.cx)>s || Math.abs(y-m.cy)>s) return;
+  if(Math.abs(x-m.cx)>m.s/2+STROKE_W || Math.abs(y-m.cy)>m.s/2+STROKE_W) return;
   zug={art:'fenster', dx:x-m.cx, dy:y-m.cy, rect:r};
   ev.preventDefault();
   ev.stopPropagation();
@@ -413,11 +475,19 @@ function mausBewegt(ev){
     vorschauZeichnen((state.step===1)?0:state.step-1);
     return;
   }
+  if(zug.art==='groesse'){
+    var x=ev.clientX-zug.rect.left, y=ev.clientY-zug.rect.top;
+    var halb=Math.max(Math.abs(x-zug.cx), Math.abs(y-zug.cy));
+    var g=(2*halb)/zug.klein;
+    state.g=Math.max(0.18, Math.min(0.92, g));
+    zeichnen();
+    return;
+  }
   var m=masse();
-  var x=ev.clientX-zug.rect.left-zug.dx, y=ev.clientY-zug.rect.top-zug.dy;
-  x=Math.max(m.rand, Math.min(m.w-m.rand, x));
-  y=Math.max(m.rand, Math.min(m.h-m.rand, y));
-  state.wx=x/m.w; state.wy=y/m.h;
+  var nx=ev.clientX-zug.rect.left-zug.dx, ny=ev.clientY-zug.rect.top-zug.dy;
+  nx=Math.max(m.oben, Math.min(m.w-m.oben, nx));
+  ny=Math.max(m.oben, Math.min(m.h-m.unten, ny));
+  state.wx=nx/m.w; state.wy=ny/m.h;
   zeichnen();
 }
 
@@ -463,6 +533,7 @@ function uebernehmen(o){
   if(o.shape==='rect'||o.shape==='circle') state.shape=o.shape;
   if(typeof o.wx==='number') state.wx=o.wx;
   if(typeof o.wy==='number') state.wy=o.wy;
+  if(typeof o.g==='number') state.g=Math.max(0.18, Math.min(0.92, o.g));
   if(o.screen==='run'||o.screen==='wizard') state.screen=o.screen;
   if(typeof o.step==='number') state.step=Math.max(0, o.step);
   var n=state.layers.length-1;
