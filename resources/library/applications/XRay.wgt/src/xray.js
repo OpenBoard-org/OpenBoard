@@ -247,12 +247,11 @@ function vorschauZeichnen(idx){
     vorschau.appendChild(ti);
     return;
   }
-  /* the other layer dimmed for orientation */
-  var anderes=state.layers[idx===0 ? 1 : 0];
-  if(anderes){
-    var ga=bildGruppe(anderes, w, h);
-    ga.setAttribute('opacity','0.35');
-    vorschau.appendChild(ga);
+  /* all layers below the one being edited, for exact positioning */
+  for(var j=0;j<idx;j++){
+    var gj=bildGruppe(state.layers[j], w, h);
+    gj.setAttribute('opacity', (j===idx-1) ? '0.6' : '0.35');
+    vorschau.appendChild(gj);
   }
   vorschau.appendChild(bildGruppe(l, w, h));
 
@@ -585,7 +584,10 @@ function starten(){
   document.addEventListener('mouseup', mausLos);
   document.addEventListener('dragover', function(ev){ if(ev.preventDefault) ev.preventDefault(); });
   document.addEventListener('drop', dropVerarbeiten);
-  window.addEventListener('resize', function(){ if(state.screen==='run') zeichnen(); });
+  window.addEventListener('resize', function(){
+    if(state.screen==='run'){ zeichnen(); return; }
+    if(vorschau) vorschauZeichnen((state.step===1)?0:state.step-1);
+  });
 
   function lade(){
     try{
