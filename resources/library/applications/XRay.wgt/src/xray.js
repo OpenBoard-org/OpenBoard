@@ -349,14 +349,15 @@ function zeichnen(){
       g.appendChild(iconPfad('M'+(x-m.btn*0.42).toFixed(2)+','+(byy-m.btn*0.14).toFixed(2)
         +' L'+x.toFixed(2)+','+(byy+m.btn*0.28).toFixed(2)
         +' L'+(x+m.btn*0.42).toFixed(2)+','+(byy-m.btn*0.14).toFixed(2)));
-    else if(state.shape==='circle')
-      g.appendChild(svgEl('circle',{cx:x.toFixed(2), cy:byy.toFixed(2), r:(m.btn*0.45).toFixed(2),
-        fill:'none', stroke:'#fff', 'stroke-width':2.6}));
-    else{
-      var q=m.btn*0.42;
+    else if(state.shape==='circle'){
+      var q=m.btn*0.42;                       /* click -> rectangle */
       g.appendChild(svgEl('rect',{x:(x-q).toFixed(2), y:(byy-q).toFixed(2),
         width:(2*q).toFixed(2), height:(2*q).toFixed(2), fill:'none',
         stroke:'#fff', 'stroke-width':2.6}));
+    }
+    else{
+      g.appendChild(svgEl('circle',{cx:x.toFixed(2), cy:byy.toFixed(2), r:(m.btn*0.45).toFixed(2),
+        fill:'none', stroke:'#fff', 'stroke-width':2.6}));
     }
     svg.appendChild(g);
   }
@@ -367,7 +368,8 @@ function zeichnen(){
   knopf(bx+ab, 'shape', 'shape');
 
   /* resize handle, top right corner of the frame */
-  var hx=m.cx+m.r*0.72, hy=m.cy-m.r*0.72, hr=m.btn*0.95;
+  var hk=(state.shape==='circle')?0.72:0.94;
+  var hx=m.cx+m.r*hk, hy=m.cy-m.r*hk, hr=m.btn*0.95;
   var hg=svgEl('g',{});
   hg.setAttribute('class','xr-btn'); hg.setAttribute('data-xrbtn','size');
   hg.appendChild(svgEl('circle',{cx:hx.toFixed(2), cy:hy.toFixed(2), r:hr,
@@ -378,7 +380,7 @@ function zeichnen(){
   svg.appendChild(hg);
 
   /* gear, top left corner: back to the setup */
-  var gx=m.cx-m.r*0.72, gy=m.cy-m.r*0.72, gr2=m.btn*0.85;
+  var gx=m.cx-m.r*hk, gy=m.cy-m.r*hk, gr2=m.btn*0.85;
   var zahn=svgEl('g',{'class':'xr-gear'});
   zahn.appendChild(svgEl('circle',{cx:gx.toFixed(1), cy:gy.toFixed(1), r:gr2,
       fill:'#26384a', stroke:'#dfeaf3', 'stroke-width':1.2}));
@@ -409,20 +411,8 @@ function entfernen(i){
 }
 
 function hinzu(src, name){
-  var l=neuBild(src, name);
-  state.layers.push(l);
+  state.layers.push(neuBild(src, name));
   zeigen(); speichern();
-  var im=new Image();
-  im.onload=function(){
-    var w=root.clientWidth||640, h=root.clientHeight||480;
-    var iw=im.naturalWidth||0, ih=im.naturalHeight||0;
-    if(iw>0 && ih>0){
-      var meet=Math.min(w/iw, h/ih), cover=Math.max(w/iw, h/ih);
-      if(meet>0) l.s=Math.round((cover/meet)*1000)/1000;
-    }
-    zeigen(); speichern();
-  };
-  im.src=src;
 }
 
 /* --------------------------------------------------------------- drag */
