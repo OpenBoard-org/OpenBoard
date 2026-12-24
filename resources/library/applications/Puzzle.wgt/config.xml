@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:ub="http://uniboard.mnemis.com/widgets"
+        id="http://openboard.org/widget/puzzle"
+        version="1.0"
+        width="640"
+        height="480"
+        minimum_width="240"
+        minimum_height="120"
+        ub:resizable="true"
+        ub:transparent="true">
+  <name>Puzzle</name>
+  <author email="niwi-hh@users.noreply.github.com">niwi-hh</author>
+  <description>Tile cover over a picture: click a tile to reveal it, click again to cover it; the difficulty sets the tile size</description>
+  <content src="index.html"/>
+</widget>
