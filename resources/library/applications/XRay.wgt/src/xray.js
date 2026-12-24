@@ -13,7 +13,8 @@
 var I18N = {
   de: {xr_title0:'Röntgenbild einrichten',
        xr_txt0:'Das Röntgengerät zeigt in einem verschiebbaren Fenster, was unter der obersten Bildfläche liegt. Wähle zuerst das Bild, das man normal sieht, danach die Bilder, die im Fenster erscheinen.',
-       xr_next:'Weiter', xr_start:'Start',
+       xr_next:'Weiter', xr_back:'Zurück', xr_start:'Start',
+       xr_noimg:'Nur Bilder werden angenommen – nicht: {0}',
        xr_title1:'Oberste Ebene wählen',
        xr_txt1:'Ziehe das Bild, das man normal sieht, auf dieses Feld. Im Vorschaufenster kannst du es verschieben, skalieren und drehen.',
        xr_titleN:'Röntgen-Ebene {0}',
@@ -27,7 +28,8 @@ var I18N = {
        xr_reset:'Zurücksetzen'},
   en: {xr_title0:'Set up the x-ray picture',
        xr_txt0:'The x-ray device shows, in a movable window, what lies under the top picture. First choose the picture that is normally visible, then the pictures that appear in the window.',
-       xr_next:'Next', xr_start:'Start',
+       xr_next:'Next', xr_back:'Back', xr_start:'Start',
+       xr_noimg:'Only pictures are accepted – not: {0}',
        xr_title1:'Choose the top layer',
        xr_txt1:'Drag the picture that is normally visible onto this area. In the preview you can move, scale and rotate it.',
        xr_titleN:'X-ray layer {0}',
@@ -41,7 +43,8 @@ var I18N = {
        xr_reset:'Reset'},
   fr: {xr_title0:'Configurer l\u2019image radiographique',
        xr_txt0:'L\u2019appareil de radiographie montre, dans une fenêtre déplaçable, ce qui se trouve sous l\u2019image du dessus. Choisissez d\u2019abord l\u2019image normalement visible, puis celles qui apparaissent dans la fenêtre.',
-       xr_next:'Suivant', xr_start:'Démarrer',
+       xr_next:'Suivant', xr_back:'Retour', xr_start:'Démarrer',
+       xr_noimg:'Seules les images sont acceptées – pas : {0}',
        xr_title1:'Choisir le calque du dessus',
        xr_txt1:'Déposez ici l\u2019image normalement visible. Dans l\u2019aperçu, vous pouvez la déplacer, la redimensionner et la faire pivoter.',
        xr_titleN:'Calque de radiographie {0}',
@@ -55,7 +58,8 @@ var I18N = {
        xr_reset:'Réinitialiser'},
   es: {xr_title0:'Configurar la imagen de radiografía',
        xr_txt0:'El aparato de rayos X muestra, en una ventana desplazable, lo que hay debajo de la imagen superior. Elija primero la imagen que se ve normalmente y después las que aparecen en la ventana.',
-       xr_next:'Siguiente', xr_start:'Iniciar',
+       xr_next:'Siguiente', xr_back:'Atrás', xr_start:'Iniciar',
+       xr_noimg:'Solo se aceptan imágenes – no: {0}',
        xr_title1:'Elegir la capa superior',
        xr_txt1:'Arrastre aquí la imagen que se ve normalmente. En la vista previa puede moverla, escalarla y girarla.',
        xr_titleN:'Capa de rayos X {0}',
@@ -88,6 +92,11 @@ var root, svg, wiz;
 var state={screen:'wizard', step:0, layers:[], active:0, shape:'circle',
            wx:0.5, wy:0.5, g:0.55};
 
+function xrayListe(){
+  var a=[];
+  for(var i=1;i<state.layers.length;i++) if(state.layers[i]) a.push(i);
+  return a;
+}
 function neuBild(src, name){
   return {src:src, name:name||'', ox:0, oy:0, s:1, r:0};
 }
@@ -109,6 +118,13 @@ function el(tag, cls, txt){
   if(txt!==undefined) e.textContent=txt;
   return e;
 }
+var geladen={};
+function beiLaden(g, src, wieder){
+  var im=g.querySelector('image');
+  if(!im) return;
+  if(geladen[src]) return;
+  im.addEventListener('load', function(){ geladen[src]=1; wieder(); });
+}
 function bildGruppe(l, w, h){
   var s=(l.s===undefined?1:l.s), r=(l.r||0), ox=(l.ox||0), oy=(l.oy||0);
   var g=svgEl('g',{transform:'translate('+(w/2+ox*w).toFixed(2)+','+(h/2+oy*h).toFixed(2)+')'
@@ -121,20 +137,7 @@ function bildGruppe(l, w, h){
 
 /* ------------------------------------------------------------- wizard */
 function illustration(){
-  var s='<svg viewBox="0 0 260 96" xmlns="http://www.w3.org/2000/svg">';
-  s+='<rect x="4" y="14" width="120" height="68" rx="6" fill="#e9dfc8" stroke="#9aa7b3" stroke-width="2"/>';
-  s+='<rect x="46" y="40" width="36" height="28" fill="#5a4632"/>';
-  s+='<circle cx="64" cy="48" r="26" fill="#101418" stroke="#1F7AC0" stroke-width="5"/>';
-  s+='<ellipse cx="60" cy="48" rx="8" ry="11" fill="#d8e2ea"/>';
-  s+='<line x1="60" y1="37" x2="60" y2="59" stroke="#7a8b99" stroke-width="2"/>';
-  s+='<circle cx="48" cy="82" r="4" fill="#1F7AC0"/><circle cx="60" cy="82" r="4" fill="#aebfcd"/>';
-  s+='<path d="M136 48 h28" stroke="#9fb6c9" stroke-width="4" stroke-linecap="round"/>';
-  s+='<path d="M158 40 l10 8 -10 8" fill="none" stroke="#9fb6c9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>';
-  s+='<rect x="176" y="30" width="80" height="36" rx="5" fill="#2b4051" stroke="#6fa8d4" stroke-width="2"/>';
-  s+='<text x="216" y="47" text-anchor="middle" font-family="Arial" font-size="11" fill="#e6eef5">'+t('xr_base')+'</text>';
-  s+='<text x="216" y="60" text-anchor="middle" font-family="Arial" font-size="11" fill="#e6eef5">'+t('xr_layer')+' 1 …</text>';
-  s+='</svg>';
-  return s;
+  return '<img src="src/intro.png" alt="" draggable="false">';
 }
 
 var vorschau=null;      // preview svg element of the current step
@@ -181,7 +184,8 @@ function bauWizard(){
         if(l){ l.ox=0; l.oy=0; l.s=1; l.r=0; } });
   card.appendChild(tools);
 
-  card.appendChild(eBenenListe());
+  var lc=state.layers[idx];
+  if(lc) card.appendChild(eineKarte(idx, lc));
 
   /* footer */
   var foot2=el('div','xw-foot');
@@ -194,14 +198,19 @@ function bauWizard(){
   });
   foot2.appendChild(form);
 
-  var hatEbene=(state.layers.length>=state.step);      // layer for this step exists
+  var zurueck=el('button','xw-btn zweit',t('xr_back'));
+  zurueck.addEventListener('click',function(){
+    state.step=Math.max(1, state.step-1); bauWizard(); speichern(); });
+  foot2.appendChild(zurueck);
+
+  var hatEbene=!!state.layers[idx];                    // layer for this step exists
   var weiter=el('button','xw-btn zweit',t('xr_next'));
   weiter.disabled=!hatEbene;
   weiter.addEventListener('click',function(){ state.step++; bauWizard(); speichern(); });
   foot2.appendChild(weiter);
 
   var st=el('button','xw-btn',t('xr_start'));
-  st.disabled=(state.layers.length<2);
+  st.disabled=(xrayListe().length<1);
   st.addEventListener('click',function(){ state.screen='run'; zeigen(); speichern(); });
   foot2.appendChild(st);
   card.appendChild(foot2);
@@ -210,19 +219,15 @@ function bauWizard(){
   vorschauZeichnen(idx);
 }
 
-function eBenenListe(){
+function eineKarte(i, l){
   var liste=el('div','xw-list');
-  state.layers.forEach(function(l,i){
-    var c=el('span','xw-chip'+((i===0)?'':' aktiv'));
-    if(l.src && l.src.indexOf('data:')!==0){
-      var im=el('img'); im.src=l.src; im.alt=''; c.appendChild(im);
-    }
-    c.appendChild(el('span',null,l.name||((i===0)?t('xr_base'):(t('xr_layer')+' '+i))));
-    var x=el('button',null,'\u2715'); x.title=t('xr_remove');
-    x.addEventListener('click',function(ev){ ev.stopPropagation(); entfernen(i); });
-    c.appendChild(x);
-    liste.appendChild(c);
-  });
+  var c=el('span','xw-chip aktiv');
+  var im=el('img'); im.src=l.src; im.alt=''; c.appendChild(im);
+  c.appendChild(el('span',null,(i+1)+' \u00b7 '+(l.name||'')));
+  var x=el('button',null,'\u2715'); x.title=t('xr_remove');
+  x.addEventListener('click',function(ev){ ev.stopPropagation(); entfernen(i); });
+  c.appendChild(x);
+  liste.appendChild(c);
   return liste;
 }
 
@@ -238,22 +243,26 @@ function vorschauZeichnen(idx){
   vorschau.appendChild(svgEl('rect',{x:0, y:0, width:w, height:h,
       fill:'#22313d', stroke:'#7fb4dd', 'stroke-width':2}));
 
+  /* all layers below the one being edited, for exact positioning */
+  for(var j=0;j<idx;j++){
+    if(!state.layers[j]) continue;
+    var gj=bildGruppe(state.layers[j], w, h);
+    gj.setAttribute('opacity', (j===idx-1) ? '0.6' : '0.35');
+    vorschau.appendChild(gj);
+  }
+
   var l=state.layers[idx];
-  if(!l){
+  if(l){
+    var gv=bildGruppe(l, w, h);
+    beiLaden(gv, l.src, function(){ vorschauZeichnen(idx); });
+    vorschau.appendChild(gv);
+  } else {
     var ti=svgEl('text',{x:w/2, y:h/2, 'text-anchor':'middle',
                          'font-family':'Arial', 'font-size':Math.max(12, w/34),
                          fill:'#9fc2dc'});
     ti.textContent=t('xr_drop');
     vorschau.appendChild(ti);
-    return;
   }
-  /* all layers below the one being edited, for exact positioning */
-  for(var j=0;j<idx;j++){
-    var gj=bildGruppe(state.layers[j], w, h);
-    gj.setAttribute('opacity', (j===idx-1) ? '0.6' : '0.35');
-    vorschau.appendChild(gj);
-  }
-  vorschau.appendChild(bildGruppe(l, w, h));
 
   /* outline of the x-ray window at its current place (what you get on Start) */
   var s2=Math.min(w,h)*(state.g||0.55);
@@ -278,13 +287,15 @@ function masse(){
   var klein=Math.min(w,h);
   var s=klein*(state.g||0.55);
   var btn=Math.max(11, s*0.085);
-  var oben=s/2+STROKE_W+HALO+btn*0.5;
-  var unten=s/2+STROKE_W+HALO+btn*1.9;
+  var r=s/2+STROKE_W/2, halo=s/2+STROKE_W+HALO;
+  var keep=Math.max(btn*2.4, s*0.24);          /* part that always stays inside */
+  var xmin=keep-halo, xmax=w-keep+halo;
+  var ymin=keep-halo, ymax=h-keep+halo;
   var cx=state.wx*w, cy=state.wy*h;
-  if(cx<oben) cx=oben; if(cx>w-oben) cx=w-oben;
-  if(cy<oben) cy=oben; if(cy>h-unten) cy=h-unten;
-  return {w:w, h:h, s:s, cx:cx, cy:cy, btn:btn, oben:oben, unten:unten,
-          r:s/2+STROKE_W/2, halo:s/2+STROKE_W+HALO};
+  if(cx<xmin) cx=xmin; if(cx>xmax) cx=xmax;
+  if(cy<ymin) cy=ymin; if(cy>ymax) cy=ymax;
+  return {w:w, h:h, s:s, cx:cx, cy:cy, btn:btn,
+          xmin:xmin, xmax:xmax, ymin:ymin, ymax:ymax, r:r, halo:halo};
 }
 
 function iconPfad(d, breit){
@@ -313,7 +324,11 @@ function zeichnen(){
   svg.appendChild(defs);
 
   var basis=state.layers[0];
-  if(basis) svg.appendChild(bildGruppe(basis, m.w, m.h));
+  if(basis){
+    var gB=bildGruppe(basis, m.w, m.h);
+    beiLaden(gB, basis.src, zeichnen);
+    svg.appendChild(gB);
+  }
 
   /* light plate behind the frame (as in the original device) */
   if(state.shape==='circle')
@@ -330,10 +345,14 @@ function zeichnen(){
     gb.appendChild(bildGruppe(basis, m.w, m.h));
     svg.appendChild(gb);
   }
-  var schicht=state.layers[1+state.active];
+  var xl=xrayListe();
+  if(state.active>=xl.length) state.active=Math.max(0,xl.length-1);
+  var schicht=state.layers[xl[state.active]];
   if(schicht){
     var gc=svgEl('g',{'clip-path':'url(#xrclip)'});
-    gc.appendChild(bildGruppe(schicht, m.w, m.h));
+    var gS=bildGruppe(schicht, m.w, m.h);
+    beiLaden(gS, schicht.src, zeichnen);
+    gc.appendChild(gS);
     svg.appendChild(gc);
   }
 
@@ -353,7 +372,7 @@ function zeichnen(){
       rx:(m.btn*1.45).toFixed(2), ry:(m.btn*0.95).toFixed(2), fill:'#2C8BE0'}));
 
   /* three buttons: layer up, layer down, shape */
-  var eb=state.layers.length-1;
+  var eb=xl.length;
   var bx=m.cx, byy=by+m.btn*0.75, ab=m.btn*2.15;
   function knopf(x, art, icon){
     var g=svgEl('g',{});
@@ -423,14 +442,26 @@ function zeigen(){
 
 /* --------------------------------------------------------------- actions */
 function entfernen(i){
-  state.layers.splice(i,1);
-  var n=state.layers.length-1;
+  state.layers[i]=null;                      /* slot stays: later layers keep their place */
+  var n=xrayListe().length;
   if(state.active>=n) state.active=Math.max(0,n-1);
   zeigen(); speichern();
 }
 
-function hinzu(src, name){
-  state.layers.push(neuBild(src, name));
+function hinzu(src, name, ziel){
+  var sch=(ziel&&ziel.screen)||state.screen;
+  var stp=(ziel&&ziel.step!==undefined)?ziel.step:state.step;
+  var idx;
+  if(sch==='wizard' && stp>=1) idx=stp-1;
+  else idx=state.layers.length;
+  while(state.layers.length<idx) state.layers.push(null);
+  if(idx<state.layers.length){
+    var l=state.layers[idx];
+    if(l){ l.src=src; l.name=name||''; }     /* replaces, transform stays */
+    else state.layers[idx]=neuBild(src, name);
+  } else {
+    state.layers.push(neuBild(src, name));
+  }
   zeigen(); speichern();
 }
 
@@ -465,7 +496,7 @@ function mausRunter(ev){
     if(knopf){
       ev.stopPropagation();
       var art=knopf.getAttribute('data-xrbtn');
-      var eb=state.layers.length-1;
+      var eb=xrayListe().length;
       if(art==='up' && eb>1){ state.active=(state.active-1+eb)%eb; zeichnen(); speichern(); }
       else if(art==='down' && eb>1){ state.active=(state.active+1)%eb; zeichnen(); speichern(); }
       else if(art==='shape'){ state.shape=(state.shape==='circle')?'rect':'circle';
@@ -514,8 +545,8 @@ function mausBewegt(ev){
   }
   var m=masse();
   var nx=ev.clientX-zug.rect.left-zug.dx, ny=ev.clientY-zug.rect.top-zug.dy;
-  nx=Math.max(m.oben, Math.min(m.w-m.oben, nx));
-  ny=Math.max(m.oben, Math.min(m.h-m.unten, ny));
+  nx=Math.max(m.xmin, Math.min(m.xmax, nx));
+  ny=Math.max(m.ymin, Math.min(m.ymax, ny));
   state.wx=nx/m.w; state.wy=ny/m.h;
   zeichnen();
 }
@@ -528,23 +559,46 @@ function mausLos(){
 /* ---------------------------------------------------------------- drop */
 function dateiName(p){ return String(p||'').split('/').pop() || 'Bild'; }
 
+var meldTimer=null;
+function meldung(txt){
+  var el=document.getElementById('xrtoast');
+  if(!el){ el=document.createElement('div'); el.id='xrtoast';
+           el.className='xr-toast'; root.appendChild(el); }
+  el.textContent=txt; el.hidden=false;
+  clearTimeout(meldTimer);
+  meldTimer=setTimeout(function(){ el.hidden=true; }, 2800);
+}
+function istBild(name, typ){
+  if(typ && String(typ).indexOf('image/')===0) return true;
+  var m=/\.([a-z0-9]+)$/i.exec(String(name||''));
+  var ext=m ? m[1].toLowerCase() : '';
+  return ['png','jpg','jpeg','gif','bmp','webp','svg'].indexOf(ext)>=0;
+}
+
+var dropZiel=null;
+
 function dropVerarbeiten(ev){
   if(ev && ev.preventDefault) ev.preventDefault();
+  var ziel=dropZiel || {screen:state.screen, step:state.step};
+  dropZiel=null;
   var pfad=null;
   try{
     var d=window.sankore && window.sankore.dropData;
     if(d){ var m=/<path>([^<]+)<\/path>/.exec(d); if(m) pfad=m[1].trim(); }
   }catch(e){}
   if(pfad){
-    var rel=pfad.indexOf('objects/')===0 ? pfad : ('objects/'+dateiName(pfad));
-    hinzu(rel, dateiName(pfad));
+    var nm=dateiName(pfad);
+    if(!istBild(nm)){ meldung(tf('xr_noimg', nm)); return; }
+    var rel=pfad.indexOf('objects/')===0 ? pfad : ('objects/'+nm);
+    hinzu(rel, nm, ziel);
     return;
   }
   var dt=ev && ev.dataTransfer;
   if(dt && dt.files && dt.files.length){
     [].slice.call(dt.files).forEach(function(f){
+      if(!istBild(f.name, f.type)){ meldung(tf('xr_noimg', f.name)); return; }
       var fr=new FileReader();
-      fr.onload=function(){ hinzu(fr.result, f.name); };
+      fr.onload=function(){ hinzu(fr.result, f.name, ziel); };
       fr.readAsDataURL(f);
     });
   }
@@ -554,7 +608,8 @@ function dropVerarbeiten(ev){
 function uebernehmen(o){
   if(!o || typeof o!=='object') return;
   if(Array.isArray(o.layers))
-    state.layers=o.layers.filter(function(l){ return l && l.src; }).map(function(l){
+    state.layers=o.layers.map(function(l){
+      if(!l || !l.src) return null;
       return {src:l.src, name:l.name||'',
               ox:+l.ox||0, oy:+l.oy||0,
               s:(l.s===undefined)?1:+l.s, r:+l.r||0};
@@ -565,9 +620,9 @@ function uebernehmen(o){
   if(typeof o.g==='number') state.g=Math.max(0.18, Math.min(0.92, o.g));
   if(o.screen==='run'||o.screen==='wizard') state.screen=o.screen;
   if(typeof o.step==='number') state.step=Math.max(0, o.step);
-  var n=state.layers.length-1;
+  var n=xrayListe().length;
   state.active=(typeof o.active==='number') ? Math.max(0, Math.min(Math.max(0,n-1), o.active)) : 0;
-  if(state.screen==='run' && state.layers.length<2){ state.screen='wizard'; state.step=2; }
+  if(state.screen==='run' && (xrayListe().length<1 || !state.layers[0])){ state.screen='wizard'; state.step=2; }
 }
 
 function starten(){
@@ -582,7 +637,13 @@ function starten(){
   document.addEventListener('mousedown', mausRunter);
   document.addEventListener('mousemove', mausBewegt);
   document.addEventListener('mouseup', mausLos);
-  document.addEventListener('dragover', function(ev){ if(ev.preventDefault) ev.preventDefault(); });
+  document.addEventListener('dragover', function(ev){
+    if(ev.preventDefault) ev.preventDefault();
+    dropZiel={screen:state.screen, step:state.step};
+  });
+  document.addEventListener('dragenter', function(ev){
+    dropZiel={screen:state.screen, step:state.step};
+  });
   document.addEventListener('drop', dropVerarbeiten);
   window.addEventListener('resize', function(){
     if(state.screen==='run'){ zeichnen(); return; }
