@@ -226,18 +226,23 @@ function eBenenListe(){
   return liste;
 }
 
-/* preview of the layer edited in this step */
+/* preview of the layer edited in this step: same coordinates as the widget */
 function vorschauZeichnen(idx){
   if(!vorschau) return;
   var w=root.clientWidth||640, h=root.clientHeight||480;
-  var W=400, H=Math.round(W*h/w);
-  vorschau.setAttribute('viewBox','0 0 '+W+' '+H);
+  vorschau.setAttribute('viewBox','0 0 '+w+' '+h);
   vorschau.setAttribute('preserveAspectRatio','xMidYMid meet');
   while(vorschau.firstChild) vorschau.removeChild(vorschau.firstChild);
+
+  /* the widget area itself */
+  vorschau.appendChild(svgEl('rect',{x:0, y:0, width:w, height:h,
+      fill:'#22313d', stroke:'#7fb4dd', 'stroke-width':2}));
+
   var l=state.layers[idx];
   if(!l){
-    var ti=svgEl('text',{x:W/2, y:H/2, 'text-anchor':'middle',
-                         'font-family':'Arial', 'font-size':14, fill:'#9fc2dc'});
+    var ti=svgEl('text',{x:w/2, y:h/2, 'text-anchor':'middle',
+                         'font-family':'Arial', 'font-size':Math.max(12, w/34),
+                         fill:'#9fc2dc'});
     ti.textContent=t('xr_drop');
     vorschau.appendChild(ti);
     return;
@@ -245,11 +250,26 @@ function vorschauZeichnen(idx){
   /* the other layer dimmed for orientation */
   var anderes=state.layers[idx===0 ? 1 : 0];
   if(anderes){
-    var ga=bildGruppe(anderes, W, H);
+    var ga=bildGruppe(anderes, w, h);
     ga.setAttribute('opacity','0.35');
     vorschau.appendChild(ga);
   }
-  vorschau.appendChild(bildGruppe(l, W, H));
+  vorschau.appendChild(bildGruppe(l, w, h));
+
+  /* outline of the x-ray window at its current place (what you get on Start) */
+  var s2=Math.min(w,h)*(state.g||0.55);
+  var cx=(state.wx===undefined?0.5:state.wx)*w, cy=(state.wy===undefined?0.5:state.wy)*h;
+  if(cx<s2/2) cx=s2/2; if(cx>w-s2/2) cx=w-s2/2;
+  if(cy<s2/2) cy=s2/2; if(cy>h-s2/2) cy=h-s2/2;
+  var rahmen = (state.shape==='circle')
+    ? svgEl('circle',{cx:cx, cy:cy, r:s2/2})
+    : svgEl('rect',{x:cx-s2/2, y:cy-s2/2, width:s2, height:s2});
+  rahmen.setAttribute('fill','none');
+  rahmen.setAttribute('stroke','#2C8BE0');
+  rahmen.setAttribute('stroke-width', Math.max(2, s2*0.03));
+  rahmen.setAttribute('stroke-dasharray', (s2*0.06)+' '+(s2*0.04));
+  rahmen.setAttribute('opacity', '0.9');
+  vorschau.appendChild(rahmen);
 }
 
 /* ---------------------------------------------------------- device (run) */
@@ -416,6 +436,15 @@ function hinzu(src, name){
 }
 
 /* --------------------------------------------------------------- drag */
+function vorschauPunkt(ev){
+  var pt=vorschau.createSVGPoint();
+  pt.x=ev.clientX; pt.y=ev.clientY;
+  var m=vorschau.getScreenCTM();
+  if(!m) return {x:0,y:0};
+  var q=pt.matrixTransform(m.inverse());
+  return {x:q.x, y:q.y};
+}
+
 var zug=null;
 
 function mausRunter(ev){
@@ -425,10 +454,9 @@ function mausRunter(ev){
     var idx=(state.step===1)?0:state.step-1;
     var l=state.layers[idx];
     if(l){
-      var pr=vorschau.getBoundingClientRect();
-      var W=400, H=400*pr.height/pr.width;
-      zug={art:'bild', l:l, x0:ev.clientX, y0:ev.clientY,
-           ox0:l.ox||0, oy0:l.oy||0, W:W, H:H};
+      var p=vorschauPunkt(ev);
+      zug={art:'bild', l:l, px:p.x, py:p.y,
+           ox0:l.ox||0, oy0:l.oy||0};
       ev.preventDefault(); ev.stopPropagation();
     }
     return;
@@ -470,10 +498,10 @@ function mausRunter(ev){
 function mausBewegt(ev){
   if(!zug) return;
   if(zug.art==='bild'){
-    var pr=vorschau.getBoundingClientRect();
-    var sk=zug.W/pr.width;
-    zug.l.ox=zug.ox0+(ev.clientX-zug.x0)*sk/zug.W;
-    zug.l.oy=zug.oy0+(ev.clientY-zug.y0)*sk/zug.H;
+    var p=vorschauPunkt(ev);
+    var w=root.clientWidth||640, h=root.clientHeight||480;
+    zug.l.ox=zug.ox0+(p.x-zug.px)/w;
+    zug.l.oy=zug.oy0+(p.y-zug.py)/h;
     vorschauZeichnen((state.step===1)?0:state.step-1);
     return;
   }
