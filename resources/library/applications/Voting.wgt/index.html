@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Voting</title>
+<link rel="stylesheet" href="src/voting.css">
+</head>
+<body>
+<div class="vw" id="vw" data-vw="1" data-view="results" data-pct="0" data-ans="0"
+     data-anim="0" data-nr="numbers" data-mini="0" data-anz="3" data-lbl=""
+     data-farbe="#1e91f9;#d95913;#82226f;#d32f2f;#2f9e44;#c9a227;#4a4ad8;#8d6bd8;#00a5b5;#d94f9c">
+  <div class="vw-wrap">
+    <div class="vw-win" data-mini="0">
+      <div class="vw-tb">
+        <span class="vw-title" data-i18n="vw_title">Voting results</span>
+      </div>
+      <div class="vw-body">
+        <div class="vw-head" data-vwhdr>
+          <span data-i18n="vw_nosession">No session</span>
+        </div>
+        <div class="vw-stage" data-vwstage>
+          <div class="vw-hint" data-i18n="vw_hint">Press the Start button to begin voting</div>
+        </div>
+      </div>
+      <div class="vw-views" data-vwviews hidden>
+        <button class="vw-vbtn" data-vwview="pie">
+          <span data-i18n="vw_pie">Pie chart</span>
+          <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9h-9z" fill="#1e91f9"/><path d="M12 3v9h9A9 9 0 0 0 12 3z" fill="#82226f"/></svg>
+        </button>
+        <button class="vw-vbtn" data-vwview="bar">
+          <span data-i18n="vw_bar">Bar chart</span>
+          <svg viewBox="0 0 24 24"><rect x="4" y="11" width="4" height="9" fill="#1e91f9"/><rect x="10" y="7" width="4" height="13" fill="#d95913"/><rect x="16" y="14" width="4" height="6" fill="#82226f"/></svg>
+        </button>
+        <button class="vw-vbtn" data-vwview="table">
+          <span data-i18n="vw_table">Table</span>
+          <svg viewBox="0 0 24 24"><g fill="#cfccd8"><rect x="3" y="5" width="18" height="3"/></g><g fill="none" stroke="#cfccd8" stroke-width="1.2"><rect x="3" y="8" width="18" height="11"/><path d="M9 8v11M15 8v11M3 13h18"/></g></svg>
+        </button>
+        <button class="vw-vbtn" data-vwview="results">
+          <span data-i18n="vw_results">Results</span>
+          <svg viewBox="0 0 24 24"><g fill="#cfccd8"><rect x="3" y="5" width="18" height="3"/></g><g fill="none" stroke="#cfccd8" stroke-width="1.2"><rect x="3" y="8" width="18" height="11"/><path d="M12 8v11M3 13h18"/></g></svg>
+        </button>
+      </div>
+      <div class="vw-bar">
+        <button class="vw-start" data-vwcmd="start" data-vwgo="1" data-i18n-title="vw_start">
+          <span class="vw-ring"></span><span class="vw-glyph"></span>
+        </button>
+        <span class="vw-pills" data-vwpills></span>
+        <span class="vw-spacer"></span>
+        <button class="vw-ico-btn" data-vwcmd="reset" data-i18n-title="vw_reset">
+          <svg viewBox="0 0 24 24"><g fill="none" stroke="#cfccd8" stroke-width="1.6" stroke-linecap="round"><path d="M19 12a7 7 0 1 1-2.5-5.4"/><path d="M19 4.5V9h-4.5"/></g></svg>
+        </button>
+        <button class="vw-ico-btn" data-vwcmd="settings" data-i18n-title="vw_settings">
+          <svg viewBox="0 0 24 24"><path fill="#cfccd8" fill-rule="evenodd" d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg>
+        </button>
+        <button class="vw-ico-btn" data-vwcmd="full" data-i18n-title="vw_full">
+          <svg viewBox="0 0 24 24"><g fill="none" stroke="#cfccd8" stroke-width="1.8" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></g></svg>
+        </button>
+      </div>
+      <div class="vw-dlg" data-vwdlg hidden>
+        <div class="vw-dlgbox">
+          <div class="vw-dlgh" data-i18n="vw_qtype">Question type</div>
+          <label class="vw-dlgrow">
+            <input type="radio" name="vwnr" value="numbers" data-vwnr><b>123</b>
+            <span data-i18n="vw_from">1 to</span>
+            <input type="number" class="vw-anz" data-vwanz min="2" max="10" step="1">
+          </label>
+          <label class="vw-dlgrow">
+            <input type="radio" name="vwnr" value="letters" data-vwnr><b>ABC</b>
+            <span data-i18n="vw_froma">A to</span>
+            <input type="text" class="vw-anz" data-vwanzl maxlength="1" autocomplete="off" spellcheck="false">
+          </label>
+          <div class="vw-dlgf">
+            <button class="vw-ok" data-vwcmd="dlgok" data-i18n="vw_ok">OK</button>
+            <button data-vwcmd="dlgcancel" data-i18n="vw_cancel">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="vk" data-vk hidden>
+      <div class="vk-kopf">
+        <button class="vk-start" data-vwcmd="start" data-i18n-title="vw_start"><span class="vk-glyph"></span></button>
+        <div class="vk-zaehler"><span class="vk-haken">&#10003;</span><b data-vkzahl>0</b></div>
+        <button class="vk-btn" data-vwcmd="full" data-i18n-title="vw_full">
+          <svg viewBox="0 0 24 24"><g fill="none" stroke="#e9e7ef" stroke-width="2.4" stroke-linecap="round"><path d="M4 4h6M4 4v6M20 4h-6M20 4v6M4 20h6M4 20v-6M20 20h-6M20 20v-6"/></g></svg>
+        </button>
+      </div>
+      <div class="vk-panel"><div class="vk-pillen" data-vkpillen></div></div>
+    </div>
+  </div>
+</div>
+<script src="src/voting.js"></script>
+</body>
+</html>
