@@ -16,10 +16,13 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;
 .xw-p{margin:0;color:#e6eef5;font-size:13px}
 .xw-art{flex:0 0 auto;display:flex;justify-content:center}
 .xw-art svg{height:96px;max-width:100%}
-.xw-drop{flex:1 1 auto;min-height:60px;border:2px dashed #6fa8d4;border-radius:8px;
-  background:rgba(31,122,192,.18);display:flex;align-items:center;
-  justify-content:center;text-align:center;color:#dbeaf7;font-size:13px;
-  padding:8px;overflow:hidden}
+.xw-prev{flex:1 1 auto;min-height:60px;width:100%;box-sizing:border-box;
+  border:2px dashed #6fa8d4;border-radius:8px;background:rgba(31,122,192,.18);
+  padding:4px}
+.xw-tools{flex:0 0 auto;display:flex;gap:6px;justify-content:center}
+.xw-tbtn{font:15px/1 Arial,Helvetica,sans-serif;background:#2c4457;color:#fff;
+  border:1px solid #4d6b82;border-radius:6px;padding:6px 11px;cursor:pointer}
+.xw-tbtn:hover{background:#38566e}
 .xw-list{display:flex;flex-wrap:wrap;gap:6px}
 .xw-chip{display:flex;align-items:center;gap:5px;background:#2c4457;
   border-radius:5px;padding:3px 6px;font-size:12px}
