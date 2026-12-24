@@ -115,7 +115,7 @@ function bildGruppe(l, w, h){
                    +' rotate('+r.toFixed(2)+') scale('+s.toFixed(4)+')'
                    +' translate('+(-w/2)+','+(-h/2)+')'});
   g.appendChild(svgEl('image',{href:l.src, x:0, y:0, width:w, height:h,
-                               preserveAspectRatio:'xMidYMid slice'}));
+                               preserveAspectRatio:'xMidYMid meet'}));
   return g;
 }
 
@@ -372,9 +372,9 @@ function zeichnen(){
   hg.setAttribute('class','xr-btn'); hg.setAttribute('data-xrbtn','size');
   hg.appendChild(svgEl('circle',{cx:hx.toFixed(2), cy:hy.toFixed(2), r:hr,
       fill:'#70757a', stroke:'#4d5155', 'stroke-width':1.2}));
-  hg.appendChild(iconPfad('M'+(hx-hr*0.25).toFixed(2)+','+(hy+hr*0.30).toFixed(2)
-    +' L'+(hx-hr*0.25).toFixed(2)+','+(hy-hr*0.25).toFixed(2)
-    +' L'+(hx+hr*0.30).toFixed(2)+','+(hy-hr*0.25).toFixed(2), 2.4));
+  hg.appendChild(iconPfad('M'+(hx-hr*0.35).toFixed(2)+','+(hy-hr*0.25).toFixed(2)
+    +' L'+(hx+hr*0.25).toFixed(2)+','+(hy-hr*0.25).toFixed(2)
+    +' L'+(hx+hr*0.25).toFixed(2)+','+(hy+hr*0.35).toFixed(2), 2.4));
   svg.appendChild(hg);
 
   /* gear, top left corner: back to the setup */
@@ -409,8 +409,20 @@ function entfernen(i){
 }
 
 function hinzu(src, name){
-  state.layers.push(neuBild(src, name));
+  var l=neuBild(src, name);
+  state.layers.push(l);
   zeigen(); speichern();
+  var im=new Image();
+  im.onload=function(){
+    var w=root.clientWidth||640, h=root.clientHeight||480;
+    var iw=im.naturalWidth||0, ih=im.naturalHeight||0;
+    if(iw>0 && ih>0){
+      var meet=Math.min(w/iw, h/ih), cover=Math.max(w/iw, h/ih);
+      if(meet>0) l.s=Math.round((cover/meet)*1000)/1000;
+    }
+    zeigen(); speichern();
+  };
+  im.src=src;
 }
 
 /* --------------------------------------------------------------- drag */
