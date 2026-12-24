@@ -1,0 +1,25 @@
+/* Puzzle: tile cover over the board content.
+   The widget box is the puzzle area plus the control bar strip at the bottom;
+   the revealed tiles stay transparent so the page content below shows. */
+html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;
+  background:transparent}
+.pz{position:relative;width:100%;height:100%;overflow:hidden;user-select:none}
+.pz-svg{position:absolute;left:0;top:0;width:100%;display:block;
+  background:transparent}
+.pz-t{cursor:pointer}
+.pz-bar{position:absolute;left:0;right:0;bottom:0;box-sizing:border-box;
+  background:#1b1f27;color:#fff;font:10px/1.3 Arial,Helvetica,sans-serif;
+  display:flex;flex-direction:column;gap:3px;padding:4px 5px;overflow:hidden}
+.pz-label{white-space:nowrap;overflow:hidden}
+.pz-row{display:flex;gap:3px;align-items:center}
+.pz-row select{font-size:10px;min-width:40px;flex:0 1 auto}
+.pz-row button{font-size:10px;background:#39404f;color:#fff;
+  border:1px solid #565f74;border-radius:3px;cursor:pointer;
+  padding:1px 5px;white-space:nowrap;flex:0 0 auto}
+.pz-row button.acc{background:#4a54c9;border-color:#6a74e0}
+.pz-row button:hover{filter:brightness(1.2)}
+.pz-gear{position:absolute;right:4px;top:4px;width:22px;height:22px;
+  padding:0;border:0;border-radius:4px;background:rgba(30,32,40,.55);
+  cursor:pointer;z-index:3}
+.pz-gear:hover{background:rgba(30,32,40,.85)}
+.pz-gear svg{width:100%;height:100%;display:block}
