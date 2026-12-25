@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<widget xmlns="http://www.w3.org/ns/widgets" 
+<widget xmlns="http://www.w3.org/ns/widgets"
         xmlns:ub="http://uniboard.mnemis.com/widgets"
         id="http://www.openboard.org/widget/interactivity/memory"
-        version="2.0"
+        version="3.0"
         width="940"
-        height="680" 
-        ub:resizable="false">     
-   
-        <name>Memory</name>
-        <author href="http://www.njin.fr" email="contact@njin.fr">njin</author>
-        <description>Correspondances/mémorisation de cartes deux à deux</description>
-        <content src="index.html"/>
+        height="680"
+        minimum_width="520"
+        minimum_height="400"
+        ub:resizable="true"
+        ub:transparent="false">
+  <name>Memory</name>
+  <author email="niwi-hh@users.noreply.github.com">niwi-hh</author>
+  <description>Find the pairs: built-in card sets for maths and general knowledge, own pairs, countdown timer</description>
+  <content src="index.html"/>
 </widget>
