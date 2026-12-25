@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<widget xmlns="http://www.w3.org/ns/widgets" 
-    xmlns:ub="http://uniboard.mnemis.com/widgets"
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:ub="http://uniboard.mnemis.com/widgets"
         id="http://www.openboard.org/widget/interactivity/dice"
-        version="2.1"
-        width="760"
-        height="610"
-        ub:resizable="false">     
-   
-        <name>Les dés</name>
-        <author href="http://www.njin.fr" email="contact@njin.fr">njin</author>
-        <description>Un jeu de dés</description>
-        <content src="index.html"/>
+        version="3.0"
+        width="640"
+        height="556"
+        minimum_width="220"
+        minimum_height="191"
+        ub:resizable="true"
+        ub:transparent="true">
+  <name>Dice</name>
+  <author email="niwi-hh@users.noreply.github.com">niwi-hh</author>
+  <description>Dice cup with one to six dice in four kinds: numbers (6 and 10 sides), fractions and mathematical symbols</description>
+  <content src="index.html"/>
 </widget>
