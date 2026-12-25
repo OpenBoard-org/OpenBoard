@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<widget xmlns="http://www.w3.org/ns/widgets" 
-		xmlns:ub="http://uniboard.mnemis.com/widgets"
-        id="http://uniboard.mnemis.com/widgets/stopwatch" 
-        version="2.0"
-        width="262"
-        height="97" >        
-
-	<name>Stopwatch</name>
-	<author href="http://www.getuniboard.com"
-          email="info@mnemis.com">Mnemis SA</author>
-	<description>Stopwatch</description>
-
-  	<content src="index.html"/> 
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:ub="http://uniboard.mnemis.com/widgets"
+        id="http://openboard.org/widget/stopwatch"
+        version="1.0"
+        width="416"
+        height="476"
+        minimum_width="160"
+        minimum_height="184"
+        ub:resizable="true"
+        ub:transparent="true">
+  <name>Stopwatch</name>
+  <author email="niwi-hh@users.noreply.github.com">niwi-hh</author>
+  <description>Stopwatch and timer: analogue or digital dial, count up or down, alarm with four tones and an alert message</description>
+  <content src="index.html"/>
 </widget>

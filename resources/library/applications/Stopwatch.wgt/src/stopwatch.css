@@ -1,0 +1,82 @@
+/* ---------- Stopwatch ------------------------------------------------
+   The device itself is SVG on the reference box 465 x 357 (see
+   stopwatch.js); the dialogs are HTML inside a <foreignObject> WITHIN the
+   drawing and scale with it, so their px numbers are units of the drawing. */
+html,body{margin:0;padding:0;height:100%;overflow:hidden;background:transparent}
+.su-svg{display:block;width:100%;height:100%;user-select:none;
+  -webkit-user-select:none;touch-action:none}
+.su-fo{width:100%;height:100%}
+
+.su-taste{cursor:pointer}
+.su-taste:hover{filter:brightness(1.07)}
+.su-gehaeuse-ring{pointer-events:none}
+.su-gehaeuse-ring .su-hell,.su-gehaeuse-ring .su-dunkel{pointer-events:auto}
+
+/* --- windows (timer settings / message) ---------------------------- */
+.su-dlg,.su-meld{width:100%;height:100%;box-sizing:border-box;
+  display:flex;flex-direction:column;background:#2B2A31;color:#E9E7EF;
+  font-family:"Segoe UI",Arial,Helvetica,sans-serif;font-size:13px;
+  border:1px solid #14141A;border-radius:3px;
+  box-shadow:3px 3px 12px #0007;user-select:none;-webkit-user-select:none}
+.su-dlgtitel{flex:0 0 auto;height:26px;line-height:26px;text-align:center;
+  font-weight:700;font-size:14px;background:#302F38;
+  border-bottom:1px solid #45434F}
+.su-dlgbody{flex:1 1 auto;margin:5px;padding:6px 10px;background:#35333D;
+  border-radius:2px;display:flex;flex-direction:column;gap:4px;
+  overflow:hidden;position:relative}
+.su-hinweis{font-weight:700;color:#F1EFF5}
+.su-hinweis.su-klein{font-weight:400;color:#D9D7E1;margin-top:3px}
+
+/* --- drop-down lists (instead of <select>) ------------------------- */
+.su-dd{position:relative;width:150px;flex:0 0 auto}
+.su-ddb{width:100%;box-sizing:border-box;display:flex;align-items:center;
+  justify-content:space-between;gap:5px;background:#F5F5F7;color:#1D1D24;
+  border:1px solid #9AA0AB;border-radius:11px;padding:2px 8px;
+  font:inherit;font-size:12.5px;text-align:left;cursor:pointer}
+.su-ddb:hover{background:#FFFFFF}
+.su-pfeil{font-size:10px;color:#4A4A55;flex:0 0 auto}
+.su-ddl{position:absolute;top:100%;left:0;width:100%;z-index:10;margin-top:1px;
+  background:#F5F5F7;border:1px solid #6E7480;border-radius:6px;
+  box-shadow:2px 2px 6px #0006;padding:2px 0;max-height:150px;overflow:hidden}
+.su-ddl[hidden]{display:none}
+.su-ddi{display:block;width:100%;box-sizing:border-box;border:0;background:none;
+  color:#1D1D24;font:inherit;font-size:12.5px;text-align:left;padding:3px 8px;
+  cursor:pointer}
+.su-ddi:hover{background:#D5DCF7}
+
+/* --- inputs -------------------------------------------------------- */
+.su-text{width:100%;background:#F5F5F7;color:#1D1D24;border:1px solid #9AA0AB;
+  border-radius:11px;padding:2px 7px;font:inherit;font-size:13px;
+  box-sizing:border-box;user-select:text;-webkit-user-select:text}
+.su-radios{display:flex;gap:16px;align-items:center}
+.su-radios label,.su-haken{display:flex;gap:6px;align-items:center;
+  font-weight:700;cursor:pointer}
+.su-zeit{display:flex;gap:16px;margin-left:12px}
+.su-sp{display:flex;flex-direction:column;gap:2px;font-weight:400}
+.su-num{display:flex;align-items:center;gap:4px}
+.su-zahlfeld{width:34px;text-align:center;background:#F5F5F7;color:#1D1D24;
+  border:1px solid #9AA0AB;border-radius:8px;padding:1px 0;font:inherit;
+  font-weight:700;font-size:13px;box-sizing:border-box;
+  user-select:text;-webkit-user-select:text}
+.su-zahlfeld:focus{outline:none;border-color:#1F7AC0;background:#FFFFFF}
+.su-step{width:20px;height:20px;padding:0;line-height:16px;border-radius:5px;
+  border:1px solid #6E6E9E;background:#3B3B66;color:#F2F2F7;font:inherit;
+  font-size:13px;cursor:pointer}
+.su-step:hover{background:#4A4A7E}
+.su-ton{display:flex;gap:8px;align-items:center}
+.su-ton .su-knopf{flex:1 1 auto;min-width:0;padding:3px 6px;font-size:12.5px;
+  white-space:nowrap}
+
+/* --- buttons ------------------------------------------------------- */
+.su-knopf{background:#3B3B66;color:#F2F2F7;border:1px solid #6E6E9E;
+  border-radius:3px;padding:3px 11px;font:inherit;font-size:13px;cursor:pointer}
+.su-knopf:hover{background:#4A4A7E}
+.su-fuss{display:flex;gap:12px;justify-content:center;margin-top:auto}
+.su-fuss .su-knopf{min-width:74px;font-weight:700}
+
+/* --- message window ------------------------------------------------ */
+.su-meld{align-items:center;justify-content:center;gap:9px;padding:8px}
+.su-meldtext{width:86%;padding:6px 8px;text-align:center;font-size:13px;
+  background:#35333D;border-radius:2px;min-height:22px;display:flex;
+  align-items:center;justify-content:center;word-break:break-word}
+.su-meld .su-knopf{font-weight:700}
