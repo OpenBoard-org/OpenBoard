@@ -1,0 +1,73 @@
+/* ---------- Dice cup -------------------------------------------------
+   The cup is SVG on the reference box 555 x 500 (see dicecup.js); the
+   settings dialog is HTML inside a <foreignObject> WITHIN the drawing and
+   scales with it, so its px numbers are units of the drawing. The preview of
+   the dice kind is pure HTML/CSS. */
+html,body{margin:0;padding:0;height:100%;overflow:hidden;background:transparent}
+.dc-svg{display:block;width:100%;height:100%;user-select:none;
+  -webkit-user-select:none;touch-action:none}
+.dc-fo{width:100%;height:100%}
+
+.dc-svg{cursor:pointer}
+.dc-btn{cursor:pointer}
+.dc-btn:hover{filter:brightness(1.18)}
+.dc-btn:focus{outline:none}
+.dc-btn:focus-visible circle{stroke:#1F7AC0;stroke-width:2}
+.dc-field{pointer-events:none}
+
+/* --- settings dialog ------------------------------------------------ */
+.dc-dlg{width:100%;height:100%;box-sizing:border-box;display:flex;
+  flex-direction:column;background:#2B2A31;color:#E9E7EF;
+  font-family:"Segoe UI",Arial,Helvetica,sans-serif;font-size:13px;
+  border:1px solid #14141A;border-radius:3px;box-shadow:3px 3px 12px #0007;
+  user-select:none;-webkit-user-select:none}
+.dc-title{flex:0 0 auto;height:26px;line-height:26px;text-align:center;
+  font-weight:700;font-size:14px;background:#302F38;
+  border-bottom:1px solid #45434F}
+.dc-body{flex:1 1 auto;margin:5px;padding:6px 10px;background:#35333D;
+  border-radius:2px;display:flex;flex-direction:row;gap:12px;
+  align-items:stretch;overflow:hidden}
+.dc-left{flex:1 1 auto;display:flex;flex-direction:column;gap:2px}
+.dc-hint{font-weight:700;color:#F1EFF5}
+.dc-row{display:flex;align-items:center;justify-content:space-between;
+  gap:12px;padding:6px 4px;border-bottom:1px solid #45434F;
+  font-weight:700;cursor:pointer}
+.dc-row:last-of-type{border-bottom:none}
+.dc-row input{width:16px;height:16px;margin:0;accent-color:#8f8fd0;
+  cursor:pointer}
+.dc-right{flex:0 0 118px;display:flex;align-items:center;
+  justify-content:center}
+.dc-pv{width:110px;height:110px;border-radius:6px;background:#F2F2F5;
+  border:1px solid #9AA0AB;display:flex;align-items:center;
+  justify-content:center;box-sizing:border-box}
+.dc-pv-die{width:78px;height:78px;border-radius:10px;position:relative;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 2px 4px #0004}
+.dc-pv[data-type="numbers6"] .dc-pv-die{background:radial-gradient(circle at
+  32% 26%,#E4F0B4,#B2D055 62%,#7FAE33)}
+.dc-pv[data-type="numbers10"] .dc-pv-die{background:radial-gradient(circle at
+  32% 26%,#F5A57F,#E2593A 62%,#B93A20)}
+.dc-pv[data-type="fractions"] .dc-pv-die{background:radial-gradient(circle at
+  32% 26%,#9CCEFA,#3C90F0 62%,#1F63B8)}
+.dc-pv[data-type="symbols"] .dc-pv-die{background:radial-gradient(circle at
+  32% 26%,#C4AEEF,#9B7AE0 62%,#6B47B5)}
+.dc-pv-die>*{display:none}
+.dc-pv[data-type="numbers6"] .dc-pv-pip{display:block;width:16px;height:16px;
+  border-radius:50%;background:#FFFFFF}
+.dc-pv[data-type="numbers10"] .dc-pv-num{display:block;color:#FFFFFF;
+  font-size:36px;font-weight:700;line-height:1}
+.dc-pv[data-type="symbols"] .dc-pv-sym{display:block;color:#FFFFFF;
+  font-size:40px;font-weight:700;line-height:1}
+.dc-pv[data-type="fractions"] .dc-pv-frac{display:flex;flex-direction:column;
+  align-items:center;color:#FFFFFF;font-weight:700;font-size:22px;
+  line-height:1}
+.dc-pv-frac b,.dc-pv-frac em{font-style:normal}
+.dc-pv-frac i{display:block;width:26px;height:3px;background:#FFFFFF;
+  margin:3px 0}
+.dc-foot{flex:0 0 auto;display:flex;gap:12px;justify-content:center;
+  padding:0 0 8px}
+.dc-btn2{background:#3B3B66;color:#F2F2F7;border:1px solid #6E6E9E;
+  border-radius:3px;padding:3px 11px;font:inherit;font-size:13px;
+  cursor:pointer}
+.dc-btn2:hover{background:#4A4A7E}
+.dc-ok{min-width:74px;font-weight:700}
