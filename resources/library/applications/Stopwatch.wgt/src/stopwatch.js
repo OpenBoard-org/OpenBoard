@@ -606,6 +606,7 @@ function suTakt(){
     d.laeuft = false; d.wert = w; d.ende = true;
     suMeldung(true);
     tonAn(d.sound);
+    suSave();
     return;
   }
   d.raf = requestAnimationFrame(suTakt);
@@ -617,9 +618,10 @@ function suStart(){
     d.wert = Math.max(0, suWert());
     d.laeuft = false;
     suZeichnen(d.wert);
+    suSave();
     return;
   }
-  if (d.ende) {                                     // nach dem Alarm neu
+  if (d.ende) {                                     // again after the alarm
     d.ende = false; suMeldung(false); tonAus();
     d.wert = d.runter ? d.startMs : 0;
   }
@@ -627,6 +629,7 @@ function suStart(){
   audioCtx();                                       // user gesture for Web Audio
   d.basis = d.wert; d.t0 = performance.now(); d.laeuft = true;
   suZeichnen(d.wert);
+  suSave();
   d.raf = requestAnimationFrame(suTakt);
 }
 
@@ -636,6 +639,7 @@ function suReset(){
   d.wert = d.runter ? d.startMs : 0;
   suMeldung(false); tonAus();
   suZeichnen(d.wert);
+  suSave();
 }
 
 // --- Dialog ---------------------------------------------------------------
@@ -714,6 +718,7 @@ function dlgOk(){
   suMeldung(false); tonAus(); suGesicht();
   box.style.display = 'none';
   suZeichnen(d.wert);
+  suSave();
 }
 
 function dlgSchritt(key, delta){
@@ -750,8 +755,64 @@ zustand = {
 };
 zustand.wert = zustand.runter ? zustand.startMs : 0;
 
+// ------------------------------------------------------------------ state
+// Settings and the displayed value are kept as a widget preference
+// (`stopwatch.state`). The clock comes back stopped at the saved value -- a
+// running clock is not resumed.
+var PREF = 'stopwatch.state';
+
+function suSave(){
+  var d = zustand;
+  var w = d.laeuft ? Math.max(0, suWert()) : d.wert;
+  var s = JSON.stringify({typ: d.typ, dir: (d.runter ? 'down' : 'up'),
+    alarm: d.alarm ? 1 : 0, alarmMs: d.alarmMs, sound: d.sound, msg: d.msg,
+    value: Math.round(w)});
+  try {
+    if (window.sankore && window.sankore.setPreference) {
+      window.sankore.setPreference(PREF, s);
+    }
+  } catch (e) {}
+}
+
+function suApply(v){
+  var o = null, d = zustand, num;
+  if (!v) return false;
+  try { o = (typeof v === 'string') ? JSON.parse(v) : v; } catch (e) {}
+  if (!o || typeof o !== 'object') return false;
+  if (o.typ === 'digital' || o.typ === 'analog') d.typ = o.typ;
+  d.runter = (o.dir === 'down');
+  d.alarm = !!o.alarm;
+  num = Number(o.alarmMs);
+  if (isFinite(num) && num >= 0) d.alarmMs = num;
+  if (typeof o.sound === 'string' && TONARTEN.indexOf(o.sound) >= 0) d.sound = o.sound;
+  if (typeof o.msg === 'string') d.msg = o.msg;
+  d.startMs = d.alarmMs;
+  num = Number(o.value);
+  if (isFinite(num) && num >= 0) d.wert = num;
+  if (d.runter && d.wert > d.alarmMs) d.wert = d.alarmMs;
+  return true;
+}
+
+function suLoadDone(v){
+  suApply(v);
+  suGesicht();
+  suZeichnen(zustand.wert);
+}
+
+function suLoad(){
+  try {
+    if (window.sankore && window.sankore.preference) {
+      window.sankore.preference(PREF, '', suLoadDone);
+    } else if (window.sankore && window.sankore.async &&
+               window.sankore.async.preference) {
+      window.sankore.async.preference(PREF, '').then(suLoadDone);
+    }
+  } catch (e) {}
+}
+
 suGesicht();
 suZeichnen(zustand.wert);
+suLoad();
 
 // ------------------------------------------------------------------ events
 svg.addEventListener('click', function(ev){
