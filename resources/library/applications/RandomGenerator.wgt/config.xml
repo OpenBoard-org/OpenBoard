@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:ub="http://uniboard.mnemis.com/widgets"
+        id="http://openboard.org/widget/randomgenerator"
+        version="1.0"
+        width="888"
+        height="216"
+        minimum_width="300"
+        minimum_height="73"
+        ub:resizable="true"
+        ub:transparent="true">
+  <name>Random generator</name>
+  <author email="niwi-hh@users.noreply.github.com">niwi-hh</author>
+  <description>Random generator with one to eight columns: fill in your own items, roll single columns or all at once, optionally without repetition</description>
+  <content src="index.html"/>
+</widget>
