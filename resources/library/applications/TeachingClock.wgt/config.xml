@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:ub="http://uniboard.mnemis.com/widgets"
+        id="http://openboard.org/widget/teachingclock"
+        version="1.0"
+        width="620"
+        height="507"
+        minimum_width="220"
+        minimum_height="180"
+        ub:resizable="true"
+        ub:transparent="true">
+  <name>Teaching clock</name>
+  <author email="niwi-hh@users.noreply.github.com">niwi-hh</author>
+  <description>Teaching clock: coloured hour discs, movable hands coupled like a real clock, minute dial that can be shown or hidden</description>
+  <content src="index.html"/>
+</widget>

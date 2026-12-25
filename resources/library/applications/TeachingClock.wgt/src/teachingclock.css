@@ -1,0 +1,15 @@
+/* ---------- Teaching clock -----------------------------------------
+   The drawing is SVG on the reference box 564 x 461 (see teachingclock.js);
+   the viewBox scales it. Hands are dragged with the mouse events, the button
+   at the bottom right shows or hides the minute dial. */
+html,body{margin:0;padding:0;height:100%;overflow:hidden;background:transparent}
+.lm-svg{display:block;width:100%;height:100%;user-select:none;
+  -webkit-user-select:none;touch-action:none}
+
+.lm [data-lm-hand]{cursor:grab}
+body.lm-dragging,body.lm-dragging *{cursor:grabbing;user-select:none;
+  -webkit-user-select:none}
+.lm .lm-knopf{cursor:pointer}
+.lm .lm-knopf:hover{filter:brightness(1.06)}
+.lm .lm-knopf:focus{outline:none}
+.lm .lm-knopf:focus-visible rect{stroke:#1F7AC0;stroke-width:3}
