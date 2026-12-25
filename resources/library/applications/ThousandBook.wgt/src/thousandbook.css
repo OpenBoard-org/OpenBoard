@@ -1,0 +1,8 @@
+/* Thousand book: the drawing is SVG on the reference box 1024 x 616
+   (page 1024 x 576 plus the bar at the bottom). */
+html,body{margin:0;padding:0;height:100%;overflow:hidden;background:transparent}
+.tb-svg{display:block;width:100%;height:100%;user-select:none;
+  -webkit-user-select:none;touch-action:none}
+.tb-obj[data-lock="clone"],.tb-obj[data-lock="none"],
+.tb-obj[data-lock="lockvertical"]{cursor:grab}
+.tb-nav,.tb-btn,.tb-reset{cursor:pointer}
