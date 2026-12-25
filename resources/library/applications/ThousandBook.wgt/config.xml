@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:ub="http://uniboard.mnemis.com/widgets"
+        id="http://openboard.org/widget/thousandbook"
+        version="1.0"
+        width="1024"
+        height="616"
+        minimum_width="512"
+        minimum_height="308"
+        ub:resizable="true"
+        ub:transparent="false">
+  <name>Thousand book</name>
+  <author>niwi-hh</author>
+  <description>Thousand book with three views: a movable section of the book, the dot page, and the number page with a Dienes display for the clicked number</description>
+  <content src="index.html"/>
+</widget>
