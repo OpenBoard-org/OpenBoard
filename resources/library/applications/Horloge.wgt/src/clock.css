@@ -1,0 +1,63 @@
+/* ---------- Clock ---------------------------------------------------
+   The clock is SVG on the reference box 380 x 364 (see clock.js); the
+   settings dialog is HTML inside a <foreignObject> WITHIN the drawing and
+   scales with it, so its px numbers are units of the drawing. */
+html,body{margin:0;padding:0;height:100%;overflow:hidden;background:transparent}
+.cl-svg{display:block;width:100%;height:100%;user-select:none;
+  -webkit-user-select:none;touch-action:none}
+.cl-fo{width:100%;height:100%}
+
+.cl-gear{cursor:pointer}
+.cl-gear:hover{filter:brightness(1.15)}
+
+/* --- settings dialog ------------------------------------------------ */
+.cl-dlg{width:100%;height:100%;box-sizing:border-box;display:flex;
+  flex-direction:column;background:#2B2A31;color:#E9E7EF;
+  font-family:"Segoe UI",Arial,Helvetica,sans-serif;font-size:13px;
+  border:1px solid #14141A;border-radius:3px;box-shadow:3px 3px 12px #0007;
+  user-select:none;-webkit-user-select:none}
+.cl-title{flex:0 0 auto;height:26px;line-height:26px;text-align:center;
+  font-weight:700;font-size:14px;background:#302F38;
+  border-bottom:1px solid #45434F}
+.cl-body{flex:1 1 auto;margin:5px;padding:6px 10px;background:#35333D;
+  border-radius:2px;display:flex;flex-direction:column;gap:3px;
+  overflow:hidden}
+.cl-hint{font-weight:700;color:#F1EFF5}
+
+/* drop-down lists (no native <select>) */
+.cl-dd{position:relative;width:100%;flex:0 0 auto}
+.cl-ddb{width:100%;box-sizing:border-box;display:flex;align-items:center;
+  justify-content:space-between;gap:6px;background:#F5F5F7;color:#1D1D24;
+  border:1px solid #9AA0AB;border-radius:11px;padding:2px 9px;font:inherit;
+  font-size:12.5px;text-align:left;cursor:pointer}
+.cl-ddb:hover{background:#FFFFFF}
+.cl-lbl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cl-arrow{font-size:10px;color:#4A4A55;flex:0 0 auto}
+.cl-ddl{position:absolute;top:100%;left:0;width:100%;z-index:10;margin-top:1px;
+  background:#F5F5F7;border:1px solid #6E7480;border-radius:6px;
+  box-shadow:2px 2px 6px #0006;padding:2px 0;max-height:128px;overflow-y:auto}
+.cl-ddl[hidden]{display:none}
+.cl-ddi{display:block;width:100%;box-sizing:border-box;border:0;background:none;
+  color:#1D1D24;font:inherit;font-size:12.5px;text-align:left;padding:3px 9px;
+  cursor:pointer}
+.cl-ddi:hover{background:#D5DCF7}
+.cl-row{display:flex;gap:8px;align-items:center}
+.cl-row .cl-dd{flex:1 1 auto;min-width:0}
+.cl-btn{background:#3B3B66;color:#F2F2F7;border:1px solid #6E6E9E;
+  border-radius:3px;padding:3px 10px;font:inherit;font-size:13px;cursor:pointer;
+  flex:0 0 auto}
+.cl-btn:hover{background:#4A4A7E}
+.cl-foot{flex:0 0 auto;display:flex;gap:12px;justify-content:center;
+  padding:0 0 8px}
+.cl-foot .cl-btn{min-width:74px;font-weight:700}
+
+/* --- preview in the dialog ----------------------------------------- */
+.cl-pvrow{display:flex;align-items:center;gap:10px;margin-top:2px}
+.cl-pvbox{display:flex;align-items:center;justify-content:center;
+  width:100px;height:100px}
+.cl-pvsvg{width:100%;height:100%;display:block}
+
+/* the gear sits on the case and only shows while the pointer moves over the
+   clock (driven from the script: hover in CSS did not reset in QtWebEngine) */
+.cl-gearwrap{opacity:0;transition:opacity .15s}
+.cl-gearwrap.on{opacity:1}
