@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Number line</title>
+<link rel="stylesheet" href="src/numberline.css">
+</head>
+<body>
+<svg id="nl" viewBox="0 0 1024 640" preserveAspectRatio="xMidYMid meet">
+<rect x="0" y="0" width="1024" height="640" fill="#FFFFFF"/>
+<g id="main" display="none">
+<g id="line"><g id="lineBody"></g></g>
+<g id="arrow" pointer-events="none"></g>
+<g id="dienes"></g>
+<g id="marks"></g>
+<g id="tools"></g>
+<g id="dienesBtn"></g>
+<g id="back"></g>
+</g>
+<foreignObject id="setup" x="0" y="0" width="1024" height="640">
+<div xmlns="http://www.w3.org/1999/xhtml" class="nl-setup"><div class="nl-box">
+<h1 id="s-title"></h1>
+<div class="nl-row"><label id="s-l-range"></label>
+<input id="s-start" type="text" inputmode="decimal" maxlength="9">
+<span id="s-to"></span>
+<input id="s-end" type="text" inputmode="decimal" maxlength="9"></div>
+<div class="nl-row"><label id="s-l-step"></label>
+<input id="s-step" type="text" inputmode="decimal" maxlength="9"></div>
+<div class="nl-row"><label id="s-l-val"></label>
+<input id="s-val" type="text" inputmode="decimal" maxlength="9"></div>
+<div class="nl-row"><label id="s-l-dienes"></label>
+<input id="s-dienes" type="checkbox" class="nl-chk"></div>
+<div class="nl-row"><label id="s-l-marks"></label>
+<input id="s-marks" type="checkbox" class="nl-chk"></div>
+<div class="nl-row"><button id="s-go" type="button"></button><button id="s-help" type="button" class="nl-help-btn"></button></div>
+<div class="nl-err" id="s-err"></div>
+</div>
+<div class="nl-help" id="s-helpbox">
+<div class="nl-help-head"><h2 id="s-help-title"></h2><button id="s-help-close" type="button"></button></div>
+<div class="nl-help-text" id="s-help-text"></div>
+</div></div>
+</foreignObject>
+</svg>
+<script src="src/numberline.js"></script>
+</body>
+</html>
