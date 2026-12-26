@@ -16,7 +16,7 @@ var PAD = 26, L = W - 2 * PAD, AX = W / 2;   // value range and the arrow x
 var EXT = 560;                               // blank bar beyond both ends
 var MINPX = 40;                              // least distance between two ticks
 var TOPY = 30, BARH = 72;                    // the bar of the ruler
-var TIPY = 124;                              // tip of the red arrow: just below the short ticks
+var TIPY = 182;                              // tip of the red arrow: below the tick labels
 var LAB = 20;                                // cap height of the tick labels
 var TICKL = 46;                              // length of the long ticks
 
@@ -666,7 +666,7 @@ function defaultMarks(){
 // ------------------------------------------------------------------ dienes
 var U = 3.8, DK = 1.52;
 var COL = {front: '#BF9E90', top: '#D5B7A6', side: '#A9867A', line: '#5E4746'};
-var PX0 = 436, PY0 = 352, PW = 576, PH = 280;
+var PX0 = 436, PY0 = 410, PW = 576, PH = 222;
 var CX0 = PX0 + 10, CY0 = PY0 + 10, CW = PW - 20, CH = PH - 20;
 
 function block(parent, x, y, cols, rows, deep){
@@ -858,7 +858,7 @@ function attachMarkDrag(g, idx){
   });
 }
 
-var SNAPY = TOPY + BARH + TICKL + 4;   // same row as the tip of the red arrow
+var SNAPY = TIPY;                            // same row as the tip of the red arrow
 
 function tierJump(key){
   var i;
@@ -882,18 +882,46 @@ function snapMark(idx){
   var tipy = m.y, tipx = m.x + MW / 2;
   i = Math.round((tipx - st.dx - PAD) / pxStep);
   ok = (target != null) &&
-       tipy >= TOPY && tipy <= TOPY + BARH + TICKL + LAB + 10 &&
+       tipy >= TOPY && tipy <= SNAPY + 14 &&
        i >= 0 && i <= nSteps && Math.abs(valueAt(i) - target) < 1e-9;
   if (ok){
     if (st.pin == null) st.pin = arrowValue();
     m.val = target;
     m.x = PAD + i * pxStep + st.dx - MW / 2;
     m.y = SNAPY;
+    layoutStuck();
   } else {
     m.val = drag.val0; m.x = drag.x0; m.y = drag.y0;
   }
   if (markEls[idx]) markEls[idx].setAttribute('transform', 'translate(' + m.x + ' ' + m.y + ')');
   updateArrow();
+}
+
+function tierIndex(key){
+  var i;
+  for (i = 0; i < tiers.length; i++) if (tiers[i].key === key) return i;
+  return 0;
+}
+
+// two arrows of the same number (e.g. the lower tens and the lower hundreds both
+// on 500) stand one below the other: the smaller step on top
+function layoutStuck(){
+  var i, j, m, o, row;
+  for (i = 0; i < st.marks.length; i++){
+    m = st.marks[i];
+    if (m.val == null) continue;
+    row = 0;
+    for (j = 0; j < st.marks.length; j++){
+      o = st.marks[j];
+      if (j === i || o.val == null) continue;
+      if (Math.abs(o.val - m.val) > 1e-9) continue;
+      if (tierIndex(o.tier) < tierIndex(m.tier) ||
+          (tierIndex(o.tier) === tierIndex(m.tier) && j < i)) row++;
+    }
+    m.y = SNAPY + row * (MH + 6);
+    if (markEls[i]) markEls[i].setAttribute('transform',
+      'translate(' + m.x + ' ' + m.y + ')');
+  }
 }
 
 // arrows that hold on a value travel with the line
@@ -1091,7 +1119,7 @@ function init(){
     if (!r.ok) return;
     var oD = chkD.checked, oM = chkM.checked;
     var same = (r.a === st.start && r.b === st.end && r.s === st.step &&
-                oD === st.optD && oM === st.optM);
+                r.v === st.value && oD === st.optD && oM === st.optM);
     if (!same){ st.marks = null; st.pin = null; st.dienes = false; }
     st.optD = oD; st.optM = oM;
     startMain(r);
