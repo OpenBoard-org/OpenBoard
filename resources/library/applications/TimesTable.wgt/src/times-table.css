@@ -1,0 +1,7 @@
+/* MIT License, Copyright (c) 2026 niwi-hh
+   Licence text: https://opensource.org/license/mit */
+html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#FFFFFF;
+  -webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;}
+#w{display:block;width:100%;height:100%;touch-action:none;}
+#device{cursor:grab;}
+#device.drag{cursor:grabbing;}
