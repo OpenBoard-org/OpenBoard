@@ -1,13 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<widget xmlns="http://www.w3.org/ns/widgets" 
-        xmlns:ub="http://uniboard.mnemis.com/widgets" 
-        id="Horloge" 
-        version="1.0"
-        width="400"
-        height="420" 
-        ub:resizable="false" >   
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:ub="http://uniboard.mnemis.com/widgets"
+        id="Horloge"
+        version="2.0"
+        width="420"
+        height="402"
+        minimum_width="220"
+        minimum_height="212"
+        ub:resizable="true"
+        ub:transparent="true">
   <name>Horloge</name>
-  <author> fbocquet@laposte.net </author>
-  <descrition> </descrition>
-  <content src="index.html"/> 
+  <author>niwi-hh</author>
+  <description>Clock showing the current time: Swiss station clock, analogue dial with numbers, or digital display (12/24 h), with time zone and hour chime</description>
+  <content src="index.html"/>
 </widget>
