@@ -1102,7 +1102,17 @@ void UBBoardView::longPressEvent()
 
 }
 
-void UBBoardView::mousePressEvent (QMouseEvent *event)
+void UBBoardView::mousePressEvent (QMouseEvent *event) 
+    if (scene()->backgroundObject() == getMovingItem())
+    setMovingItem(NULL);
+    setMovingItem(NULL);
+    if (!getMovingItem() && !mController->cacheIsVisible())
+{
+    mLongPressTimer.stop();
+    mController->nextScene();
+    event->accept();
+    return;
+}
 {
     if (!bIsControl && !bIsDesktop) {
         event->ignore();
