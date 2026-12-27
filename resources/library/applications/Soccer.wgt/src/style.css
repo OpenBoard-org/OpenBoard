@@ -1,0 +1,282 @@
+/* MIT License, Copyright (c) 2026 niwi-hh
+   Licence text: https://opensource.org/license/mit */
+/* Soccer widget styles */
+
+*{ box-sizing:border-box; }
+
+html, body{
+  margin:0; padding:0; height:100%; overflow:hidden;
+  font-family:"Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  color:#18222e;
+  background:#eef1f5;
+  -webkit-user-select:none; user-select:none;
+  -webkit-tap-highlight-color:transparent;
+}
+
+[hidden]{ display:none !important; }
+
+#app{ height:100%; display:flex; flex-direction:column; }
+
+/* ---------------------------------------------------------------- bar */
+#bar{
+  height:56px; flex:0 0 56px;
+  display:flex; align-items:center; gap:10px; padding:0 12px;
+  background:#0f2c46; color:#ffffff;
+}
+
+.ibtn{
+  width:38px; height:38px; flex:0 0 auto;
+  border:0; border-radius:10px; cursor:pointer;
+  background:rgba(255,255,255,.12);
+  display:flex; align-items:center; justify-content:center;
+}
+.ibtn svg{ width:22px; height:22px; fill:#ffffff; }
+.ibtn:hover{ background:rgba(255,255,255,.22); }
+
+#scoreboard{
+  flex:1 1 auto; min-width:0;
+  display:flex; align-items:center; justify-content:center; gap:10px;
+  font-size:1.05rem;
+}
+#scoreboard .tname{
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  font-weight:600; font-size:1rem;
+}
+#scoreboard .tname.left{ color:#9ecbff; }
+#scoreboard .tname.right{ color:#ffb59b; }
+#scoreboard .num{
+  display:inline-block; min-width:34px; text-align:center;
+  padding:2px 8px; border-radius:8px;
+  background:rgba(255,255,255,.14);
+  font-size:1.3rem; font-weight:700; font-variant-numeric:tabular-nums;
+}
+#scoreboard .sep{ opacity:.7; font-size:1.2rem; }
+
+.clock{
+  font-variant-numeric:tabular-nums; font-size:1.15rem; font-weight:600;
+  padding:2px 10px; border-radius:8px; background:rgba(255,255,255,.14);
+  min-width:70px; text-align:center;
+}
+.clock:empty{ display:none; }
+
+.tbtn{
+  border:0; border-radius:10px; cursor:pointer;
+  padding:8px 12px; font-size:.95rem; font-weight:600;
+  background:rgba(255,255,255,.12); color:#ffffff;
+  white-space:nowrap;
+}
+.tbtn:hover{ background:rgba(255,255,255,.22); }
+.tbtn:disabled{ opacity:.35; cursor:default; }
+
+/* -------------------------------------------------------------- stage */
+#stage{
+  flex:1 1 auto; min-height:0; position:relative;
+  display:flex; align-items:center; justify-content:center;
+  background:#eef1f5;
+}
+
+#field{ width:100%; height:100%; }
+
+#turf rect{ fill:#3f9d4f; }
+#turf rect.alt{ fill:#47a857; }
+
+/* ------------------------------------------------------------- chips */
+.chip{ cursor:pointer; transition:transform .12s ease, opacity .15s ease; }
+.chip.hidden{ opacity:0; pointer-events:none; }
+.chip.left .cbox{ fill:#2464a8; }
+.chip.right .cbox{ fill:#c0502a; }
+.chip:hover .cbox{ filter:brightness(1.14); }
+.chip:active{ filter:brightness(.92); }
+.chip .cbox{ transition:fill .2s ease; }
+.chip .jersey path{ fill:#ffffff; fill-opacity:.92; }
+.chip .cname{
+  fill:#ffffff; font-size:30px; font-weight:700;
+  pointer-events:none;
+}
+
+.vs{
+  fill:#4a5b6e; font-size:26px; font-weight:600; letter-spacing:.06em;
+  text-transform:uppercase;
+}
+
+/* ------------------------------------------------------------- panels */
+#panels{
+  position:absolute; inset:0; z-index:20;
+  display:flex; align-items:center; justify-content:center;
+  background:rgba(8,20,32,.5);
+  padding:16px;
+}
+
+.panel{
+  background:#ffffff; border-radius:16px;
+  width:min(760px, 100%); max-height:100%;
+  display:flex; flex-direction:column;
+  padding:18px 20px 16px;
+  box-shadow:0 18px 50px rgba(0,0,0,.35);
+  overflow:auto;
+}
+.panel h2{ margin:0; font-size:1.35rem; }
+.panel h3{ margin:16px 0 6px; font-size:.95rem; text-transform:uppercase;
+  letter-spacing:.07em; color:#5b6b7d; font-weight:700; }
+.phead{ display:flex; align-items:center; justify-content:space-between; }
+.pheadbtns{ display:flex; gap:8px; }
+
+/* help window */
+.helptext{ margin-top:6px; font-size:.95rem; line-height:1.5; color:#22303f; }
+.helptext h3{ margin:16px 0 4px; font-size:.95rem; text-transform:uppercase;
+  letter-spacing:.07em; color:#0f2c46; font-weight:700; }
+.helptext h3:first-child{ margin-top:6px; }
+.helptext p{ margin:0 0 8px; }
+.helptext ul, .helptext ol{ margin:0 0 8px; padding-left:20px; }
+.helptext li{ margin-bottom:4px; }
+.helptext strong{ color:#0f2c46; }
+
+.xbtn{
+  border:0; background:#eef1f5; border-radius:10px; width:34px; height:34px;
+  cursor:pointer; font-size:1rem; color:#33465c;
+}
+.xbtn:hover{ background:#dfe5ec; }
+
+/* kid rows */
+.kidlist{ display:flex; flex-direction:column; gap:6px; margin-bottom:10px;
+  max-height:46vh; overflow-y:auto; padding-right:4px; }
+.kidrow{
+  display:grid; grid-template-columns:1fr 130px 80px 110px 38px;
+  gap:8px; align-items:center;
+}
+.kidrow.noadv{ grid-template-columns:1fr 110px 38px; }
+
+.cnameinput{
+  width:100%; height:36px; border:1px solid #cfd7e0; border-radius:9px;
+  padding:0 10px; margin-bottom:10px;
+  font-family:inherit; font-size:.95rem; background:#ffffff; color:#18222e;
+}
+.cnameinput:focus{ outline:2px solid #2f7fd0; outline-offset:1px; }
+.hint{ font-size:.85rem; color:#a4301a; margin:-4px 0 8px; }
+.kidrow input.kname.dup{ border-color:#c0392b; background:#fdf1ef; }
+.kidrow input[type=text]{
+  height:36px; border:1px solid #cfd7e0; border-radius:9px; padding:0 9px;
+  font-size:.95rem; background:#ffffff; color:#18222e; font-family:inherit;
+}
+/* own drop-downs (no native select in OpenBoard widgets) */
+.bf-dd{ position:relative; display:block; width:100%; min-width:0; }
+.bf-ddb{
+  width:100%; display:flex; align-items:center; justify-content:space-between; gap:8px;
+  height:36px; padding:0 9px; border:1px solid #cfd7e0; border-radius:9px;
+  background:#ffffff; color:#18222e; font-family:inherit; font-size:.95rem;
+  text-align:left; cursor:pointer;
+}
+.bf-ddb:hover{ background:#f3f7fa; }
+.bf-ddarrow{ font-size:.72rem; color:#4a5b6e; flex:0 0 auto; }
+/* open list: sits in its own layer, never inside the scrolling class list */
+#ddMenu{
+  position:fixed; z-index:60; display:none; flex-direction:column;
+  max-height:230px; overflow:auto; background:#ffffff;
+  border:1px solid #cfd7e0; border-radius:9px;
+  box-shadow:0 6px 18px rgba(0,0,0,.18);
+}
+.bf-ddi{
+  display:block; width:100%; text-align:left; border:0; background:none;
+  padding:7px 10px; font-family:inherit; font-size:.92rem; color:#18222e; cursor:pointer;
+}
+.bf-ddi:hover{ background:#e7f0f9; }
+.bf-ddi.on{ background:#d3e5f5; font-weight:600; }
+.kidrow .kname{ min-width:0; }
+.kidrow input[type=text]:focus, .opts input:focus{
+  outline:2px solid #2f7fd0; outline-offset:1px;
+}
+.kpres{ display:flex; align-items:center; gap:6px; font-size:.88rem; color:#41546a; }
+.kpres input{ width:18px; height:18px; }
+.kdel{ border:0; background:#f7dcd6; color:#a4301a; border-radius:9px;
+  height:36px; cursor:pointer; font-size:1rem; }
+.kdel:hover{ background:#f1c6bd; }
+
+.btn{
+  border:0; border-radius:10px; padding:10px 16px; cursor:pointer;
+  font-size:.95rem; font-weight:600; font-family:inherit;
+  background:#eef1f5; color:#22303f;
+}
+.btn:hover{ background:#dfe5ec; }
+.btn.primary{ background:#1f7a3f; color:#ffffff; }
+.btn.primary:hover{ background:#1b6c38; }
+
+.opts{
+  display:flex; flex-wrap:wrap; gap:14px; align-items:flex-end;
+}
+.opts label{
+  display:flex; flex-direction:column; gap:4px; font-size:.82rem; color:#5b6b7d;
+}
+.opts .bf-dd{
+  height:36px; border:0; padding:0; font-family:inherit;
+  background:#ffffff; min-width:200px;
+}
+
+/* number stepper */
+.bf-stp{ display:inline-flex; align-items:center; }
+.bf-stpb{
+  width:34px; height:36px; border:1px solid #cfd7e0; background:#f3f7fa;
+  color:#18222e; font-family:inherit; font-size:1.05rem; font-weight:700;
+  cursor:pointer; line-height:1;
+}
+.bf-stpb:first-child{ border-radius:9px 0 0 9px; }
+.bf-stpb:last-child{ border-radius:0 9px 9px 0; }
+.bf-stpb:hover{ background:#e2ebf3; }
+.opts .bf-stpv{
+  width:58px; height:36px; min-width:0; padding:0; border:1px solid #cfd7e0;
+  border-left:0; border-right:0; border-radius:0;
+  text-align:center; font-family:inherit; font-size:.95rem;
+  background:#ffffff; color:#18222e;
+}
+
+.advbtn{
+  margin-top:12px; border:0; background:none; padding:0; cursor:pointer;
+  font-family:inherit; font-size:.88rem; color:#4a6b84; text-align:left;
+}
+.advbtn:hover{ color:#1f4b6e; }
+.advbox{ margin-top:8px; padding:8px 12px; background:#f4f7fa; border-radius:9px; }
+.advbox .chk{ margin-top:0; }
+.chk{ display:flex; align-items:center; gap:8px; font-size:.92rem; margin-top:10px;
+  color:#33465c; }
+.chk input{ width:18px; height:18px; }
+
+.pactions{ display:flex; gap:10px; justify-content:flex-end; margin-top:18px; }
+
+/* lineup + end */
+.classtag{ margin:-2px 0 8px; font-size:.95rem; color:#5b6b7d; }
+.teams{ display:flex; gap:18px; margin-top:8px; }
+.teamcol{ flex:1 1 0; min-width:0; }
+.teamcol .tcolhead{ font-weight:700; font-size:1.05rem; }
+.teamcol.left .tcolhead{ color:#2464a8; }
+.teamcol.right .tcolhead{ color:#c0502a; }
+.teamcol .tsub{ font-size:.82rem; color:#6b7b8d; margin-bottom:8px; }
+.roster{ list-style:none; margin:0; padding:0;
+  display:flex; flex-direction:column; gap:4px; }
+.roster li{
+  display:flex; align-items:center; justify-content:space-between; gap:8px;
+  background:#f4f7fa; border-radius:8px; padding:6px 10px; font-size:.95rem;
+}
+.roster .rname{ overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+
+.bigscore{
+  display:flex; align-items:center; justify-content:center; gap:18px;
+  font-size:2.6rem; font-weight:800; font-variant-numeric:tabular-nums;
+  margin:14px 0 4px;
+}
+.bigscore .nametag{ font-size:1.05rem; font-weight:600; }
+.bigscore .nametag.l{ color:#2464a8; }
+.bigscore .nametag.r{ color:#c0502a; }
+.winner{ text-align:center; font-size:1.25rem; font-weight:700; margin-bottom:6px; }
+.finaltag{ text-align:center; color:#6b7b8d; font-size:.9rem; }
+
+/* -------------------------------------------------------------- flash */
+#flash{
+  position:absolute; inset:0; z-index:30; pointer-events:none;
+  display:flex; align-items:center; justify-content:center;
+  font-size:5rem; font-weight:900; color:#ffffff;
+  text-shadow:0 0 26px rgba(0,0,0,.55);
+  animation:flashIn .5s ease;
+}
+@keyframes flashIn{
+  from{ opacity:0; transform:scale(.6); }
+  to{ opacity:1; transform:scale(1); }
+}

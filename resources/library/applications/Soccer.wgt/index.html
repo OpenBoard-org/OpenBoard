@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Soccer</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+
+  <header id="bar">
+    <button id="btnSettings" class="ibtn" type="button" title="Settings">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 8.6a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm8.9 3.4c0-.5 0-1-.1-1.45l2.05-1.6-1.95-3.4-2.42.98a7.6 7.6 0 0 0-2.5-1.45L15.5 2.2h-3.9l-.48 2.48a7.6 7.6 0 0 0-2.5 1.45L6.2 5.15 4.25 8.55l2.05 1.6c-.06.45-.1.95-.1 1.45s.04 1 .1 1.45l-2.05 1.6 1.95 3.4 2.42-.98c.74.63 1.58 1.13 2.5 1.45l.48 2.48h3.9l.48-2.48c.92-.32 1.76-.82 2.5-1.45l2.42.98 1.95-3.4-2.05-1.6c.06-.45.1-.95.1-1.45z"/>
+      </svg>
+    </button>
+
+    <div id="scoreboard">
+      <span id="nameL" class="tname left"></span>
+      <span id="scoreL" class="num">0</span>
+      <span class="sep">:</span>
+      <span id="scoreR" class="num">0</span>
+      <span id="nameR" class="tname right"></span>
+    </div>
+
+    <span id="clock" class="clock"></span>
+    <button id="btnUndo" class="tbtn" type="button"></button>
+    <button id="btnNew" class="tbtn" type="button"></button>
+  </header>
+
+  <div id="stage">
+    <svg id="field" viewBox="0 0 940 690" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <clipPath id="ballClip"><circle r="16"/></clipPath>
+      </defs>
+      <g id="turf"></g>
+      <g id="marks" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity=".92">
+        <rect x="40" y="122" width="860" height="557"/>
+        <line x1="470" y1="122" x2="470" y2="679"/>
+        <circle cx="470" cy="400" r="75"/>
+        <circle cx="470" cy="400" r="4" fill="#ffffff" stroke="none"/>
+        <rect x="40" y="235" width="135" height="330"/>
+        <rect x="765" y="235" width="135" height="330"/>
+        <rect x="40" y="325" width="45" height="150"/>
+        <rect x="855" y="325" width="45" height="150"/>
+        <path d="M175 340 A 75 75 0 0 1 175 460"/>
+        <path d="M765 340 A 75 75 0 0 0 765 460"/>
+        <path d="M40 132 A 10 10 0 0 0 50 122"/>
+        <path d="M890 122 A 10 10 0 0 0 900 132"/>
+        <path d="M50 679 A 10 10 0 0 0 40 669"/>
+        <path d="M900 669 A 10 10 0 0 0 890 679"/>
+        <rect x="10" y="370" width="30" height="60"/>
+        <rect x="900" y="370" width="30" height="60"/>
+      </g>
+
+      <g id="chipL" class="chip left" transform="translate(30,16)">
+        <rect class="cbox" width="300" height="86" rx="18"/>
+        <g class="jersey" transform="translate(14,24)">
+          <path d="M17 6 h10 l8 5 -5 8 -3 -2 v23 h-10 v-23 l-3 2 -5 -8 z"/>
+        </g>
+        <text class="cname" x="172" y="54" text-anchor="middle"></text>
+      </g>
+
+      <g id="chipR" class="chip right" transform="translate(610,16)">
+        <rect class="cbox" width="300" height="86" rx="18"/>
+        <g class="jersey" transform="translate(14,24)">
+          <path d="M17 6 h10 l8 5 -5 8 -3 -2 v23 h-10 v-23 l-3 2 -5 -8 z"/>
+        </g>
+        <text class="cname" x="172" y="54" text-anchor="middle"></text>
+      </g>
+
+      <text id="vsLabel" class="vs" x="470" y="66" text-anchor="middle"></text>
+
+      <g id="ball" transform="translate(470,400)">
+        <ellipse cx="0" cy="14" rx="16" ry="6" fill="#000000" opacity=".22"/>
+        <circle r="16" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.4"/>
+        <g clip-path="url(#ballClip)">
+          <path d="M0.00 -6.40 L6.09 -1.98 L3.76 5.18 L-3.76 5.18 L-6.09 -1.98 Z" fill="#141414"/>
+          <path d="M6.70 2.18 L12.78 -2.25 L18.87 2.18 L16.54 9.33 L9.02 9.33 Z" fill="#141414"/>
+          <path d="M0.00 7.04 L6.09 11.46 L3.76 18.62 L-3.76 18.62 L-6.09 11.46 Z" fill="#141414"/>
+          <path d="M-6.70 2.18 L-9.02 9.33 L-16.54 9.33 L-18.87 2.18 L-12.78 -2.25 Z" fill="#141414"/>
+          <path d="M-4.14 -5.70 L-11.66 -5.70 L-13.99 -12.85 L-7.90 -17.27 L-1.81 -12.85 Z" fill="#141414"/>
+          <path d="M4.14 -5.70 L1.81 -12.85 L7.90 -17.27 L13.99 -12.85 L11.66 -5.70 Z" fill="#141414"/>
+        </g>
+      </g>
+    </svg>
+
+    <div id="panels" hidden></div>
+    <div id="flash" hidden></div>
+  </div>
+</div>
+
+<div id="ddMenu"></div>
+
+<script src="src/i18n.js"></script>
+<script src="src/engine.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
