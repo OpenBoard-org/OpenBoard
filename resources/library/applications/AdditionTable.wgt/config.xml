@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:ub="http://uniboard.mnemis.com/widgets"
+        id="http://openboard.org/widget/addition-table"
+        version="1.0"
+        width="940"
+        height="570"
+        minimum_width="470"
+        minimum_height="285"
+        ub:resizable="true"
+        ub:transparent="false">
+    <name>AdditionTable</name>
+    <name xml:lang="de">Einspluseins-Tafel</name>
+    <name xml:lang="fr">Table d'addition</name>
+    <name xml:lang="es">Tabla de sumar</name>
+    <name xml:lang="it">Tabella dell'addizione</name>
+    <description>Addition table with a movable x-ray frame that shows the result</description>
+    <description xml:lang="de">Einspluseins-Tafel mit einem verschiebbaren Röntgenrahmen, der das Ergebnis zeigt</description>
+    <description xml:lang="fr">Table d'addition avec un cadre mobile qui montre le résultat</description>
+    <description xml:lang="es">Tabla de sumar con un marco móvil que muestra el resultado</description>
+    <description xml:lang="it">Tabella dell'addizione con un riquadro mobile che mostra il risultato</description>
+    <author>niwi-hh</author>
+    <content src="index.html"/>
+    <icon src="icon.png"/>
+</widget>
