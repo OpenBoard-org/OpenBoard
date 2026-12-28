@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:ub="http://uniboard.mnemis.com/widgets"
+        id="http://openboard.org/widget/numberline"
+        version="1.0"
+        width="1024"
+        height="640"
+        minimum_width="512"
+        minimum_height="320"
+        ub:resizable="true"
+        ub:transparent="false">
+    <name>NumberLine</name>
+    <name xml:lang="de">Zahlenstrahl</name>
+    <name xml:lang="fr">Droite graduée</name>
+    <name xml:lang="es">Recta numérica</name>
+    <name xml:lang="it">Retta numerica</name>
+    <description>Number line with a movable scale, the number at the arrow and neighbouring numbers</description>
+    <description xml:lang="de">Zahlenstrahl mit verschiebbarer Skala, Zahl am Pfeil und Nachbarzahlen</description>
+    <description xml:lang="fr">Droite graduée avec unité de graduation mobile, nombre repéré et nombres voisins</description>
+    <description xml:lang="es">Recta numérica con unidad de graduación móvil, número señalado y números vecinos</description>
+    <description xml:lang="it">Retta numerica con unità di graduazione mobile, numero indicato e numeri vicini</description>
+    <author>niwi-hh</author>
+    <content src="index.html"/>
+    <icon src="icon.png"/>
+</widget>
