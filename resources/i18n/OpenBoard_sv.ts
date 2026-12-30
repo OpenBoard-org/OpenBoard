@@ -1101,13 +1101,13 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="1237"/>
         <location filename="../forms/mainWindow.ui" line="1243"/>
         <source>Ruled Light Background</source>
-        <translation>Ljust linjerat underlag</translation>
+        <translation>Linjerad ljus bakgrund</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1313"/>
         <location filename="../forms/mainWindow.ui" line="1319"/>
         <source>Ruled Dark Background</source>
-        <translation>Mörkt linjerat underlag</translation>
+        <translation>Linjerad mörk bakgrund</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1895"/>
@@ -1233,13 +1233,13 @@ Do you wish to override the security check and continue ?   </source>
         <location filename="../forms/mainWindow.ui" line="1256"/>
         <location filename="../forms/mainWindow.ui" line="1262"/>
         <source>Seyes ruled Light Background</source>
-        <translation>Ljust Seyès-linjerat underlag</translation>
+        <translation>Ljus bakgrund med Seyès-linjering</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1332"/>
         <location filename="../forms/mainWindow.ui" line="1338"/>
         <source>Seyes ruled Dark Background</source>
-        <translation>Mörkt Seyès-linjerat underlag</translation>
+        <translation>Mörk bakgrund med Seyès-linjering</translation>
     </message>
     <message>
         <location filename="../forms/mainWindow.ui" line="1436"/>
@@ -1431,12 +1431,12 @@ Do you wish to override the security check and continue ?   </source>
     <message>
         <location filename="../../src/gui/UBBackgroundPalette.cpp" line="49"/>
         <source>Grid size</source>
-        <translation type="unfinished"></translation>
+        <translation>Rutnätsstorlek</translation>
     </message>
     <message>
         <location filename="../../src/gui/UBBackgroundPalette.cpp" line="50"/>
         <source>Draw intermediate grid lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Visa mellanliggande rutnätslinjer</translation>
     </message>
 </context>
 <context>
