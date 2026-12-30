@@ -109,22 +109,22 @@ Vill du åsidosätta säkerhetskontrollen och fortsätta?</translation>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="176"/>
         <source>unknown size - %1 downloaded - %2/s</source>
-        <translation>okänd storlek - %1 hämtat - %2/s</translation>
+        <translation>okänd totalstorlek - %1 hämtat - %2/s</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="185"/>
         <source>completed - %1 downloaded - %2/s</source>
-        <translation>slutförd - %1 hämtat - %2/s</translation>
+        <translation>hämtning slutförd - %1 hämtat - %2/s</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="194"/>
         <source>cancelled - %1 downloaded - %2/s</source>
-        <translation>avbruten - %1 hämtat - %2/s</translation>
+        <translation>hämtning avbruten - %1 hämtat - %2/s</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="202"/>
         <source>interrupted: %1</source>
-        <translation>avbruten: %1</translation>
+        <translation>hämtningen avbröts: %1</translation>
     </message>
     <message>
         <location filename="../../src/web/simplebrowser/downloadwidget.cpp" line="210"/>
