@@ -143,26 +143,15 @@ void UBPodcastController::openPodcastPreferencesDialog()
 
     UBSettings* settings = UBSettings::settings();
 
-    QString podcastAudioRecordingDeviceSetting = settings->podcastAudioRecordingDevice->get().toString();
-    if (podcastAudioRecordingDeviceSetting != "Default" &&
-        podcastAudioRecordingDeviceSetting != "None" &&
-        !audioRecordingDevices().contains(podcastAudioRecordingDeviceSetting))
-    {
-        podcastAudioRecordingDeviceSetting = settings->podcastAudioRecordingDevice->reset().toString();
-    }
-    const QString podcastAudioRecordingDevice = podcastAudioRecordingDeviceSetting;
+    const QString podcastAudioRecordingDevice = settings->podcastAudioRecordingDevice->get().toString();
     const QStringList podcastProfileNames = QStringList({"Full", "Medium", "Small"});
-    if (!podcastProfileNames.contains(settings->podcastVideoSize->get().toString()))
-    {
-       settings->podcastVideoSize->reset().toString();
-    }
+
     const QString podcastProfile = settings->podcastVideoSize->get().toString();
     mVideoFramesPerSecondAtStart = settings->podcastFramesPerSecond->get().toInt();
     const int fullBitRate = settings->podcastWindowsMediaBitsPerSecond->get().toInt();
     const QSize viewportSize = UBApplication::boardController->controlView()->size();
 
     const QList<int> podcastBitRateDivisors = QList({1, 2, 4});
-    const QList<int> podcastVerticalResolution = QList({viewportSize.height(), 768, 480});
     const QList<int> podcastHorizontalResolution = QList({viewportSize.width(), 1024, 640});
 
     const bool podcastPublishToIntranet = settings->podcastPublishToIntranet->get().toBool();
@@ -176,7 +165,6 @@ void UBPodcastController::openPodcastPreferencesDialog()
                                                            mVideoFramesPerSecondAtStart,
                                                            fullBitRate,
                                                            podcastBitRateDivisors,
-                                                           podcastVerticalResolution,
                                                            podcastHorizontalResolution,
                                                            podcastPublishToIntranet,
                                                            podcastPublishToYoutube);
@@ -199,7 +187,7 @@ void UBPodcastController::podcastPreferencesDialogAccepted()
     settings->podcastVideoSize->set(podcastProfile);
 
     mVideoBitsPerSecondAtStart = dialog->podcastBitRate();
-    settings->podcastWindowsMediaBitsPerSecond->set(QVariant::fromValue(mVideoBitsPerSecondAtStart));
+    settings->podcastWindowsMediaBitsPerSecond->set(mVideoBitsPerSecondAtStart);
 
     mVideoFramesPerSecondAtStart = dialog->podcastFrameRate();
     settings->podcastFramesPerSecond->set(mVideoFramesPerSecondAtStart);

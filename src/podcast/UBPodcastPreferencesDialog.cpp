@@ -28,6 +28,8 @@
 
 #include <QCheckBox>
 #include <QDialogButtonBox>
+#include <QGridLayout>
+#include <QGroupBox>
 #include <QHBoxLayout>
 #include <QIcon>
 #include <QLabel>
@@ -49,7 +51,6 @@ UBPodcastPreferencesDialog::UBPodcastPreferencesDialog(QWidget* parent,
                                                    const int podcastFrameRate,
                                                    const int podcastBitRate,
                                                    const QList<int>& podcastBitRateDivisor,
-                                                   const QList<int>& podcastVerticalResolution,
                                                    const QList<int>& podcastHorizontalResolution,
                                                    const bool podcastPublishToIntranet,
                                                    const bool podcastPublishToYoutube)
@@ -89,6 +90,13 @@ UBPodcastPreferencesDialog::UBPodcastPreferencesDialog(QWidget* parent,
     mDefaultAudioCheckBox->setToolTip(audioDeviceSelectorToolTip);
     mAudioDeviceSelector = new QComboBox(audioWidget);
     mAudioDeviceSelector->addItems(mPodcastAudioRecordingDevices);
+    if (podcastAudioRecordingOption != "Default" &&
+        podcastAudioRecordingOption != "None" &&
+        !mPodcastAudioRecordingDevices.contains(podcastAudioRecordingOption))
+    {
+        mPodcastAudioRecordingDevices.prepend(podcastAudioRecordingOption);
+        mAudioDeviceSelector->insertItem(0, tr("%1 (not connected)").arg(podcastAudioRecordingOption));
+    }
     mAudioDeviceSelector->setToolTip(audioDeviceSelectorToolTip);
     connect(mNoAudioCheckBox, SIGNAL(toggled(bool)), this, SLOT(toggleNoAudioDevice(bool)));
     connect(mDefaultAudioCheckBox, SIGNAL(toggled(bool)), this, SLOT(toggleDefaultAudioDevice(bool)));
@@ -103,6 +111,7 @@ UBPodcastPreferencesDialog::UBPodcastPreferencesDialog(QWidget* parent,
     else
     {
         mAudioDeviceSelector->setCurrentIndex(mPodcastAudioRecordingDevices.indexOf(podcastAudioRecordingOption));
+        setAudioDeviceSelector();
     }
     audioLayout->addWidget(audioLabel);
     audioLayout->addWidget(mNoAudioCheckBox);
@@ -110,67 +119,156 @@ UBPodcastPreferencesDialog::UBPodcastPreferencesDialog(QWidget* parent,
     audioLayout->addWidget(mAudioDeviceSelector);
     recordingLayout->addWidget(audioWidget);
 
-    const QString frameRateFormToolTip = tr("The global frame rate applies to all profiles.");
+    QWidget* profileSelectionWidget = new QWidget(recordingWidget);
+    profileSelectionWidget->setObjectName(QStringLiteral("podcastPreferencesHeader"));
+    QHBoxLayout* profileSelectionLayout = new QHBoxLayout(profileSelectionWidget);
+    profileSelectionLayout->setContentsMargins(14, 12, 14, 12);
+    profileSelectionLayout->setSpacing(12);
 
-    QWidget* frameRateFormWidget = new QWidget(recordingWidget);
-    frameRateFormWidget->setObjectName(QStringLiteral("podcastPreferencesSpinBox"));
-    QHBoxLayout* frameRateFormLayout = new QHBoxLayout(frameRateFormWidget);
-    frameRateFormLayout->setContentsMargins(14, 12, 14, 12);
-    frameRateFormLayout->setSpacing(12);
-    mFrameRateSpinBox = new QSpinBox(frameRateFormWidget);
-    mFrameRateSpinBox->setRange(0, 1000000);
+    QLabel* profileSelectionLabel = new QLabel(tr("Recording profile"), profileSelectionWidget);
+    profileSelectionLabel->setObjectName(QStringLiteral("podcastPreferencesHeaderLabel"));
+    mProfileSelector = new QComboBox(profileSelectionWidget);
+    for (const QString profileName : mPodcastProfileNames)
+    {
+        mProfileSelector->addItem(tr(profileName.toUtf8().data()));
+    }
+    if (!mPodcastProfileNames.contains(podcastProfile))
+    {
+        mPodcastProfileNames.prepend(podcastProfile);
+        mProfileSelector->insertItem(0, tr("%1 (unknown profile)").arg(podcastProfile));
+    }
+    mProfileSelector->setCurrentIndex(mPodcastProfileNames.indexOf(podcastProfile));
+    profileSelectionLayout->addWidget(profileSelectionLabel);
+    profileSelectionLayout->addStretch();
+    profileSelectionLayout->addWidget(mProfileSelector);
+    recordingLayout->addWidget(profileSelectionWidget);
+
+    QGroupBox* advancedSettingsGroupBox = new QGroupBox(tr("Advanced Settings"), recordingWidget);
+    advancedSettingsGroupBox->setObjectName(QStringLiteral("podcastPreferencesAdvancedSettings"));
+    QVBoxLayout* advancedSettingsLayout = new QVBoxLayout(advancedSettingsGroupBox);
+    advancedSettingsLayout->setContentsMargins(14, 12, 14, 12);
+    advancedSettingsLayout->setSpacing(12);
+
+    QWidget* profileSettingsWidget = new QWidget(advancedSettingsGroupBox);
+    advancedSettingsGroupBox->setObjectName(QStringLiteral("podcastPreferencesProfileSettings"));
+    QGridLayout* profileSettingsLayout = new QGridLayout(profileSettingsWidget);
+    profileSettingsLayout->setColumnStretch(1, 1);
+
+    const QString frameRateFormToolTip = tr("Maximum number of recorded frames per second. Applies to all profiles.");
+    const QString frameRateUnitToolTip = tr("Frames per second");
+
+    mFrameRateSpinBox = new QSpinBox(profileSettingsWidget);
+    mFrameRateSpinBox->setObjectName(QStringLiteral("podcastPreferencesSpinBox"));
+    mFrameRateSpinBox->setRange(1, 1000);
     mFrameRateSpinBox->setValue(podcastFrameRate);
     mFrameRateSpinBox->setSingleStep(1);
     mFrameRateSpinBox->setToolTip(frameRateFormToolTip);
     connect(mFrameRateSpinBox, SIGNAL(valueChanged(int)), this, SLOT(frameRateChanged(int)));
-    QLabel* frameRateLabel = new QLabel(tr("Global frame rate"), frameRateFormWidget);
+    QLabel* frameRateLabel = new QLabel(tr("Frame rate limit"), profileSettingsWidget);
     frameRateLabel->setObjectName(QStringLiteral("podcastPreferencesHeaderLabel"));
     frameRateLabel->setToolTip(frameRateFormToolTip);
-    frameRateFormLayout->addWidget(frameRateLabel);
-    frameRateFormLayout->addWidget(mFrameRateSpinBox);
-    recordingLayout->addWidget(frameRateFormWidget);
+    QLabel* frameRateUnit = new QLabel(tr("fps"), profileSettingsWidget);
+    frameRateUnit->setObjectName(QStringLiteral("podcastPreferencesUnitLabel"));
+    frameRateUnit->setToolTip(frameRateUnitToolTip);
+    profileSettingsLayout->addWidget(frameRateLabel, 0, 0);
+    profileSettingsLayout->addWidget(mFrameRateSpinBox, 0, 2);
+    profileSettingsLayout->addWidget(frameRateUnit, 0, 3);
 
     const QString bitRateFormToolTip = tr("The base bit rate is scaled depending on the profile.");
+    const QString bitRateUnitToolTip = tr("Kilobits per second = 1000 bits per second");
 
-    QWidget* bitRateFormWidget = new QWidget(recordingWidget);
-    bitRateFormWidget->setObjectName(QStringLiteral("podcastPreferencesSpinBox"));
-    QHBoxLayout* bitRateFormLayout = new QHBoxLayout(bitRateFormWidget);
-    bitRateFormLayout->setContentsMargins(14, 12, 14, 12);
-    bitRateFormLayout->setSpacing(12);
-    mBitRateSpinBox = new QSpinBox(bitRateFormWidget);
-    mBitRateSpinBox->setRange(0, 1000000000);
-    mBitRateSpinBox->setValue(podcastBitRate);
-    mBitRateSpinBox->setSingleStep(1000);
+    mBitRateSpinBox = new QSpinBox(profileSettingsWidget);
+    mBitRateSpinBox->setObjectName(QStringLiteral("podcastPreferencesSpinBox"));
+    mBitRateSpinBox->setRange(1, 1000000);
+    mBitRateSpinBox->setValue(podcastBitRate / 1000);
+    mBitRateSpinBox->setSingleStep(1);
     mBitRateSpinBox->setToolTip(bitRateFormToolTip);
     connect(mBitRateSpinBox, SIGNAL(valueChanged(int)), this, SLOT(bitRateChanged(int)));
-    QLabel* bitRateLabel = new QLabel(tr("Base bit rate"), bitRateFormWidget);
+    QLabel* bitRateLabel = new QLabel(tr("Bit rate guidance"), profileSettingsWidget);
     bitRateLabel->setObjectName(QStringLiteral("podcastPreferencesHeaderLabel"));
     bitRateLabel->setToolTip(bitRateFormToolTip);
-    bitRateFormLayout->addWidget(bitRateLabel);
-    bitRateFormLayout->addWidget(mBitRateSpinBox);
-    recordingLayout->addWidget(bitRateFormWidget);
+    QLabel* bitRateUnit = new QLabel(tr("kbit/s"), profileSettingsWidget);
+    bitRateUnit->setObjectName(QStringLiteral("podcastPreferencesUnitLabel"));
+    bitRateUnit->setToolTip(bitRateUnitToolTip);
+    profileSettingsLayout->addWidget(bitRateLabel, 1, 0);
+    profileSettingsLayout->addWidget(mBitRateSpinBox, 1, 2);
+    profileSettingsLayout->addWidget(bitRateUnit, 1, 3);
 
-    mTabWidget = new QTabWidget(recordingWidget);
-    mTabWidget->setObjectName(QStringLiteral("podcastPreferencesTabWidget"));
-    mTabWidget->setIconSize(QSize(18, 18));
+    advancedSettingsLayout->addWidget(profileSettingsWidget);
 
-    for (int i = 0; i < mPodcastProfileNames.size(); ++i)
-    {
-        const QString tabLabel = mPodcastProfileNames[i] == QString("Full")   ? tr("Full")
-                               : mPodcastProfileNames[i] == QString("Medium") ? tr("Medium")
-                               : mPodcastProfileNames[i] == QString("Small")  ? tr("Small")
-                               : mPodcastProfileNames[i];
-        QWidget* tab = createProfileTab(mBitRateProfileValues.emplaceBack(),
-                                        mFrameRateProfileValues.emplaceBack(),
-                                        podcastBitRate / mPodcastBitRateDivisor[i],
-                                        podcastFrameRate,
-                                        podcastVerticalResolution[i],
-                                        podcastHorizontalResolution[i]);
-        tab->setObjectName(QStringLiteral("podcastPreferencesPenTab"));
-        mTabWidget->addTab(tab, tabLabel);
+    QWidget* profileOverviewWidget = new QWidget(advancedSettingsGroupBox);
+    profileOverviewWidget->setObjectName(QStringLiteral("podcastPreferencesProfileOverview"));
+    QGridLayout* profileOverviewLayout = new QGridLayout(profileOverviewWidget);
+    for (int i = 0; i < podcastProfileNames.size(); ++i) {
+        const QString profileName = podcastProfileNames[i];
+        QLabel* profileNameLabel = new QLabel(tr(profileName.toUtf8().data()), profileOverviewWidget);
+        profileNameLabel->setObjectName(QStringLiteral("podcastPreferencesProfileOverviewName"));
+
+        const QString bitRateToolTip = tr("The bit rate determines the quality of each frame.");
+        QLabel* bitRateOverviewLabel = new QLabel(tr("Bit rate"), profileOverviewWidget);
+        bitRateOverviewLabel->setToolTip(bitRateToolTip);
+        QWidget* bitRateOverviewValueWidget = new QWidget(profileOverviewWidget);
+        QHBoxLayout* bitRateOverviewValueLayout = new QHBoxLayout(bitRateOverviewValueWidget);
+        const int bitRate = podcastBitRate / 1000 / mPodcastBitRateDivisor[i];
+        QLabel* bitRateOverviewValue = new QLabel(QString::number(bitRate), bitRateOverviewValueWidget);
+        bitRateOverviewValue->setObjectName(QStringLiteral("podcastPreferencesProfileOverviewValue"));
+        bitRateOverviewValue->setAlignment(Qt::AlignRight);
+        bitRateOverviewValue->setToolTip(bitRateToolTip);
+        QLabel* bitRateOverviewUnit = new QLabel(tr("kbit/s"), bitRateOverviewValueWidget);
+        bitRateOverviewUnit->setObjectName(QStringLiteral("podcastPreferencesOverviewUnit"));
+        bitRateOverviewUnit->setToolTip(bitRateUnitToolTip);
+        bitRateOverviewValueLayout->addStretch();
+        bitRateOverviewValueLayout->addWidget(bitRateOverviewValue);
+        bitRateOverviewValueLayout->addWidget(bitRateOverviewUnit);
+
+        const QString frameRateToolTip = tr("The frame rate determines how quickly changes are recorded.");
+        QLabel* frameRateOverviewLabel = new QLabel(tr("Frame rate"), profileOverviewWidget);
+        frameRateLabel->setToolTip(frameRateToolTip);
+        QWidget* frameRateOverviewValueWidget = new QWidget(profileOverviewWidget);
+        QHBoxLayout* frameRateOverviewValueLayout = new QHBoxLayout(frameRateOverviewValueWidget);
+        QLabel* frameRateOverviewValue = new QLabel(QString::number(podcastFrameRate), frameRateOverviewValueWidget);
+        frameRateOverviewValue->setObjectName(QStringLiteral("podcastPreferencesProfileOverviewValue"));
+        frameRateOverviewValue->setAlignment(Qt::AlignRight);
+        frameRateOverviewValue->setToolTip(frameRateToolTip);
+        QLabel* frameRateOverviewUnit = new QLabel(tr("fps"), frameRateOverviewValueWidget);
+        frameRateOverviewUnit->setObjectName(QStringLiteral("podcastPreferencesOverviewUnit"));
+        frameRateOverviewUnit->setToolTip(frameRateUnitToolTip);
+        frameRateOverviewValueLayout->addStretch();
+        frameRateOverviewValueLayout->addWidget(frameRateOverviewValue);
+        frameRateOverviewValueLayout->addWidget(frameRateOverviewUnit);
+
+        const QString widthToolTip = tr("The width determines the size of each frame. The height is scaled to keep the aspect ratio of the board.");
+        const QString widthUnitToolTip = tr("Pixels");
+        QLabel* widthOverviewLabel = new QLabel(tr("Width"), profileOverviewWidget);
+        widthOverviewLabel->setToolTip(widthToolTip);
+        QWidget* widthOverviewValueWidget = new QWidget(profileOverviewWidget);
+        QHBoxLayout* widthOverviewValueLayout = new QHBoxLayout(widthOverviewValueWidget);
+        QLabel* widthOverviewValue = new QLabel(QString::number(podcastHorizontalResolution[i]), widthOverviewValueWidget);
+        widthOverviewValue->setObjectName(QStringLiteral("podcastPreferencesProfileOverviewValue"));
+        widthOverviewValue->setAlignment(Qt::AlignRight);
+        widthOverviewValue->setToolTip(widthToolTip);
+        QLabel* widthOverviewUnit = new QLabel(tr("px"), widthOverviewValueWidget);
+        widthOverviewUnit->setObjectName(QStringLiteral("podcastPreferencesOverviewUnit"));
+        widthOverviewUnit->setToolTip(widthUnitToolTip);
+        widthOverviewValueLayout->addStretch();
+        widthOverviewValueLayout->addWidget(widthOverviewValue);
+        widthOverviewValueLayout->addWidget(widthOverviewUnit);
+
+	mFrameRateProfileValues.emplaceBack(frameRateOverviewValue);
+        mBitRateProfileValues.emplaceBack(bitRateOverviewValue);
+
+        profileOverviewLayout->addWidget(profileNameLabel, 0, 2 * i, 1, 2);
+        profileOverviewLayout->addWidget(bitRateOverviewLabel, 1, 2 * i);
+        profileOverviewLayout->addWidget(bitRateOverviewValueWidget, 1, 2 * i + 1);
+        profileOverviewLayout->addWidget(frameRateOverviewLabel, 2, 2 * i);
+        profileOverviewLayout->addWidget(frameRateOverviewValueWidget, 2, 2 * i + 1);
+        profileOverviewLayout->addWidget(widthOverviewLabel, 3, 2 * i);
+        profileOverviewLayout->addWidget(widthOverviewValueWidget, 3, 2 * i + 1);
     }
-    mTabWidget->setCurrentIndex(mPodcastProfileNames.indexOf(podcastProfile));
-    recordingLayout->addWidget(mTabWidget);
+
+    advancedSettingsLayout->addWidget(profileOverviewWidget);
+
+    recordingLayout->addWidget(advancedSettingsGroupBox);
 
     QWidget* hintWidget = new QWidget(recordingWidget);
     hintWidget->setObjectName(QStringLiteral("podcastPreferencesHint"));
@@ -243,7 +341,7 @@ QString UBPodcastPreferencesDialog::podcastAudioRecordingOption() const
 
 QString UBPodcastPreferencesDialog::podcastProfile() const
 {
-    const int currentIndex = mTabWidget->currentIndex();
+    const int currentIndex = mProfileSelector->currentIndex();
     if (0 <= currentIndex && currentIndex < mPodcastProfileNames.size())
     {
         return mPodcastProfileNames[currentIndex];
@@ -253,7 +351,7 @@ QString UBPodcastPreferencesDialog::podcastProfile() const
 
 int UBPodcastPreferencesDialog::podcastBitRate() const
 {
-    return mBitRateSpinBox->value();
+    return mBitRateSpinBox->value() * 1000;
 }
 
 int UBPodcastPreferencesDialog::podcastFrameRate() const
@@ -304,7 +402,7 @@ void UBPodcastPreferencesDialog::setNoAudioDevice()
     mNoAudioCheckBox->setChecked(true);
     mNoAudioCheckBox->setEnabled(true);
     mDefaultAudioCheckBox->setChecked(false);
-    mDefaultAudioCheckBox->setEnabled(false);
+    mDefaultAudioCheckBox->setEnabled(true);
     mAudioDeviceSelector->setEnabled(false);
 }
 
@@ -329,96 +427,21 @@ void UBPodcastPreferencesDialog::setDefaultAudioDevice()
     mAudioDeviceSelector->setEnabled(false);
 }
 
+void UBPodcastPreferencesDialog::setAudioDeviceSelector()
+{
+    mNoAudioCheckBox->setChecked(false);
+    mNoAudioCheckBox->setEnabled(true);
+    mDefaultAudioCheckBox->setChecked(false);
+    mDefaultAudioCheckBox->setEnabled(true);
+    mAudioDeviceSelector->setEnabled(true);
+}
+
 void UBPodcastPreferencesDialog::resetDefaultSettings()
 {
     setDefaultAudioDevice();
-    mTabWidget->setCurrentIndex(mPodcastProfileNames.indexOf("Medium"));
-    mBitRateSpinBox->setValue(1700000);
+    mProfileSelector->setCurrentIndex(mPodcastProfileNames.indexOf("Medium"));
+    mBitRateSpinBox->setValue(1700);
     mFrameRateSpinBox->setValue(10);
     mPublishToIntranet->setChecked(false);
     mPublishToYoutube->setChecked(false);
-}
-
-
-QWidget* UBPodcastPreferencesDialog::createProfileTab(QLabel* &bitRateValue,
-                                                 QLabel* &frameRateValue,
-                                                 const int bitRate,
-                                                 const int frameRate,
-                                                 const int height,
-                                                 const int width)
-{
-    QWidget* tab = new QWidget(this);
-    QVBoxLayout* tabLayout = new QVBoxLayout(tab);
-    tabLayout->setContentsMargins(8, 14, 8, 6);
-    tabLayout->setSpacing(14);
-
-    const QString bitRateToolTip = tr("The bit rate determines the quality of each frame.");
-    QWidget* bitRateWidget = new QWidget(this);
-    bitRateWidget->setObjectName(QStringLiteral("podcastPreferencesHeader"));
-    QHBoxLayout* bitRateLayout = new QHBoxLayout(bitRateWidget);
-    bitRateLayout->setContentsMargins(14, 12, 14, 12);
-    bitRateLayout->setSpacing(12);
-    QLabel* bitRateLabel = new QLabel(tr("Bit rate"), bitRateWidget);
-    bitRateLabel->setAlignment(Qt::AlignCenter);
-    bitRateLabel->setToolTip(bitRateToolTip);
-    bitRateValue = new QLabel(QString::number(bitRate), bitRateWidget);
-    bitRateValue->setObjectName(QStringLiteral("podcastPreferencesProfileTabValue"));
-    bitRateValue->setAlignment(Qt::AlignCenter);
-    bitRateValue->setToolTip(bitRateToolTip);
-    bitRateLayout->addWidget(bitRateLabel);
-    bitRateLayout->addWidget(bitRateValue);
-    tabLayout->addWidget(bitRateWidget);
-
-    const QString frameRateToolTip = tr("The frame rate determines how fast changes are recorded.");
-    QWidget* frameRateWidget = new QWidget(this);
-    frameRateWidget->setObjectName(QStringLiteral("podcastPreferencesHeader"));
-    QHBoxLayout* frameRateLayout = new QHBoxLayout(frameRateWidget);
-    frameRateLayout->setContentsMargins(14, 12, 14, 12);
-    frameRateLayout->setSpacing(12);
-    QLabel* frameRateLabel = new QLabel(tr("Frame rate"), frameRateWidget);
-    frameRateLabel->setAlignment(Qt::AlignCenter);
-    frameRateLabel->setToolTip(frameRateToolTip);
-    frameRateValue = new QLabel(QString::number(frameRate), frameRateWidget);
-    frameRateValue->setObjectName(QStringLiteral("podcastPreferencesProfileTabValue"));
-    frameRateValue->setAlignment(Qt::AlignCenter);
-    frameRateValue->setToolTip(frameRateToolTip);
-    frameRateLayout->addWidget(frameRateLabel);
-    frameRateLayout->addWidget(frameRateValue);
-    tabLayout->addWidget(frameRateWidget);
-
-    const QString widthToolTip = tr("The width determines the horizontal detail of each frame.");
-    QWidget* widthWidget = new QWidget(this);
-    widthWidget->setObjectName(QStringLiteral("podcastPreferencesHeader"));
-    QHBoxLayout* widthLayout = new QHBoxLayout(widthWidget);
-    widthLayout->setContentsMargins(14, 12, 14, 12);
-    widthLayout->setSpacing(12);
-    QLabel* widthLabel = new QLabel(tr("Horizontal Resolution"), widthWidget);
-    widthLabel->setAlignment(Qt::AlignCenter);
-    widthLabel->setToolTip(widthToolTip);
-    QLabel* widthValue = new QLabel(QString::number(width), widthWidget);
-    widthValue->setObjectName(QStringLiteral("podcastPreferencesProfileTabValue"));
-    widthValue->setAlignment(Qt::AlignCenter);
-    widthValue->setToolTip(widthToolTip);
-    widthLayout->addWidget(widthLabel);
-    widthLayout->addWidget(widthValue);
-    tabLayout->addWidget(widthWidget);
-
-    const QString heightToolTip = tr("The height determines the vertical detail of each frame.");
-    QWidget* heightWidget = new QWidget(this);
-    heightWidget->setObjectName(QStringLiteral("podcastPreferencesHeader"));
-    QHBoxLayout* heightLayout = new QHBoxLayout(heightWidget);
-    heightLayout->setContentsMargins(14, 12, 14, 12);
-    heightLayout->setSpacing(12);
-    QLabel* heightLabel = new QLabel(tr("Vertical Resolution"), heightWidget);
-    heightLabel->setAlignment(Qt::AlignCenter);
-    heightLabel->setToolTip(heightToolTip);
-    QLabel* heightValue = new QLabel(QString::number(height), heightWidget);
-    heightValue->setObjectName(QStringLiteral("podcastPreferencesProfileTabValue"));
-    heightValue->setAlignment(Qt::AlignCenter);
-    heightValue->setToolTip(heightToolTip);
-    heightLayout->addWidget(heightLabel);
-    heightLayout->addWidget(heightValue);
-    tabLayout->addWidget(heightWidget);
-
-    return tab;
 }

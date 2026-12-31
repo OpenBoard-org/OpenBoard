@@ -567,6 +567,10 @@ QDialog#podcastPreferencesDialog {
     background-color: #f2f6fa;
 }
 
+QDialog#podcastPreferencesDialog QWidget#podcastPreferencesHeader QCheckBox {
+    background: transparent;
+}
+
 QDialog#podcastPreferencesDialog QWidget#podcastPreferencesHeader {
     background-color: #edf2f7;
     border: 1px solid #d9e0e8;
@@ -580,15 +584,54 @@ QDialog#podcastPreferencesDialog QLabel#podcastPreferencesHeaderLabel {
     background: transparent;
 }
 
-QDialog#podcastPreferencesDialog QSlider#podcastPreferencesSpinBox {
-    min-width: 190px;
+QDialog#podcastPreferencesDialog QLabel#podcastPreferencesUnitLabel {
+    color: #0f172a;
+    font-size: 14px;
+    padding: 8px;
     background: transparent;
 }
 
-QDialog#podcastPreferencesDialog QTabWidget#podcastPreferencesTabWidget::pane {
-    border: none;
+QDialog#podcastPreferencesDialog QLabel#podcastPreferencesProfileOverviewName {
+    color: #0f172a;
+    font-size: 14px;
+    font-weight: 600;
     background: transparent;
-    top: -1px;
+}
+
+QDialog#podcastPreferencesDialog QLabel#podcastPreferencesProfileOverviewValue {
+    color: #0f172a;
+    font-size: 14px;
+    font-weight: 600;
+    background: transparent;
+}
+
+QDialog#podcastPreferencesDialog QLabel#podcastPreferencesProfileOverviewUnit {
+    color: #0f172a;
+    font-size: 14px;
+    font-weight: 600;
+    background: transparent;
+}
+
+QDialog#podcastPreferencesDialog QSpinBox#podcastPreferencesSpinBox {
+    min-width: 100px;
+}
+
+QDialog#podcastPreferencesDialog QGroupBox#podcastPreferencesAdvancedSettings {
+    background-color: transparent;
+    border-radius: 10px;
+    color: #0f172a;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+QDialog#podcastPreferencesDialog QGroupBox#podcastPreferencesAdvancedSettings::title {
+    left: 12px;
+    color: #0f172a;
+    background-color: transparent;
+}
+
+QDialog#podcastPreferencesDialog QGroupBox#podcastPreferencesAdvancedSettings QLabel {
+    background: transparent;
 }
 
 QDialog#podcastPreferencesDialog QTabBar::tab,
@@ -611,17 +654,6 @@ QDialog#podcastPreferencesDialog QTabBar::tab:selected {
 QDialog#podcastPreferencesDialog QTabBar::tab:hover:!selected {
     background: #e8eff7;
     color: #1e293b;
-}
-
-QDialog#podcastPreferencesDialog QLabel#podcastPreferencesProfileTabValue {
-    min-width: 32px;
-    padding: 4px 8px;
-    background: #ffffff;
-    color: #0f172a;
-    border: 1px solid #d9e0e8;
-    border-radius: 6px;
-    font-size: 14px;
-    font-weight: 600;
 }
 
 QDialog#podcastPreferencesDialog QWidget#podcastPreferencesHint {

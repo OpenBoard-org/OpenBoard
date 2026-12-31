@@ -40,7 +40,6 @@
 
 class QWidget;
 class QLabel;
-class QTabWidget;
 class QPushButton;
 
 class UBPodcastPreferencesDialog : public QDialog
@@ -56,7 +55,6 @@ class UBPodcastPreferencesDialog : public QDialog
                                  const int podcastFrameRate,
                                  const int podcastBitRate,
                                  const QList<int>& podcastBitRateDivisors,
-                                 const QList<int>& podcastVerticalResolution,
                                  const QList<int>& podcastHorizontalResolution,
                                  const bool podcastPublishToIntranet,
                                  const bool podcastPublishToYoutube);
@@ -76,21 +74,16 @@ class UBPodcastPreferencesDialog : public QDialog
         void resetDefaultSettings();
 
     private:
-        QWidget* createProfileTab(QLabel* &bitRateValue,
-                                  QLabel* &frameRateValue,
-                                  const int bitRate,
-                                  const int frameRate,
-                                  const int height,
-                                  const int width);
         void setNoAudioDevice();
         void setDefaultAudioDevice();
+        void setAudioDeviceSelector();
 
         QCheckBox* mDefaultAudioCheckBox{nullptr};
         QCheckBox* mNoAudioCheckBox{nullptr};
         QComboBox* mAudioDeviceSelector{nullptr};
+        QComboBox* mProfileSelector{nullptr};
         QSpinBox* mBitRateSpinBox{nullptr};
         QSpinBox* mFrameRateSpinBox{nullptr};
-        QTabWidget* mTabWidget{nullptr};
         QCheckBox* mPublishToIntranet{nullptr};
         QCheckBox* mPublishToYoutube{nullptr};
         QPushButton* mResetPenButton{nullptr};

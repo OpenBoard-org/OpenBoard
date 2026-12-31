@@ -141,7 +141,7 @@ class UBPodcastController : public QObject
 
         int mVideoFramesPerSecondAtStart;
         QSize mVideoFrameSizeAtStart;
-        long mVideoBitsPerSecondAtStart;
+        int mVideoBitsPerSecondAtStart;
 
         static unsigned int sBackgroundColor;
 
