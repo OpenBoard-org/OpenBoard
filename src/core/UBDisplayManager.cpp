@@ -26,6 +26,8 @@
 
 #include "UBDisplayManager.h"
 
+#include <QWindow>
+
 #include "frameworks/UBPlatformUtils.h"
 
 #include "core/UBApplication.h"
@@ -445,6 +447,18 @@ QStringList UBDisplayManager::availableScreenIndexes()
     return screenIndexes;
 }
 
+// On Wayland, setGeometry() does not move a window which is already shown to another
+// screen, and full screen goes to the screen of the window: set that screen first.
+static void showFullScreenOn(QWidget* widget, QScreen* screen)
+{
+    if (screen && widget->windowHandle())
+    {
+        widget->windowHandle()->setScreen(screen);
+    }
+
+    UBPlatformUtils::showFullScreen(widget);
+}
+
 void UBDisplayManager::positionScreens()
 {
     // static event filter object
@@ -512,7 +526,7 @@ void UBDisplayManager::positionScreens()
         // with Qt6, setGeometry has not the desired effect so we additionally use move and resize
         controlWidget->move(geometry.topLeft());
         controlWidget->resize(geometry.size());
-        UBPlatformUtils::showFullScreen(controlWidget);
+        showFullScreenOn(controlWidget, screen(ScreenRole::Control));
     }
 
     if (widget(ScreenRole::Display) && hasDisplay() && mUseMultiScreen)
@@ -520,7 +534,7 @@ void UBDisplayManager::positionScreens()
         qDebug() << "display geometry" << screenGeometry(ScreenRole::Display);
         widget(ScreenRole::Display)->showNormal();
         widget(ScreenRole::Display)->setGeometry(screenGeometry(ScreenRole::Display));
-        UBPlatformUtils::showFullScreen(widget(ScreenRole::Display));
+        showFullScreenOn(widget(ScreenRole::Display), screen(ScreenRole::Display));
     }
     else if (widget(ScreenRole::Display))
     {
@@ -537,7 +551,7 @@ void UBDisplayManager::positionScreens()
                 qDebug() << "previous display geometry" << screenGeometry(role);
                 previous->showNormal();
                 previous->setGeometry(screenGeometry(role));
-                UBPlatformUtils::showFullScreen(previous);
+                showFullScreenOn(previous, screen(role));
             }
             else
             {
