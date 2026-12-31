@@ -33,6 +33,7 @@
 #include <QtGui>
 
 #include "UBAbstractVideoEncoder.h"
+#include "UBPodcastPreferencesDialog.h"
 
 #include "core/UBApplicationController.h"
 
@@ -59,11 +60,6 @@ class UBPodcastController : public QObject
 
         virtual QStringList audioRecordingDevices();
 
-        QList<QAction*> audioRecordingDevicesActions();
-        QList<QAction*> videoSizeActions();
-
-        QList<QAction*> podcastPublicationActions();
-
         enum RecordingState
         {
             Stopped = 0, Recording, Paused, Stopping
@@ -87,6 +83,9 @@ class UBPodcastController : public QObject
 
         void recordToggled(bool record);
         void pauseToggled(bool pause);
+
+        void openPodcastPreferencesDialog();
+        void podcastPreferencesDialogAccepted();
 
     protected:
 
@@ -118,11 +117,6 @@ class UBPodcastController : public QObject
 
         void applicationAboutToQuit();
 
-        void groupActionTriggered(QAction*);
-        void actionToggled(bool);
-
-        void updateActionState();
-
     private:
         void widgetSizeChanged(const QSizeF size);
 
@@ -147,7 +141,7 @@ class UBPodcastController : public QObject
 
         int mVideoFramesPerSecondAtStart;
         QSize mVideoFrameSizeAtStart;
-        long mVideoBitsPerSecondAtStart;
+        int mVideoBitsPerSecondAtStart;
 
         static unsigned int sBackgroundColor;
 
@@ -174,20 +168,7 @@ class UBPodcastController : public QObject
         QTime mTimeAtPaused;
         long mRecordingTimestampOffset;
 
-        QAction *mDefaultAudioInputDeviceAction;
-        QAction *mNoAudioInputDeviceAction;
-
-        QList<QAction*> mAudioInputDevicesActions;
-        QList<QAction*> mVideoSizesActions;
-
-        QAction* mSmallVideoSizeAction;
-        QAction* mMediumVideoSizeAction;
-        QAction* mFullVideoSizeAction;
-
-        QList<QAction*> mPodcastPublicationActions;
-
-        QAction *mYoutubePublicationAction;
-        QAction *mIntranetPublicationAction;
+        QPointer<UBPodcastPreferencesDialog> mPodcastPreferencesDialog;
 
         QString mPodcastRecordingPath;
 
